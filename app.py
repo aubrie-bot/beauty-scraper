@@ -7,7 +7,7 @@ import streamlit as st
 from utils import DEFAULT_BRANDS, parse_brand_input, run_analysis, sanitize_text
 
 st.set_page_config(
-    page_title="北美美妝品牌趨勢排行 - Google Trends版",
+    page_title="North America Beauty Brand Trend Ranking - Google Trends Edition",
     page_icon="💄",
     layout="wide",
 )
@@ -64,7 +64,7 @@ def check_rate_limit():
     last_run = st.session_state.get("last_run_ts", 0)
     if now - last_run < SESSION_RATE_LIMIT_SECONDS:
         remain = int(SESSION_RATE_LIMIT_SECONDS - (now - last_run))
-        st.warning(f"請稍候再試，約 {remain} 秒後可重新分析。")
+        st.warning(f"Please wait before trying again. You can re-run the analysis in about {remain} seconds.")
         return False
     st.session_state["last_run_ts"] = now
     return True
@@ -78,36 +78,36 @@ def clear_all_state():
 
 st.markdown("""
 <div class="hero">
-    <h1>💄 北美美妝品牌趨勢排行</h1>
-    <p>只使用實際存在的品牌做排名，搭配 Google Trends Trending Now 與 Sephora / Ulta 常見品牌池做品牌趨勢監測。</p>
+    <h1>💄 North America Beauty Brand Trend Ranking</h1>
+    <p>Ranks only verified, existing brands by combining Google Trends Trending Now with a curated pool of popular Sephora / Ulta brands for trend monitoring.</p>
 </div>
 """, unsafe_allow_html=True)
 
 with st.sidebar:
-    st.header("分析設定")
+    st.header("Analysis Settings")
 
-    geo = st.selectbox("地區", ["US", "CA"], index=0)
+    geo = st.selectbox("Region", ["US", "CA"], index=0)
 
     category_label = st.radio(
-        "分析範圍",
-        ["只看彩妝", "只看保養", "彩妝 + 保養"],
+        "Category Scope",
+        ["Makeup Only", "Skincare Only", "Makeup + Skincare"],
         index=0,
     )
 
-    if category_label == "只看彩妝":
+    if category_label == "Makeup Only":
         categories = ["makeup"]
-    elif category_label == "只看保養":
+    elif category_label == "Skincare Only":
         categories = ["skincare"]
     else:
         categories = ["makeup", "skincare"]
 
     use_default_brands = st.toggle(
-        "使用 Sephora / Ulta 常見品牌池",
+        "Use default Sephora / Ulta brand pool",
         value=True,
     )
 
     custom_brand_text = st.text_area(
-        "自訂品牌清單（每行一個，或用逗號分隔）",
+        "Custom Brand List (one per line or comma-separated)",
         value="Rhode\nSaie\nMerit\nHaus Labs",
         height=180,
     )
@@ -115,21 +115,21 @@ with st.sidebar:
     custom_brands = parse_brand_input(custom_brand_text)
 
     use_monitor_fallback = st.toggle(
-        "即時品牌不足時使用品牌監測關鍵字庫",
+        "Use brand monitoring keyword library when live trends are insufficient",
         value=True,
     )
 
-    st.caption(f"目前自訂品牌數：{len(custom_brands)}")
-    st.caption(f"內建參考品牌數：{len(DEFAULT_BRANDS)}")
+    st.caption(f"Custom brands: {len(custom_brands)}")
+    st.caption(f"Built-in reference brands: {len(DEFAULT_BRANDS)}")
 
-    if st.button("♻️ 清除快取與狀態", width="stretch"):
+    if st.button("♻️ Clear Cache & State", width="stretch"):
         clear_all_state()
-        st.success("已清除快取與狀態。")
+        st.success("Cache and session state cleared.")
 
-run_clicked = st.button("🔍 開始分析", type="primary", width="stretch")
+run_clicked = st.button("🔍 Start Analysis", type="primary", width="stretch")
 
 if run_clicked and check_rate_limit():
-    with st.spinner("正在抓取 Google Trends 並分析品牌..."):
+    with st.spinner("Fetching Google Trends data and analyzing brands..."):
         result = cached_run_analysis(
             geo,
             tuple(categories),
@@ -150,32 +150,32 @@ if "result" in st.session_state:
     brand_pool = result.get("brand_pool", [])
 
     c1, c2, c3, c4 = st.columns(4)
-    c1.metric("即時趨勢原始詞數", live_terms_count)
-    c2.metric("命中品牌詞數", matched_live_count)
-    c3.metric("Fallback", "有啟用" if fallback_used else "未啟用")
-    c4.metric("品牌池數量", len(brand_pool))
+    c1.metric("Raw Live Trend Terms", live_terms_count)
+    c2.metric("Matched Brand Terms", matched_live_count)
+    c3.metric("Fallback", "Enabled" if fallback_used else "Not Used")
+    c4.metric("Brand Pool Size", len(brand_pool))
 
-    with st.expander("目前品牌池", expanded=False):
+    with st.expander("Current Brand Pool", expanded=False):
         if brand_pool:
             st.write(", ".join(brand_pool))
         else:
-            st.write("目前沒有品牌。")
+            st.write("No brands in pool.")
 
-    with st.expander("抓取紀錄", expanded=False):
+    with st.expander("Fetch Logs", expanded=False):
         for line in progress_logs:
             st.write(sanitize_text(line, 300))
 
-    with st.expander("Google Trends 原始熱門詞", expanded=False):
+    with st.expander("Raw Google Trends Terms", expanded=False):
         if raw_live_terms:
             for term in raw_live_terms:
                 st.write(f"- {sanitize_text(term, 120)}")
         else:
-            st.write("目前沒有抓到原始熱門詞。")
+            st.write("No raw trending terms captured.")
 
-    st.subheader("🏆 品牌排行")
+    st.subheader("🏆 Brand Ranking")
 
     if not aggregated:
-        st.warning("目前沒有抓到可用的品牌結果。你可以增加自訂品牌、改成彩妝 + 保養，或開啟 fallback。")
+        st.warning("No matching brand results found. Try adding custom brands, switching to Makeup + Skincare, or enabling fallback.")
 
     for idx, item in enumerate(aggregated, start=1):
         brand = sanitize_text(item.get("brand", ""), 100)
@@ -187,34 +187,34 @@ if "result" in st.session_state:
         <div class="card">
             <div class="rank">#{idx} {html.escape(brand)}</div>
             <div class="subtle">
-                命中次數：{mention_count} ｜ 趨勢分數：{total_score}
+                Mentions: {mention_count} | Trend Score: {total_score}
             </div>
-            <div class="tiny">來源：{html.escape(sources)}</div>
+            <div class="tiny">Sources: {html.escape(sources)}</div>
         </div>
         """, unsafe_allow_html=True)
 
-        with st.expander("查看代表趨勢詞", expanded=False):
+        with st.expander("View Top Trending Terms", expanded=False):
             top_items = item.get("top_items", [])
             if not top_items:
-                st.write("無代表趨勢詞")
+                st.write("No representative trending terms.")
             else:
                 for t in top_items:
                     keyword = sanitize_text(t.get("keyword", ""), 140)
                     source = sanitize_text(t.get("source", ""), 40)
                     trend_score = t.get("trend_score", 0)
-                    st.write(f"**{keyword}**  \n來源：{source} ｜ 分數：{trend_score}")
+                    st.write(f"**{keyword}**  \nSource: {source} | Score: {trend_score}")
 
-    st.subheader("📊 原始統計表")
+    st.subheader("📊 Raw Statistics Table")
     df = pd.DataFrame([
         {
-            "排名": i + 1,
-            "品牌": sanitize_text(p.get("brand", ""), 100),
-            "命中次數": p.get("mention_count", 0),
-            "趨勢分數": p.get("total_score", 0),
-            "來源": ", ".join(p.get("sources", [])),
+            "Rank": i + 1,
+            "Brand": sanitize_text(p.get("brand", ""), 100),
+            "Mentions": p.get("mention_count", 0),
+            "Trend Score": p.get("total_score", 0),
+            "Sources": ", ".join(p.get("sources", [])),
         }
         for i, p in enumerate(aggregated)
     ])
     st.dataframe(df, width="stretch", hide_index=True)
 else:
-    st.info("請先設定條件，再按「開始分析」。")
+    st.info("Configure your settings in the sidebar, then click 'Start Analysis'.")
