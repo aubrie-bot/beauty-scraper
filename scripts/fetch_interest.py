@@ -6,9 +6,10 @@ can also be run locally:  python scripts/fetch_interest.py
 How the numbers are built
 -------------------------
 * Source: Google Trends "interest over time", past 12 months, category
-  44 (Beauty & Fitness). Each brand is measured as a Google Trends *topic*
-  (Knowledge Graph entity) when one clearly matches, which counts every
-  search about the brand; otherwise as a plain search term.
+  44 (Beauty & Fitness), so that ambiguous names are read in a beauty
+  context. Every brand is measured as a search term; names that are common
+  words or fashion houses get a qualified term ("rhode skin", "dior beauty"),
+  which undercounts somewhat. (Topic entities were tested and rejected.)
 * Google scales every request 0-100 on its own, and allows only 5 terms
   per request. To put ~70 brands on one scale, every request contains the
   same anchor brand plus 4 others; each request is rescaled so the
@@ -48,6 +49,7 @@ TIMEFRAME = "today 12-m"
 CATEGORY = 44  # Beauty & Fitness
 ANCHOR = "Clinique"
 BATCH = 4  # + anchor = 5 terms, Google's maximum
+USE_TOPICS = False  # see note in main()
 
 # name shown on the site -> (search query, categories)
 # M = makeup, S = skincare. Queries are disambiguated where the bare name
@@ -267,8 +269,14 @@ def run_batches(client, geo, anchor_key, keys, errors):
 def main() -> int:
     previous = load_json(OUT_PATH)
     client = Trends()
-    print("== resolving topics", flush=True)
-    topics = resolve_topics(client)
+    # Topics were tried and rejected: Google's best topic match was often a single product
+    # ("COSRX" -> one cleanser) or a whole fashion/corporate group ("Chanel", "L'Oréal"),
+    # and mixing topics with search terms makes brands incomparable. Every brand uses a
+    # search term, so all brands are measured the same way.
+    topics: Dict[str, Optional[dict]] = {}
+    if USE_TOPICS:
+        print("== resolving topics", flush=True)
+        topics = resolve_topics(client)
     key_of = {n: (topics[n]["mid"] if topics.get(n) else BRANDS[n][0]) for n in BRANDS}
     now_key = datetime.now(timezone.utc).strftime("%Y-%m")
     out = {"generated_at": int(time.time()), "anchor": ANCHOR, "timeframe": TIMEFRAME,
