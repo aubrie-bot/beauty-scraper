@@ -155,7 +155,11 @@ def find_brand_mentions(text: str, brand_pool: List[str]) -> List[str]:
     mentions = []
 
     for brand in brand_pool:
-        if brand.lower() in text_lower:
+        # Whole-word match: "IT Cosmetics" must not match inside "Benefit Cosmetics".
+        # (?<!\w)/(?!\w) instead of \b so brands ending in punctuation
+        # (e.g. "e.l.f.", "Supergoop!") still match.
+        pattern = r"(?<!\w)" + re.escape(brand.lower()) + r"(?!\w)"
+        if re.search(pattern, text_lower):
             mentions.append(brand)
 
     return dedupe_strings(mentions)
