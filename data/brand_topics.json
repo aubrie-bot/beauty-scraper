@@ -1,0 +1,197 @@
+{
+ "ANUA": null,
+ "Ahava": null,
+ "Algenist": null,
+ "Ami Colé": {
+  "mid": "/g/11stqp7_hk",
+  "title": "AMI COLÉ Ami Cole Skin-Enhancing Tint",
+  "type": "Product line"
+ },
+ "Anastasia Beverly Hills": {
+  "mid": "/g/11f7c0m5qd",
+  "title": "Anastasia Beverly Hills",
+  "type": "Company"
+ },
+ "Aquaphor": {
+  "mid": "/m/0125wkzs",
+  "title": "Aquaphor",
+  "type": "Drug brand"
+ },
+ "Ardell": null,
+ "Armani Beauty": null,
+ "Beauty of Joseon": {
+  "mid": "/g/11sdqlxstl",
+  "title": "Beauty of Joseon Radiance Cleansing Balm",
+  "type": "Skin care"
+ },
+ "Beautyblender": null,
+ "Benefit Cosmetics": {
+  "mid": "/m/0cmwj9",
+  "title": "Benefit Cosmetics",
+  "type": "Cosmetics company"
+ },
+ "Biossance": {
+  "mid": "/g/11p2qhjmzx",
+  "title": "Biossance 100% Squalane Oil",
+  "type": "Skin care"
+ },
+ "Bobbi Brown": null,
+ "COSRX": {
+  "mid": "/g/11z_bx01sm",
+  "title": "COSRX Low PH Good Morning Gel Cleanser",
+  "type": "Skin care"
+ },
+ "CeraVe": null,
+ "Chanel Beauty": {
+  "mid": "/m/0h31tj0",
+  "title": "CHANEL",
+  "type": "Fashion brand"
+ },
+ "Charlotte Tilbury": null,
+ "Clinique": {
+  "mid": "/m/06t208",
+  "title": "Clinique",
+  "type": "Company"
+ },
+ "ColourPop": {
+  "mid": "/g/11g0gdj1pb",
+  "title": "ColourPop Cosmetics",
+  "type": "Cosmetics company"
+ },
+ "Dior Beauty": {
+  "mid": "/m/04s4g6",
+  "title": "Dior",
+  "type": "Fashion company"
+ },
+ "Drunk Elephant": {
+  "mid": "/g/11p2_1pnh9",
+  "title": "Drunk Elephant D-Bronzi Anti-Pollution Sunshine Drops",
+  "type": "Skin care"
+ },
+ "Estée Lauder": {
+  "mid": "/m/02mr_1",
+  "title": "Estée Lauder Companies",
+  "type": "Cosmetics company"
+ },
+ "Fenty Beauty": null,
+ "Fresh": null,
+ "Glossier": {
+  "mid": "/g/11h1qtm97p",
+  "title": "Glossier",
+  "type": "Company"
+ },
+ "Haus Labs": {
+  "mid": "/g/11k738c3sg",
+  "title": "Haus Labs by Lady Gaga",
+  "type": "Company"
+ },
+ "Hourglass": null,
+ "Huda Beauty": null,
+ "Innisfree": {
+  "mid": "/m/0y6mkc9",
+  "title": "Innisfree",
+  "type": "Brand"
+ },
+ "Kosas": null,
+ "L'Oréal": {
+  "mid": "/m/0366v2",
+  "title": "L'Oréal",
+  "type": "Cosmetics company"
+ },
+ "Lancôme": {
+  "mid": "/m/05mxqz",
+  "title": "Lancôme",
+  "type": "Company"
+ },
+ "Laneige": null,
+ "Laura Mercier": null,
+ "MAC": {
+  "mid": "/m/0gymbj",
+  "title": "MAC Cosmetics",
+  "type": "Company"
+ },
+ "Makeup by Mario": null,
+ "Maybelline": null,
+ "Merit": null,
+ "Milk Makeup": {
+  "mid": "/g/11fhjytb9q",
+  "title": "Milk Makeup",
+  "type": "Company"
+ },
+ "Morphe": null,
+ "NARS": null,
+ "NYX": {
+  "mid": "/g/11c2l1w51j",
+  "title": "NYX Professional Makeup",
+  "type": "Cosmetics company"
+ },
+ "Natasha Denona": null,
+ "OUAI": null,
+ "Pat McGrath Labs": null,
+ "Patrick Ta": {
+  "mid": "/g/11w3qc871l",
+  "title": "PATRICK TA Major Glow Creme & Powder Light Reflecting Translucent Highlighter Duo",
+  "type": "Product line"
+ },
+ "Paula's Choice": {
+  "mid": "/g/11zgxb3m6f",
+  "title": "Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant",
+  "type": "Skin care"
+ },
+ "Rare Beauty": {
+  "mid": "/g/11rgnxpx87",
+  "title": "Rare Beauty",
+  "type": "Cosmetics company"
+ },
+ "Revlon": null,
+ "Rhode": {
+  "mid": "/g/11v19bj4vx",
+  "title": "Rhode",
+  "type": "Brand"
+ },
+ "Saie": null,
+ "Shiseido": {
+  "mid": "/m/07v7pm",
+  "title": "Shiseido",
+  "type": "Company"
+ },
+ "Sol de Janeiro": {
+  "mid": "/g/11x1g2mlh0",
+  "title": "Sol de Janeiro",
+  "type": "Company"
+ },
+ "Supergoop!": null,
+ "Tarte": null,
+ "Tatcha": null,
+ "The Ordinary": null,
+ "Tom Ford Beauty": {
+  "mid": "/g/1201jsqt5",
+  "title": "TOM FORD",
+  "type": "Fashion brand"
+ },
+ "Too Faced": {
+  "mid": "/g/11fy1_kc5h",
+  "title": "Too Faced Cosmetics",
+  "type": "Company"
+ },
+ "Tower 28": null,
+ "Tula": {
+  "mid": "/g/11g9n1hpnp",
+  "title": "TULA Life, Inc",
+  "type": "Company"
+ },
+ "Urban Decay": {
+  "mid": "/g/11w8sx1h3v",
+  "title": "Urban Decay All Nighter Waterproof Makeup Setting Spray",
+  "type": "Product line"
+ },
+ "YSL Beauty": {
+  "mid": "/g/12mkyzwvx",
+  "title": "Yves Saint Laurent Beauté",
+  "type": "Company"
+ },
+ "about-face": null,
+ "bareMinerals": null,
+ "belif": null,
+ "e.l.f.": null
+}
