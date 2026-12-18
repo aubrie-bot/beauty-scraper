@@ -12,20 +12,22 @@
   :root{
     --espresso:#3b2a20; --coffee:#6f4e37; --latte:#b08968; --cream:#f6efe7;
     --sky:#dbe8f2; --mist:#eef4f8; --blue:#8fb3cf; --blue-deep:#4f7a99;
-    --line:#e3d8cc; --muted:#8a7565; --white:#fffdfa;
+    --line:#e3d8cc; --muted:#8a7565; --white:#fffdfa; --up:#4f7a99; --down:#a0522d;
   }
   *{box-sizing:border-box}
   body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI","Noto Sans TC",sans-serif;color:var(--espresso);background:var(--mist);-webkit-font-smoothing:antialiased}
-  .serif{font-family:"Cormorant Garamond","Noto Serif TC",Georgia,serif}
 
-  header{background:var(--espresso);color:var(--cream);padding:34px 48px 30px}
+  header{background:var(--espresso);color:var(--cream);padding:34px 48px 0}
   header .eyebrow{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--blue)}
   header h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:2.6rem;margin:8px 0 6px;letter-spacing:.01em}
-  header p{margin:0;max-width:760px;color:#d9cbbd;font-size:.95rem;line-height:1.6}
-  header .snap{margin-top:16px;font-size:.78rem;color:var(--blue);letter-spacing:.04em}
+  header p{margin:0;max-width:780px;color:#d9cbbd;font-size:.95rem;line-height:1.6}
+  header .snap{margin-top:14px;font-size:.78rem;color:var(--blue);letter-spacing:.04em}
+  nav{display:flex;gap:30px;margin-top:24px}
+  nav button{background:none;border:0;color:#cbb8a6;font:inherit;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;padding:12px 0 14px;cursor:pointer;border-bottom:2px solid transparent}
+  nav button.on{color:var(--cream);border-bottom-color:var(--blue)}
 
-  .layout{display:grid;grid-template-columns:300px 1fr;gap:0;max-width:1320px;margin:0 auto}
-  aside{padding:30px 28px;border-right:1px solid var(--line);background:var(--white);min-height:calc(100vh - 160px)}
+  .layout{display:grid;grid-template-columns:300px 1fr;max-width:1320px;margin:0 auto}
+  aside{padding:30px 28px;border-right:1px solid var(--line);background:var(--white);min-height:calc(100vh - 200px)}
   main{padding:30px 44px 60px;min-width:0}
 
   .label{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px;font-weight:600}
@@ -42,54 +44,61 @@
   .hint{font-size:.75rem;color:var(--muted);margin:6px 0 0;line-height:1.5}
   .run{width:100%;margin-top:26px;padding:13px;border:0;background:var(--coffee);color:var(--cream);font:inherit;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;cursor:pointer}
   .run:hover{background:var(--espresso)}
-  .ghost{width:100%;margin-top:8px;padding:10px;border:1px solid var(--line);background:transparent;color:var(--muted);font:inherit;font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;cursor:pointer}
 
   .stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);background:var(--white)}
-  .stat{padding:18px 20px;border-right:1px solid var(--line)}
+  .stat{padding:18px 20px;border-right:1px solid var(--line);min-width:0}
   .stat:last-child{border-right:0}
   .stat .k{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-  .stat .v{font-family:"Cormorant Garamond",Georgia,serif;font-size:2.1rem;font-weight:600;margin-top:4px;color:var(--espresso)}
+  .stat .v{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.6rem;font-weight:600;margin-top:4px;line-height:1.15}
+  .stat .s{font-size:.75rem;color:var(--muted)}
 
   .notice{margin:18px 0 0;padding:14px 18px;background:var(--sky);border-left:3px solid var(--blue-deep);font-size:.86rem;line-height:1.6;color:#2f4b60}
   .notice b{color:var(--espresso)}
-
   h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:1.7rem;margin:36px 0 4px}
   .sub{font-size:.8rem;color:var(--muted);margin:0 0 14px}
   .panel{background:var(--white);border:1px solid var(--line);padding:18px}
 
   .rank-list{background:var(--white);border:1px solid var(--line)}
-  .row{display:grid;grid-template-columns:64px 1fr 120px 110px;align-items:center;padding:14px 20px;border-bottom:1px solid var(--line);cursor:pointer}
+  .row{display:grid;grid-template-columns:56px 1fr 100px 90px 90px 100px;gap:8px;align-items:center;padding:13px 20px;border-bottom:1px solid var(--line);cursor:pointer}
+  .row.t{grid-template-columns:64px 1fr 120px 110px}
   .row:last-child{border-bottom:0}
   .row:hover{background:#fbf7f2}
   .pos{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.6rem;color:var(--latte);font-weight:600}
   .brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.3rem;font-weight:600}
   .tags{margin-top:3px}
-  .tag{display:inline-block;font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;padding:2px 7px;margin-right:5px;border:1px solid var(--line);color:var(--muted)}
+  .tag{display:inline-block;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;padding:2px 7px;margin-right:5px;border:1px solid var(--line);color:var(--muted)}
   .tag.live{border-color:var(--coffee);background:var(--coffee);color:var(--cream)}
-  .num{text-align:right;font-size:.85rem;color:var(--muted)}
+  .tag.warn{border-color:#d6c2ae;color:#a07a5a;font-style:italic;text-transform:none;letter-spacing:0}
+  .num{text-align:right;font-size:.75rem;color:var(--muted)}
   .num b{display:block;font-size:1.05rem;color:var(--espresso);font-weight:600}
-  .detail{display:none;grid-column:1/-1;padding:10px 0 2px 64px;font-size:.82rem;color:var(--muted)}
+  .chg b.up{color:var(--up)} .chg b.down{color:var(--down)}
+  .spark{display:block;margin-left:auto}
+  .detail{display:none;grid-column:1/-1;padding:8px 0 2px 64px;font-size:.82rem;color:var(--muted);line-height:1.7}
+  .detail a{color:var(--blue-deep);text-decoration:none} .detail a:hover{text-decoration:underline}
+  .detail .hl{margin-top:6px}
   .row.open .detail{display:block}
-  .detail div{padding:3px 0}
 
   details.more{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
   details.more summary{cursor:pointer;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);padding:6px 0}
   details.more p,details.more li{font-size:.84rem;line-height:1.6}
+  table{width:100%;border-collapse:collapse;font-size:.82rem;background:var(--white);border:1px solid var(--line)}
+  th{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:right;padding:11px 10px;border-bottom:1px solid var(--coffee);font-weight:600;white-space:nowrap}
+  td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+  th:first-child,td:first-child{text-align:left}
+  .empty{padding:40px;text-align:center;color:var(--muted);background:var(--white);border:1px solid var(--line);font-size:.9rem;line-height:1.6}
+  .only-trend{display:none}
+  body.trend .only-trend{display:block} body.trend .only-month{display:none}
 
-  table{width:100%;border-collapse:collapse;font-size:.85rem;background:var(--white);border:1px solid var(--line)}
-  th{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);text-align:left;padding:12px 14px;border-bottom:1px solid var(--coffee);font-weight:600}
-  td{padding:10px 14px;border-bottom:1px solid var(--line)}
-  .empty{padding:40px;text-align:center;color:var(--muted);background:var(--white);border:1px solid var(--line);font-size:.9rem}
-
-  @media(max-width:900px){header{padding:26px 22px}.layout{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid var(--line);min-height:0}main{padding:24px 20px}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.row{grid-template-columns:48px 1fr 90px}.row .num:last-of-type{display:none}}
+  @media(max-width:900px){.row{grid-template-columns:40px 1fr 70px 70px!important}.row .chg{display:none}header{padding:26px 22px 0}.layout{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid var(--line);min-height:0}main{padding:24px 20px}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.row{grid-template-columns:44px 1fr 90px}.row .hide-sm{display:none}.row.t{grid-template-columns:48px 1fr 90px}}
 </style>
 </head>
 <body>
 <header>
   <div class="eyebrow">North America · Google Trends Edition</div>
   <h1>Beauty Brand Trend Index</h1>
-  <p>Ranks verified Sephora and Ulta brands by matching them against Google Trends' live trending searches, with a curated brand-monitoring library as a fallback.</p>
-  <div class="snap" id="snap">Loading the latest Google Trends snapshot…</div>
+  <p>How much North American shoppers search for each Sephora and Ulta brand, month by month, from Google Trends.</p>
+  <div class="snap" id="snap">Loading data…</div>
+  <nav><button data-tab="month" class="on">Monthly search interest</button><button data-tab="trend">Trending now</button></nav>
 </header>
 
 <div class="layout">
@@ -99,30 +108,38 @@
 
   <div class="label">Category</div>
   <div class="seg" id="cat">
-    <button data-v="makeup" class="on">Makeup</button><button data-v="skincare">Skincare</button><button data-v="both">Both</button>
+    <button data-v="makeup" class="on">Makeup</button><button data-v="skincare">Skincare</button><button data-v="both">All</button>
   </div>
 
-  <div class="label">Brand pool</div>
-  <label class="check"><input type="checkbox" id="useDefault" checked> Include the default Sephora / Ulta pool <span id="capDefault" class="hint" style="margin:0"></span></label>
-  <textarea id="custom" rows="5">Rhode
+  <div class="only-month">
+    <div class="label">Month</div>
+    <select id="month"></select>
+    <div class="label">Rank by</div>
+    <div class="seg" id="metric">
+      <button data-v="level" class="on">Search</button><button data-v="media">Media</button><button data-v="mom">Growth</button>
+    </div>
+    <p class="hint"><b>Search</b>: Google search interest, i.e. consumer demand. <b>Media</b>: number of beauty-media articles mentioning the brand. <b>Growth</b>: search change versus the previous month (very small brands excluded; tiny bases make percentages meaningless).</p>
+  </div>
+
+  <div class="only-trend">
+    <div class="label">Brand pool</div>
+    <label class="check"><input type="checkbox" id="useDefault" checked> Include the default Sephora / Ulta pool <span id="capDefault" class="hint" style="margin:0"></span></label>
+    <textarea id="custom" rows="4">Rhode
 Saie
 Merit
 Haus Labs</textarea>
-  <p class="hint" id="capCustom"></p>
-
-  <div class="label">Fallback</div>
-  <label class="check"><input type="checkbox" id="useFallback" checked> Use the monitoring keyword library when fewer than 5 live trends match</label>
-
-  <div class="label">Extra live terms</div>
-  <textarea id="extra" rows="3" placeholder="e.g. rare beauty blush viral"></textarea>
-  <p class="hint">Optional. Terms you saw on Google Trends are scored together with the snapshot.</p>
-
-  <button class="run" id="runBtn">Run analysis</button>
-  <button class="ghost" id="clearBtn">Clear</button>
+    <p class="hint" id="capCustom"></p>
+    <div class="label">Fallback</div>
+    <label class="check"><input type="checkbox" id="useFallback" checked> Use the monitoring keyword library when fewer than 5 live trends match</label>
+    <div class="label">Extra live terms</div>
+    <textarea id="extra" rows="3" placeholder="e.g. rare beauty blush viral"></textarea>
+    <button class="run" id="runBtn">Run analysis</button>
+  </div>
 </aside>
 
-<main id="out">
-  <div class="empty">Choose your settings, then run the analysis.</div>
+<main>
+  <section id="monthOut" class="only-month"><div class="empty">Loading monthly search interest…</div></section>
+  <section id="trendOut" class="only-trend"><div class="empty">Choose your settings, then run the analysis.<br><span class="hint">This tab matches brands against today's Google Trends trending searches. Beauty brands rarely appear there, so the monthly view is usually the more useful one.</span></div></section>
 </main>
 </div>
 
@@ -199,77 +216,195 @@ function runAnalysis({geo, cats, useFallback, useDefault, custom, liveTerms}){
           fallback_used: fallback.length > 0, progress_logs: logs, raw_live_terms: liveTerms.slice(0,50), brand_pool: pool};
 }
 
-// ======== Snapshot from the scheduled GitHub Action ========
+
+
+// ======== Shared UI state ========
+function $(id){ return document.getElementById(id); }
+let cat = 'makeup', metric = 'level';
+const catOk = c => cat === 'both' || (cat === 'makeup' ? c.includes('M') : c.includes('S'));
+function seg(id, set){ document.querySelectorAll(`#${id} button`).forEach(b => b.onclick = () => { set(b.dataset.v); document.querySelectorAll(`#${id} button`).forEach(x => x.classList.toggle('on', x === b)); refresh(); }); }
+seg('cat', v => cat = v); seg('metric', v => metric = v);
+document.querySelectorAll('nav button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('nav button').forEach(x => x.classList.toggle('on', x === b));
+  document.body.classList.toggle('trend', b.dataset.tab === 'trend');
+  window.dispatchEvent(new Event('resize'));
+});
+$('geo').onchange = () => refresh();
+$('month').onchange = () => renderMonthly();
+function refresh(){ renderMonthly(); if ($('trendOut').dataset.ran) runTrend(); }
+
+// ======== Monthly search interest ========
+const INTEREST_URL = 'https://raw.githubusercontent.com/aubrie-bot/beauty-scraper/master/data/interest.json';
+let interest = null;
+const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const monthLabel = k => { const [y,m] = k.split('-'); return `${MONTHS[+m-1]} ${y}`; };
+const fmtPct = v => (v > 0 ? '+' : '') + v.toFixed(0) + '%';
+const fmtIdx = v => v >= 100 ? Math.round(v).toLocaleString() : v.toFixed(1);
+
+function spark(vals, upto){
+  const v = vals.slice(0, upto + 1).map(x => x ?? 0), w = 96, h = 26;
+  const max = Math.max(...v, 1e-9), step = w / Math.max(v.length - 1, 1);
+  const pts = v.map((x,i) => `${(i*step).toFixed(1)},${(h - 2 - (x/max)*(h-4)).toFixed(1)}`).join(' ');
+  const last = pts.split(' ').pop().split(',');
+  return `<svg class="spark" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><polyline points="${pts}" fill="none" stroke="#8fb3cf" stroke-width="1.6"/><circle cx="${last[0]}" cy="${last[1]}" r="2.4" fill="#6f4e37"/></svg>`;
+}
+
+const MEDIA_URL = 'https://raw.githubusercontent.com/aubrie-bot/beauty-scraper/master/data/media.json';
+let media = null;
+fetch(MEDIA_URL, {cache:'no-store'}).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(j => { media = j; renderMonthly(); }).catch(() => {});
+
+fetch(INTEREST_URL, {cache:'no-store'}).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(j => {
+  interest = j;
+  const sel = $('month'); const partial = new Set(j.partial_months || []);
+  sel.innerHTML = j.months.map(k => `<option value="${k}">${monthLabel(k)}${partial.has(k) ? ' (partial)' : ''}</option>`).reverse().join('');
+  const lastFull = [...j.months].reverse().find(k => !partial.has(k)); if (lastFull) sel.value = lastFull;
+  const when = new Date(j.generated_at*1000).toLocaleDateString([], {dateStyle:'medium'});
+  $('snap').textContent = `Search data updated ${when} (weekly)  ·  media mentions updated daily  ·  ${Object.keys(j.geos.US || {}).length} brands`;
+  renderMonthly();
+}).catch(() => {
+  $('snap').textContent = 'Monthly data not available yet.';
+  $('monthOut').innerHTML = '<div class="empty">The monthly search-interest data has not been generated yet. It is produced weekly by a GitHub Action; check back after its next run.</div>';
+});
+
+const normName = x => x.normalize('NFKD').replace(/[^\w]/g,'').toLowerCase();
+const qualified = r => normName(r.d.query) !== normName(r.name);
+function mediaFor(k, geo){
+  const m = media && media.months && media.months[k];
+  return {counts: (m && m.brands && m.brands[geo]) || {}, total: (m && m.total && m.total[geo]) || 0, sources: (m && m.sources && m.sources[geo]) || []};
+}
+
+function renderMonthly(){
+  if (!interest) return;
+  const geo = $('geo').value, data = interest.geos[geo];
+  if (!data){ $('monthOut').innerHTML = `<div class="empty">No data for ${geo} in the latest run.</div>`; return; }
+  const k = $('month').value, mi = interest.months.indexOf(k), prevK = interest.months[mi - 1];
+  const partial = (interest.partial_months || []).includes(k);
+  const M = mediaFor(k, geo), hasMedia = !!media;
+  const MIN_BASE = 5;
+  let rows = Object.entries(data).filter(([,d]) => catOk(d.cats)).map(([name, d]) => {
+    const v = d.monthly[mi], p = mi > 0 ? d.monthly[mi-1] : null;
+    const mom = (v != null && p != null && p >= MIN_BASE) ? 100*(v - p)/p : null;
+    return {name, d, v: v ?? 0, mom, art: M.counts[name] || 0};
+  });
+  if (metric === 'mom') rows = rows.filter(r => r.mom != null).sort((a,b) => b.mom - a.mom || a.name.localeCompare(b.name));
+  else if (metric === 'media') rows.sort((a,b) => b.art - a.art || b.v - a.v || a.name.localeCompare(b.name));
+  else rows.sort((a,b) => b.v - a.v || a.name.localeCompare(b.name));
+  const key = r => metric === 'mom' ? Math.round(r.mom) : metric === 'media' ? r.art : Math.round(r.v*10);
+  rows.forEach((r,i) => r.rank = (i && key(r) === key(rows[i-1])) ? rows[i-1].rank : i + 1);
+
+  const riser = rows.filter(r => r.mom != null).sort((a,b) => b.mom - a.mom)[0];
+  const top = [...rows].sort((a,b) => b.v - a.v)[0];
+  const covered = [...rows].sort((a,b) => b.art - a.art)[0];
+  let h = `<div class="stats">
+    <div class="stat"><div class="k">Month</div><div class="v">${monthLabel(k)}</div><div class="s">${partial ? 'Partial — month in progress' : 'Complete month'}</div></div>
+    <div class="stat"><div class="k">Most searched</div><div class="v">${top ? esc(top.name) : '—'}</div><div class="s">${top ? 'Search index ' + fmtIdx(top.v) : ''}</div></div>
+    <div class="stat"><div class="k">Most covered by media</div><div class="v">${covered && covered.art ? esc(covered.name) : '—'}</div><div class="s">${covered && covered.art ? covered.art + ' articles' : 'No media data for this month'}</div></div>
+    <div class="stat"><div class="k">Fastest growing search</div><div class="v">${riser ? esc(riser.name) : '—'}</div><div class="s">${riser ? fmtPct(riser.mom) + ' vs ' + monthLabel(prevK) : 'No previous month'}</div></div></div>`;
+  h += `<div class="notice"><b>Search index:</b> 100 = ${esc(interest.anchor)}'s average monthly Google search interest in ${geo} over the past 12 months; 250 means about 2.5 times as many searches. <b>Media:</b> ${hasMedia ? (M.total ? `${M.total.toLocaleString()} articles from ${M.sources.length} ${geo} beauty publications scanned this month.` : `no articles collected for ${monthLabel(k)}.`) : 'loading…'}${hasMedia && media.collection_started && k < media.collection_started.slice(0,7) ? ` Daily media collection began ${media.collection_started}; earlier months contain only what the feeds' archives still offered, so they undercount.` : ''}${partial ? ' <b>This month is still in progress.</b>' : ''}</div>`;
+
+  const title = metric === 'mom' ? 'Fastest growing search' : metric === 'media' ? 'Most covered by beauty media' : 'Most searched';
+  h += `<h2>${title} · ${monthLabel(k)}</h2><p class="sub">${rows.length} brands. Click a brand for how it is measured, its 12-month history and recent headlines.</p><div class="rank-list">`;
+  if (!rows.length) h += `<div class="empty" style="border:0">No brands to rank for this selection.</div>`;
+  const heads = (media && media.headlines && media.headlines[geo]) || {};
+  rows.forEach(r => {
+    const tie = rows.filter(x => x.rank === r.rank).length > 1;
+    const cats = r.d.cats === 'MS' ? 'Makeup · Skincare' : r.d.cats === 'M' ? 'Makeup' : 'Skincare';
+    const hl = (heads[r.name] || []).slice(0, 3);
+    h += `<div class="row" onclick="if(event.target.tagName!=='A')this.classList.toggle('open')">
+      <div class="pos">${tie ? '=' : ''}${r.rank}</div>
+      <div><div class="brand">${esc(r.name)}</div><div class="tags"><span class="tag">${cats}</span>${r.d.low_precision ? '<span class="tag warn">low search volume, approximate</span>' : ''}${r.d.stale ? '<span class="tag warn">from previous run</span>' : ''}</div></div>
+      <div class="num"><b>${fmtIdx(r.v)}</b>search</div>
+      <div class="num chg"><b class="${r.mom > 0 ? 'up' : r.mom < 0 ? 'down' : ''}">${r.mom == null ? '—' : fmtPct(r.mom)}</b>vs ${prevK ? MONTHS[+prevK.split('-')[1]-1] : '—'}</div>
+      <div class="num"><b>${hasMedia ? r.art : '—'}</b>articles</div>
+      <div class="hide-sm">${spark(r.d.monthly, mi)}</div>
+      <div class="detail">Search measured as the term “${esc(r.d.query)}” within Google's Beauty &amp; Fitness category${qualified(r) ? ' — a qualified term, because the bare name is a common word or a fashion house; it likely undercounts this brand' : ''}.<br>${interest.months.slice(0, mi+1).map((m,i) => `${monthLabel(m)}: ${r.d.monthly[i] == null ? '—' : fmtIdx(r.d.monthly[i])}`).join(' &nbsp;·&nbsp; ')}
+        ${hl.length ? `<div class="hl">Recent headlines: ${hl.map(x => `<br><a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a> — ${esc(x.s)}, ${esc(x.d)}`).join('')}</div>` : ''}</div></div>`;
+  });
+  h += `</div>`;
+
+  h += `<h2>Search versus media</h2><p class="sub">Each dot is a brand in ${monthLabel(k)}. Up-left: searched a lot but little media coverage (organic demand). Down-right: heavy coverage but modest search (media-driven). Dashed lines are medians.</p><div class="panel"><div id="scatter" style="height:440px"></div></div>`;
+  h += `<h2>12-month search trend</h2><p class="sub">Top 6 brands by search in ${monthLabel(k)}. Click legend entries to hide or show lines.</p><div class="panel"><div id="mchart" style="height:380px"></div></div>`;
+  h += `<h2>Data</h2><div style="overflow-x:auto"><table><tr><th>Brand</th>${interest.months.map(m => `<th>${MONTHS[+m.split('-')[1]-1]} ${m.slice(2,4)}</th>`).join('')}<th>Articles ${MONTHS[+k.split('-')[1]-1]}</th></tr>` +
+    [...rows].sort((a,b) => b.v - a.v).map(r => `<tr><td>${esc(r.name)}</td>${r.d.monthly.map((x,i) => `<td style="${i===mi?'background:#f6efe7;font-weight:600':''}">${x == null ? '—' : fmtIdx(x)}</td>`).join('')}<td>${hasMedia ? r.art : '—'}</td></tr>`).join('') + `</table></div>`;
+  const feeds = (media && media.feeds) || [];
+  h += `<details class="more"><summary>Method</summary><p><b>Search.</b> Google Trends interest over time, past 12 months, category Beauty &amp; Fitness, region ${geo}. Google scales each request to 0–100 and compares at most five terms at once, so every request includes ${esc(interest.anchor)} as a common anchor and is rescaled to it. Every brand is measured the same way, as a search term within the Beauty &amp; Fitness category; names that are common words or fashion houses use a qualified term (for example “rhode skin”, “dior beauty”), which undercounts them somewhat. Google topic entities were tested and not used, because the matches were inconsistent (single products for some brands, whole fashion groups for others). Small brands are re-measured against a smaller bridge brand${interest.bridges && interest.bridges[geo] ? ` (${esc(interest.bridges[geo])})` : ''} so Google's rounding does not flatten them to zero. Weekly values are averaged into calendar months.</p>
+    <p><b>Media.</b> Articles from the RSS feeds of beauty and fashion publications, collected daily; an article counts once per brand it mentions in its headline, summary or text. Names that are ordinary words (Fresh, Merit, MAC, Rhode, Tarte) only count in a brand context. This measures editorial and PR attention, which can differ sharply from consumer demand.</p>
+    ${feeds.length ? `<p>Feeds in the latest run: ${feeds.map(f => `${esc(f.name)} (${f.geo}${f.ok ? '' : ', unavailable'})`).join(', ')}.</p>` : ''}
+    ${interest.errors && interest.errors.length ? `<p>Last search run notes: ${interest.errors.map(esc).join('; ')}</p>` : ''}</details>`;
+  $('monthOut').innerHTML = h;
+
+  const base = {paper_bgcolor:'rgba(0,0,0,0)', plot_bgcolor:'rgba(0,0,0,0)', font:{family:'Inter, system-ui, sans-serif', color:'#3b2a20', size:12}};
+  // Scatter: media articles (x) vs search index (y), log scales
+  const pts = rows.filter(r => r.v > 0);
+  if (hasMedia && pts.length){
+    const med = a => { const s = [...a].sort((x,y)=>x-y); return s[Math.floor(s.length/2)]; };
+    const mx = med(pts.map(r => r.art + 1)), my = med(pts.map(r => r.v));
+    Plotly.newPlot('scatter', [{x: pts.map(r => r.art + 1), y: pts.map(r => r.v), text: pts.map(r => r.name), mode:'markers+text',
+      textposition:'top center', textfont:{size:10, color:'#8a7565'}, marker:{size:9, color: pts.map(r => (r.v >= my) === (r.art + 1 < mx) ? (r.v >= my ? '#4f7a99' : '#b08968') : '#6f4e37'), opacity:.85, line:{color:'#fffdfa', width:1}},
+      hovertemplate:'%{text}<br>Search index %{y:.1f}<br>Articles %{customdata}<extra></extra>', customdata: pts.map(r => r.art)}],
+      {...base, margin:{t:10,l:60,r:20,b:50}, showlegend:false,
+       xaxis:{type:'log', title:{text:'Media articles + 1 (log scale)', font:{size:11}}, gridcolor:'#efe6dc'},
+       yaxis:{type:'log', title:{text:'Search index (log scale)', font:{size:11}}, gridcolor:'#e3d8cc'},
+       shapes:[{type:'line', x0:mx, x1:mx, yref:'paper', y0:0, y1:1, line:{color:'#b08968', dash:'dash', width:1}},
+               {type:'line', xref:'paper', x0:0, x1:1, y0:my, y1:my, line:{color:'#b08968', dash:'dash', width:1}}],
+       annotations:[{xref:'paper', yref:'paper', x:0.01, y:0.99, text:'Organic demand', showarrow:false, font:{size:11, color:'#4f7a99'}, xanchor:'left'},
+                    {xref:'paper', yref:'paper', x:0.99, y:0.01, text:'Media-driven', showarrow:false, font:{size:11, color:'#b08968'}, xanchor:'right', yanchor:'bottom'}]},
+      {responsive:true, displayModeBar:false});
+  } else $('scatter').innerHTML = '<div class="empty" style="border:0">Media data not available yet.</div>';
+
+  const palette = ['#3b2a20','#6f4e37','#b08968','#4f7a99','#8fb3cf','#c9a98a'];
+  const top6 = [...rows].sort((a,b) => b.v - a.v).slice(0, 6);
+  Plotly.newPlot('mchart', top6.map((r,i) => ({x: interest.months.map(monthLabel), y: r.d.monthly, name: r.name, mode:'lines+markers',
+      line:{color: palette[i], width:2.2}, marker:{size:5}, hovertemplate:`${r.name}<br>%{x}: %{y:.1f}<extra></extra>`})),
+    {...base, margin:{t:10,l:50,r:20,b:50}, legend:{orientation:'h', y:-0.18},
+     xaxis:{gridcolor:'#efe6dc'}, yaxis:{title:{text:'Search index', font:{size:11}}, gridcolor:'#e3d8cc', zeroline:false},
+     shapes:[{type:'rect', xref:'x', yref:'paper', x0:mi-0.5, x1:mi+0.5, y0:0, y1:1, fillcolor:'#dbe8f2', opacity:.45, line:{width:0}, layer:'below'}]},
+    {responsive:true, displayModeBar:false});
+}
+
+// ======== Trending now (live Google Trends searches) ========
 const SNAP_URL = 'https://raw.githubusercontent.com/aubrie-bot/beauty-scraper/master/data/trends.json';
 let snapshot = {generated_at: 0, geos: {US: [], CA: []}};
-fetch(SNAP_URL, {cache:'no-store'}).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(j => {
-  snapshot = j;
-  const when = j.generated_at ? new Date(j.generated_at*1000).toLocaleString([], {dateStyle:'medium', timeStyle:'short'}) : 'never';
-  $('snap').textContent = `Snapshot ${when}  ·  US ${j.geos.US?.length||0} terms  ·  CA ${j.geos.CA?.length||0} terms  ·  refreshed every 6 hours`;
-}).catch(() => { $('snap').textContent = 'No Google Trends snapshot yet — results rely on the monitoring library and any terms you add.'; });
-
-// ======== UI ========
-function $(id){ return document.getElementById(id); }
-let cat = 'makeup';
-document.querySelectorAll('#cat button').forEach(b => b.onclick = () => { cat = b.dataset.v; document.querySelectorAll('#cat button').forEach(x => x.classList.toggle('on', x === b)); });
-const cats = () => cat === 'both' ? ['makeup','skincare'] : [cat];
+fetch(SNAP_URL, {cache:'no-store'}).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(j => { snapshot = j; }).catch(() => {});
+const trendCats = () => cat === 'both' ? ['makeup','skincare'] : [cat];
 function caps(){ $('capCustom').textContent = `${parseBrandInput($('custom').value).length} custom brands`; $('capDefault').textContent = `(${DEFAULT_BRANDS.length})`; }
 $('custom').addEventListener('input', caps); caps();
-
-$('runBtn').onclick = () => {
+$('runBtn').onclick = runTrend;
+function runTrend(){
   const geo = $('geo').value;
   const extra = $('extra').value.split(/\n+/).map(t => sanitize(t, 120)).filter(Boolean);
   const liveTerms = dedupe([...(snapshot.geos?.[geo] || []), ...extra]);
-  render(runAnalysis({geo, cats: cats(), useFallback: $('useFallback').checked, useDefault: $('useDefault').checked, custom: parseBrandInput($('custom').value), liveTerms}));
-};
-$('clearBtn').onclick = () => { $('out').innerHTML = '<div class="empty">Choose your settings, then run the analysis.</div>'; };
-
-function render(r){
+  $('trendOut').dataset.ran = '1';
+  renderTrend(runAnalysis({geo, cats: trendCats(), useFallback: $('useFallback').checked, useDefault: $('useDefault').checked, custom: parseBrandInput($('custom').value), liveTerms}));
+}
+function renderTrend(r){
   const agg = r.aggregated;
-  // Competition ranking: equal scores share a rank (1, 1, 1, 4 …)
   agg.forEach((it, i) => { it.rank = (i && it.total_score === agg[i-1].total_score) ? agg[i-1].rank : i + 1; });
   const tiedTop = agg.filter(a => a.rank === 1).length;
+  const when = snapshot.generated_at ? new Date(snapshot.generated_at*1000).toLocaleString([], {dateStyle:'medium', timeStyle:'short'}) : '—';
   let h = `<div class="stats">
-    <div class="stat"><div class="k">Live trend terms</div><div class="v">${r.live_terms_count}</div></div>
+    <div class="stat"><div class="k">Live trend terms</div><div class="v">${r.live_terms_count}</div><div class="s">Snapshot ${when}</div></div>
     <div class="stat"><div class="k">Matched to a brand</div><div class="v">${r.matched_live_count}</div></div>
     <div class="stat"><div class="k">Fallback</div><div class="v">${r.fallback_used ? 'On' : 'Off'}</div></div>
     <div class="stat"><div class="k">Brand pool</div><div class="v">${r.brand_pool.length}</div></div></div>`;
-  if (r.matched_live_count === 0 && agg.length){
-    h += `<div class="notice"><b>No live trend signal right now.</b> None of the current Google Trends searches mention a brand in the pool, so every score below comes from the fixed monitoring library. Treat it as a watch list, not a popularity ranking${tiedTop > 1 ? ` — ${tiedTop} brands are tied for first` : ''}.</div>`;
-  } else if (r.matched_live_count > 0){
-    h += `<div class="notice"><b>${r.matched_live_count} live trending search${r.matched_live_count > 1 ? 'es' : ''} matched.</b> Brands tagged <i>Live trend</i> appear in current Google Trends searches.</div>`;
-  }
-  if (!agg.length){ $('out').innerHTML = h + '<div class="empty" style="margin-top:20px">No matching brands. Try adding custom brands, choosing Both, or enabling the fallback.</div>'; return; }
-
+  if (r.matched_live_count === 0 && agg.length)
+    h += `<div class="notice"><b>No live trend signal right now.</b> None of today's trending Google searches mention a brand in the pool, so every score below comes from the fixed monitoring library. Treat it as a watch list, not a popularity ranking${tiedTop > 1 ? ` — ${tiedTop} brands are tied for first` : ''}. For popularity, use the Monthly search interest tab.</div>`;
+  else if (r.matched_live_count > 0)
+    h += `<div class="notice"><b>${r.matched_live_count} live trending search${r.matched_live_count > 1 ? 'es' : ''} matched.</b> Brands tagged <i>Live trend</i> appear in today's Google Trends searches.</div>`;
+  if (!agg.length){ $('trendOut').innerHTML = h + '<div class="empty" style="margin-top:20px">No matching brands. Try adding custom brands, choosing All, or enabling the fallback.</div>'; return; }
   h += `<h2>Ranking</h2><p class="sub">Click a brand to see the terms behind its score. Equal scores share a rank.</p><div class="rank-list">`;
   agg.forEach(it => {
     const tie = agg.filter(a => a.rank === it.rank).length > 1;
-    h += `<div class="row" onclick="this.classList.toggle('open')">
+    h += `<div class="row t" onclick="this.classList.toggle('open')">
       <div class="pos">${tie ? '=' : ''}${it.rank}</div>
       <div><div class="brand">${esc(sanitize(it.brand,100))}</div><div class="tags">${it.sources.map(s => `<span class="tag ${s==='google_trends_trending_now'?'live':''}">${SOURCE_LABEL[s]||esc(s)}</span>`).join('')}</div></div>
       <div class="num"><b>${it.total_score}</b>score</div>
       <div class="num"><b>${it.mention_count}</b>mentions</div>
-      <div class="detail">${it.top_items.map(t => `<div>${esc(sanitize(t.keyword,140))} — ${SOURCE_LABEL[t.source]||esc(t.source)}, ${t.trend_score}</div>`).join('')}</div></div>`;
+      <div class="detail">${it.top_items.map(t => `${esc(sanitize(t.keyword,140))} — ${SOURCE_LABEL[t.source]||esc(t.source)}, ${t.trend_score}`).join('<br>')}</div></div>`;
   });
-  h += `</div>`;
-
-  h += `<h2>Score distribution</h2><p class="sub">Top 20. Coffee = matched a live trend; blue = monitoring library only.</p><div class="panel"><div id="chart" style="height:${Math.max(300, Math.min(agg.length,20)*26+60)}px"></div></div>`;
-
-  h += `<h2>Data</h2><table><tr><th>Rank</th><th>Brand</th><th>Score</th><th>Mentions</th><th>Live hits</th><th>Sources</th></tr>` +
-    agg.map(p => `<tr><td>${p.rank}</td><td>${esc(sanitize(p.brand,100))}</td><td>${p.total_score}</td><td>${p.mention_count}</td><td>${p.live_hits}</td><td>${p.sources.map(s => SOURCE_LABEL[s]||esc(s)).join(', ')}</td></tr>`).join('') + `</table>`;
-  h += `<details class="more"><summary>Current brand pool</summary><p>${esc(r.brand_pool.join(', '))}</p></details>
-    <details class="more"><summary>Run log</summary>${r.progress_logs.map(l => `<p>${esc(l)}</p>`).join('')}</details>
-    <details class="more"><summary>Raw Google Trends terms</summary>${r.raw_live_terms.length ? '<ul>' + r.raw_live_terms.map(t => `<li>${esc(sanitize(t,120))}</li>`).join('') + '</ul>' : '<p>None captured.</p>'}</details>`;
-  $('out').innerHTML = h;
-
-  const top = agg.slice(0, 20).reverse();
-  Plotly.newPlot('chart', [{type:'bar', orientation:'h', y: top.map(a => a.brand), x: top.map(a => a.total_score),
-    marker:{color: top.map(a => a.live_hits ? '#6f4e37' : '#8fb3cf')},
-    hovertemplate:'%{y}<br>Score %{x}<extra></extra>'}],
-    {margin:{t:10,l:170,r:20,b:40}, paper_bgcolor:'rgba(0,0,0,0)', plot_bgcolor:'rgba(0,0,0,0)',
-     font:{family:'Inter, system-ui, sans-serif', color:'#3b2a20', size:12},
-     xaxis:{title:{text:'Score', font:{size:11}}, gridcolor:'#e3d8cc', zeroline:false}, yaxis:{automargin:true}, bargap:0.35},
-    {responsive:true, displayModeBar:false});
+  h += `</div><details class="more"><summary>Raw Google Trends terms</summary>${r.raw_live_terms.length ? '<ul>' + r.raw_live_terms.map(t => `<li>${esc(sanitize(t,120))}</li>`).join('') + '</ul>' : '<p>None captured.</p>'}</details>
+    <details class="more"><summary>Run log</summary>${r.progress_logs.map(l => `<p>${esc(l)}</p>`).join('')}</details>`;
+  $('trendOut').innerHTML = h;
 }
 </script>
 </body>
