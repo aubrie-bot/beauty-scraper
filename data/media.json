@@ -1,5 +1,5 @@
 {
- "generated_at": 1797557749,
+ "generated_at": 1797617544,
  "first_article": "2025-11-13",
  "collection_started": "2026-12-18",
  "feeds": [
@@ -8,28 +8,28 @@
    "geo": "US",
    "ok": true,
    "items": 30,
-   "new": 30
+   "new": 4
   },
   {
    "name": "Vogue",
    "geo": "US",
    "ok": true,
    "items": 29,
-   "new": 29
+   "new": 27
   },
   {
    "name": "Glamour",
    "geo": "US",
    "ok": true,
    "items": 30,
-   "new": 30
+   "new": 7
   },
   {
    "name": "Teen Vogue",
    "geo": "US",
    "ok": true,
    "items": 30,
-   "new": 30
+   "new": 3
   },
   {
    "name": "Byrdie",
@@ -50,42 +50,42 @@
    "geo": "US",
    "ok": true,
    "items": 10,
-   "new": 10
+   "new": 0
   },
   {
    "name": "ELLE",
    "geo": "US",
    "ok": true,
    "items": 50,
-   "new": 50
+   "new": 4
   },
   {
    "name": "Harper's Bazaar",
    "geo": "US",
    "ok": true,
    "items": 50,
-   "new": 50
+   "new": 0
   },
   {
    "name": "Cosmopolitan",
    "geo": "US",
    "ok": true,
    "items": 50,
-   "new": 50
+   "new": 5
   },
   {
    "name": "Women's Health",
    "geo": "US",
    "ok": true,
-   "items": 29,
-   "new": 29
+   "items": 30,
+   "new": 1
   },
   {
    "name": "Who What Wear",
    "geo": "US",
    "ok": true,
    "items": 50,
-   "new": 50
+   "new": 16
   },
   {
    "name": "Into The Gloss",
@@ -98,8 +98,8 @@
    "name": "WWD Beauty",
    "geo": "US",
    "ok": true,
-   "items": 400,
-   "new": 400
+   "items": 10,
+   "new": 1
   },
   {
    "name": "Beauty Independent",
@@ -112,36 +112,36 @@
    "name": "Glossy",
    "geo": "US",
    "ok": true,
-   "items": 800,
-   "new": 800
+   "items": 20,
+   "new": 0
   },
   {
    "name": "Coveteur",
    "geo": "US",
    "ok": true,
    "items": 40,
-   "new": 40
+   "new": 0
   },
   {
    "name": "Fashionista",
    "geo": "US",
    "ok": true,
    "items": 50,
-   "new": 50
+   "new": 8
   },
   {
    "name": "FASHION Magazine",
    "geo": "CA",
    "ok": true,
-   "items": 1200,
-   "new": 1200
+   "items": 30,
+   "new": 2
   },
   {
    "name": "Chatelaine",
    "geo": "CA",
    "ok": true,
-   "items": 1600,
-   "new": 1600
+   "items": 40,
+   "new": 3
   },
   {
    "name": "ELLE Canada",
@@ -154,8 +154,8 @@
    "name": "The Kit",
    "geo": "CA",
    "ok": true,
-   "items": 600,
-   "new": 600
+   "items": 15,
+   "new": 2
   },
   {
    "name": "Flare",
@@ -1572,9 +1572,9 @@
   },
   "2026-12": {
    "total": {
-    "US": 490,
-    "ALL": 606,
-    "CA": 116
+    "US": 566,
+    "ALL": 689,
+    "CA": 123
    },
    "sources": {
     "US": [
@@ -1623,46 +1623,49 @@
      "ANUA": 4,
      "Sol de Janeiro": 4,
      "The Ordinary": 3,
-     "Chanel Beauty": 22,
-     "Dior Beauty": 16,
-     "Rhode": 7,
+     "Clinique": 2,
+     "Lancôme": 3,
+     "Chanel Beauty": 25,
+     "Fenty Beauty": 3,
+     "MAC": 6,
+     "Merit": 5,
+     "Rhode": 8,
+     "YSL Beauty": 6,
+     "e.l.f.": 3,
+     "Bobbi Brown": 4,
+     "Charlotte Tilbury": 8,
+     "Hourglass": 4,
+     "Makeup by Mario": 5,
+     "Morphe": 2,
+     "Saie": 6,
+     "Armani Beauty": 3,
+     "OUAI": 4,
+     "Dior Beauty": 19,
+     "Tom Ford Beauty": 13,
+     "Ami Colé": 1,
+     "Estée Lauder": 6,
+     "Drunk Elephant": 2,
+     "Innisfree": 1,
+     "L'Oréal": 12,
+     "Patrick Ta": 2,
      "Glossier": 4,
-     "Hourglass": 2,
-     "Morphe": 1,
      "NARS": 2,
      "Rare Beauty": 7,
-     "Saie": 5,
-     "Fenty Beauty": 2,
      "Tatcha": 2,
      "NYX": 2,
-     "Tom Ford Beauty": 12,
-     "Armani Beauty": 2,
-     "Charlotte Tilbury": 5,
      "Haus Labs": 2,
-     "Makeup by Mario": 4,
      "Maybelline": 2,
      "Aquaphor": 2,
      "Anastasia Beverly Hills": 1,
      "Benefit Cosmetics": 2,
-     "L'Oréal": 11,
-     "YSL Beauty": 5,
      "Natasha Denona": 1,
      "Shiseido": 3,
-     "e.l.f.": 2,
-     "Clinique": 1,
      "Pat McGrath Labs": 1,
-     "MAC": 4,
-     "Bobbi Brown": 3,
-     "Estée Lauder": 5,
-     "Lancôme": 2,
-     "Merit": 3,
      "Huda Beauty": 2,
      "Kosas": 1,
      "Milk Makeup": 1,
-     "OUAI": 3,
      "Tower 28": 2,
      "Laura Mercier": 1,
-     "Patrick Ta": 1,
      "Urban Decay": 2,
      "COSRX": 2,
      "Laneige": 1,
@@ -1675,46 +1678,49 @@
      "ANUA": 4,
      "Sol de Janeiro": 6,
      "The Ordinary": 4,
-     "Chanel Beauty": 34,
-     "Dior Beauty": 24,
-     "Rhode": 9,
+     "Clinique": 4,
+     "Lancôme": 4,
+     "Chanel Beauty": 37,
+     "Fenty Beauty": 3,
+     "MAC": 6,
+     "Merit": 5,
+     "Rhode": 10,
+     "YSL Beauty": 10,
+     "e.l.f.": 4,
+     "Bobbi Brown": 5,
+     "Charlotte Tilbury": 9,
+     "Hourglass": 4,
+     "Makeup by Mario": 5,
+     "Morphe": 2,
+     "Saie": 6,
+     "Armani Beauty": 5,
+     "OUAI": 4,
+     "Dior Beauty": 28,
+     "Tom Ford Beauty": 14,
+     "Ami Colé": 1,
+     "Estée Lauder": 8,
+     "Drunk Elephant": 2,
+     "Innisfree": 1,
+     "L'Oréal": 12,
+     "Patrick Ta": 2,
+     "Tatcha": 4,
      "Glossier": 4,
-     "Hourglass": 2,
-     "Morphe": 1,
      "NARS": 4,
      "Rare Beauty": 8,
-     "Saie": 5,
-     "Fenty Beauty": 2,
-     "Tatcha": 3,
      "NYX": 2,
-     "Tom Ford Beauty": 13,
-     "Armani Beauty": 4,
-     "Charlotte Tilbury": 6,
      "Haus Labs": 3,
-     "Makeup by Mario": 4,
      "Maybelline": 2,
      "Aquaphor": 2,
      "Anastasia Beverly Hills": 1,
      "Benefit Cosmetics": 2,
-     "L'Oréal": 11,
-     "YSL Beauty": 9,
      "Natasha Denona": 1,
      "Shiseido": 4,
-     "e.l.f.": 3,
-     "Clinique": 3,
      "Pat McGrath Labs": 1,
-     "MAC": 4,
-     "Bobbi Brown": 4,
-     "Estée Lauder": 7,
-     "Lancôme": 3,
-     "Merit": 3,
      "Huda Beauty": 2,
      "Kosas": 1,
      "Milk Makeup": 1,
-     "OUAI": 3,
      "Tower 28": 2,
      "Laura Mercier": 1,
-     "Patrick Ta": 1,
      "Urban Decay": 2,
      "COSRX": 2,
      "Laneige": 1,
@@ -1724,10 +1730,11 @@
      "CeraVe": 1
     },
     "CA": {
+     "Dior Beauty": 9,
+     "Tatcha": 2,
      "Haus Labs": 1,
      "e.l.f.": 1,
      "Chanel Beauty": 12,
-     "Dior Beauty": 8,
      "Bobbi Brown": 1,
      "Estée Lauder": 2,
      "Shiseido": 1,
@@ -1738,7 +1745,6 @@
      "Charlotte Tilbury": 1,
      "NARS": 2,
      "Rhode": 2,
-     "Tatcha": 1,
      "The Ordinary": 1,
      "Clinique": 2,
      "Lancôme": 1,
@@ -1839,7 +1845,89 @@
      "d": "2026-07-15"
     }
    ],
+   "Clinique": [
+    {
+     "t": "I Shop For A Living— These Are The Anthropologie, Shopbop, and Ulta Items I’m Eyeing This Week",
+     "u": "https://www.whowhatwear.com/fashion/shopping/best-anthropologie-shopbop-ulta-items-december-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "It’s Time To Lock In—These 29 Last-Minute Stocking Stuffers Will Make Everyone Jealous of Each Other",
+     "u": "https://www.whowhatwear.com/fashion/shopping/best-last-minute-stocking-stuffer-gifts-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-16"
+    },
+    {
+     "t": "Lorne Lucree, Wizard Wellness | Glossy 50 2026",
+     "u": "https://www.glossy.co/beauty/wellness/lorne-lucree-wizard-wellness-glossy-50-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-11-26"
+    },
+    {
+     "t": "The Latest Beauty Executive Moves at Front Row, the Estée Lauder Cos. and More",
+     "u": "https://wwd.com/beauty-industry-news/beauty-features/beauty-executive-moves-november-2026-1239398638/",
+     "s": "WWD Beauty",
+     "d": "2026-11-10"
+    },
+    {
+     "t": "Jo Malone and Tom Ford are now ‘billion-dollar brands’ as the Estée Lauder Companies reports return to sales growth",
+     "u": "https://www.glossy.co/beauty/jo-malone-and-tom-ford-are-now-billion-dollar-brands-as-the-estee-lauder-companies-reports-return-to-sales-growth/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-08-19"
+    }
+   ],
+   "Lancôme": [
+    {
+     "t": "I Shop For A Living— These Are The Anthropologie, Shopbop, and Ulta Items I’m Eyeing This Week",
+     "u": "https://www.whowhatwear.com/fashion/shopping/best-anthropologie-shopbop-ulta-items-december-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "9 Best Lancôme Products 2026 to Upgrade Your Routines",
+     "u": "https://www.allure.com/story/best-lancome-makeup-skin-care",
+     "s": "Allure",
+     "d": "2026-12-15"
+    },
+    {
+     "t": "A Bouncy Blowout Between Art Basel Plans? K18 Had a Chair for That",
+     "u": "https://coveteur.com/k18-casa-vayner-art-basel",
+     "s": "Coveteur",
+     "d": "2026-12-09"
+    },
+    {
+     "t": "EXCLUSIVE: Lancôme Is Launching the ‘I’m Fine’ Women’s Mental Health Program",
+     "u": "https://wwd.com/beauty-industry-news/beauty-features/lancome-womens-mental-health-program-im-fine-launch-1239319661/",
+     "s": "WWD Beauty",
+     "d": "2026-10-08"
+    },
+    {
+     "t": "L’Oréal-owned Lancôme is leveraging longevity in prestige skin care under veteran exec Vania Lacascade",
+     "u": "https://www.glossy.co/beauty/loreal-owned-lancome-is-leveraging-longevity-in-prestige-skin-care-under-veteran-exec-vania-lacascade/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-05-21"
+    }
+   ],
    "Chanel Beauty": [
+    {
+     "t": "This, This, and This Are the First Things I'm Buying in 2027",
+     "u": "https://www.whowhatwear.com/fashion/shopping/what-to-buy-from-ralph-lauren-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Here's the Paris Haute Couture Week Spring 2027 Provisional Calendar",
+     "u": "https://fashionista.com/2026/12/paris-haute-couture-week-january-2027-schedule",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "The 22 Best Fashion Ad Campaigns of 2026",
+     "u": "https://fashionista.com/2026/12/best-fashion-ad-campaigns-2026",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
     {
      "t": "Souvenir Chic: Juergen Teller Shoots Couture on the Sidewalks of Paris",
      "u": "https://www.vogue.com/article/juergen-teller-paris-sidewalk-couture",
@@ -1851,59 +1939,111 @@
      "u": "https://www.vogue.com/article/what-moms-are-gifting-nannies-this-holiday-season",
      "s": "Vogue",
      "d": "2026-12-17"
-    },
-    {
-     "t": "They're Here: The Only 2027 Dress Trends Fashion People Will Wear",
-     "u": "https://www.whowhatwear.com/fashion/dresses/dress-trends-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "72 Hours in a Private Chalet in Courchevel With Alo",
-     "u": "https://www.whowhatwear.com/living/travel/alo-winter-atelier-courchevel-trip-recap-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "15 Best Chanel Beauty Products 2026, According to Editors",
-     "u": "https://www.allure.com/story/best-chanel-beauty-products",
-     "s": "Allure",
-     "d": "2026-12-16"
     }
    ],
-   "Dior Beauty": [
+   "Fenty Beauty": [
     {
-     "t": "Souvenir Chic: Juergen Teller Shoots Couture on the Sidewalks of Paris",
-     "u": "https://www.vogue.com/article/juergen-teller-paris-sidewalk-couture",
-     "s": "Vogue",
-     "d": "2026-12-17"
+     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
+     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
     },
     {
-     "t": "Beautiful Winter Blush Is My Thing—6 Makeup Artist-Approved Trends I'm Adding to My \"Must-Try\" List",
-     "u": "https://www.whowhatwear.com/beauty/makeup/winter-2026-blush-trends",
+     "t": "Jennifer Hudson on Beauty Stocking Stuffers and What She Really Thinks of *That* LV Bag From Sex and the City",
+     "u": "https://www.whowhatwear.com/beauty/jennifer-hudson-ulta-beauty-holiday-interview",
      "s": "Who What Wear",
      "d": "2026-12-17"
     },
     {
-     "t": "They're Here: The Only 2027 Dress Trends Fashion People Will Wear",
-     "u": "https://www.whowhatwear.com/fashion/dresses/dress-trends-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
+     "t": "Crowd-Pleasing Nordstrom Gifts On Sale For Everyone On Your List",
+     "u": "https://www.refinery29.com/en-us/best-nordstrom-gifts-sale?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-10"
     },
     {
-     "t": "How Dune: Part Three's Costume Designer Built the Wardrobe of Arrakis",
-     "u": "https://www.whowhatwear.com/living/who-what-wear-podcast-jacqueline-west",
+     "t": "Veteran exec Jaimee Holmes unpacks ‘eye patch gate’ and why innovation spurred Fel Beauty’s quick Sephora sell out",
+     "u": "https://www.glossy.co/podcasts/veteran-exec-jaimee-holmes-unpacks-eye-patch-gate-and-why-innovation-spurred-fel-beautys-quick-sephora-sell-out/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-10-01"
+    },
+    {
+     "t": "Fenty Beauty Reinvents Foundation: Rihanna Unveils Pro Filt’r Fluid Flex Formula",
+     "u": "https://wwd.com/beauty-industry-news/color-cosmetics/fenty-beauty-foundation-rihanna-pro-filtr-fluid-flex-1239128037/",
+     "s": "WWD Beauty",
+     "d": "2026-08-19"
+    }
+   ],
+   "MAC": [
+    {
+     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
+     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "It's My Job to Find the Best Makeup Products—These 11 Eyeshadows Never, Ever Miss",
+     "u": "https://www.whowhatwear.com/beauty/makeup/best-eyeshadows",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "The Reviews Are In: These Were the Top 10 Beauty Launches of 2026, Period",
+     "u": "https://www.whowhatwear.com/beauty/best-beauty-launches-of-2026",
      "s": "Who What Wear",
      "d": "2026-12-16"
     },
     {
-     "t": "Reporting for Duty: 2027’s New Style Guard",
-     "u": "https://www.whowhatwear.com/fashion/celebrity-style/rising-stars-fashion-2027",
+     "t": "From Bleached Brows To Bieber Collabs, These Were The Standout Beauty Moments Of 2026",
+     "u": "https://coveteur.com/best-beauty-moments-2026",
+     "s": "Coveteur",
+     "d": "2026-12-15"
+    },
+    {
+     "t": "Must Read: Depop CEO Peter Semple Exits, The Quality Group Buys Kourtney Kardashian's Lemme",
+     "u": "https://fashionista.com/2026/12/depop-ceo-peter-semple-exits",
+     "s": "Fashionista",
+     "d": "2026-12-15"
+    }
+   ],
+   "Merit": [
+    {
+     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
+     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
      "s": "Who What Wear",
-     "d": "2026-12-16"
+     "d": "2026-12-18"
+    },
+    {
+     "t": "It's My Job to Find the Best Makeup Products—These 11 Eyeshadows Never, Ever Miss",
+     "u": "https://www.whowhatwear.com/beauty/makeup/best-eyeshadows",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "The 15 Most-Purchased Beauty Products Of 2026, According To R29 Readers",
+     "u": "https://www.refinery29.com/en-us/most-wanted-best-selling-beauty-products-2026?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-15"
+    },
+    {
+     "t": "How to Build a Beauty Brand That Stands Out in a Crowded Market (Best of 2026)",
+     "u": "https://fashionista.com/2026/12/how-to-build-a-beauty-brand-to-stand-out-2",
+     "s": "Fashionista",
+     "d": "2026-12-10"
+    },
+    {
+     "t": "The Data Is In: These Are The 29 Best Products To Gift, According To Readers",
+     "u": "https://www.refinery29.com/en-us/most-wanted-best-selling-products-holiday-gifts?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-09"
     }
    ],
    "Rhode": [
+    {
+     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
+     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
     {
      "t": "Last Month, Readers Carted Up Big Ticket Items On Sale (& Lots of Pants)",
      "u": "https://www.refinery29.com/en-us/most-wanted-best-selling-products-november-2026?utm_source=feed&utm_medium=rss",
@@ -1927,12 +2067,522 @@
      "u": "https://www.whowhatwear.com/beauty/most-popular-beauty-products-2026",
      "s": "Who What Wear",
      "d": "2026-12-16"
+    }
+   ],
+   "YSL Beauty": [
+    {
+     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
+     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
     },
     {
-     "t": "From Bleached Brows To Bieber Collabs, These Were The Standout Beauty Moments Of 2026",
-     "u": "https://coveteur.com/best-beauty-moments-2026",
-     "s": "Coveteur",
+     "t": "72 Hours in a Private Chalet in Courchevel With Alo",
+     "u": "https://www.whowhatwear.com/living/travel/alo-winter-atelier-courchevel-trip-recap-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "The 15 Most-Purchased Beauty Products Of 2026, According To R29 Readers",
+     "u": "https://www.refinery29.com/en-us/most-wanted-best-selling-beauty-products-2026?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
      "d": "2026-12-15"
+    },
+    {
+     "t": "Is YSL Beauty’s New Lip Stain Worth the Hype? We Tried It Before Everyone Else",
+     "u": "https://coveteur.com/ysl-lovenude-lip-stain-review",
+     "s": "Coveteur",
+     "d": "2026-12-14"
+    },
+    {
+     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
+     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-11"
+    }
+   ],
+   "e.l.f.": [
+    {
+     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
+     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "The e.l.f. Cosmetics Gift Edit for Everyone in Your Group Chat",
+     "u": "https://www.cosmopolitan.com/style-beauty/a74602653/the-elf-cosmetics-gift-edit-for-everyone-in-your-group-chat/",
+     "s": "Cosmopolitan",
+     "d": "2026-12-16"
+    },
+    {
+     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
+     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-11"
+    },
+    {
+     "t": "‘There is still a little bit more risk aversion’: How beauty M&A is shaping up for 2027",
+     "u": "https://www.glossy.co/beauty/there-is-still-a-little-bit-more-risk-aversion-how-beauty-ma-is-shaping-up-for-2027/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-11-30"
+    },
+    {
+     "t": "Inside E.l.f.’s 5-days-a-week Twitch strategy",
+     "u": "https://www.glossy.co/beauty/elf-twitch-livestreaming-strategy/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-11-30"
+    }
+   ],
+   "Bobbi Brown": [
+    {
+     "t": "It's My Job to Find the Best Makeup Products—These 11 Eyeshadows Never, Ever Miss",
+     "u": "https://www.whowhatwear.com/beauty/makeup/best-eyeshadows",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "POV Beauty's CEO on Entering Sephora While Closing Its $15 Million Series A Round",
+     "u": "https://fashionista.com/2026/12/ani-hadjinian-pov-beauty-ceo-interview",
+     "s": "Fashionista",
+     "d": "2026-12-16"
+    },
+    {
+     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
+     "u": "https://coveteur.com/holiday-party-makeup-ideas",
+     "s": "Coveteur",
+     "d": "2026-12-14"
+    },
+    {
+     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
+     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-11"
+    },
+    {
+     "t": "Gaétane Baudry Joins Bobbi Brown to Lead Brand’s Next Growth Chapter",
+     "u": "https://wwd.com/beauty-industry-news/color-cosmetics/gaetane-baudry-joins-bobbi-brown-1239319698/",
+     "s": "WWD Beauty",
+     "d": "2026-10-08"
+    }
+   ],
+   "Charlotte Tilbury": [
+    {
+     "t": "It's My Job to Find the Best Makeup Products—These 11 Eyeshadows Never, Ever Miss",
+     "u": "https://www.whowhatwear.com/beauty/makeup/best-eyeshadows",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "I Scrolled Through Net-a-Porter, Zara and Space NK—Now My Dream Wish List Is Complete",
+     "u": "https://www.whowhatwear.com/fashion/shopping/net-a-porter-zara-space-nk-shopping-list-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Fashionista Editors' 28 Favorite Beauty Products of 2026",
+     "u": "https://fashionista.com/2026/12/best-beauty-products-2026-fashionista-editors",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "From Alex Cooper's \"Champagne Angel\" Makeup to Kylie Jenner's Fluttery VS Lashes: 3 Celeb Looks to Copy for NYE",
+     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-eve-makeup-looks",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "The Stats Don't Lie: These Were *Officially* the Most Popular Beauty Products of 2026",
+     "u": "https://www.whowhatwear.com/beauty/most-popular-beauty-products-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-16"
+    }
+   ],
+   "Hourglass": [
+    {
+     "t": "It's My Job to Find the Best Makeup Products—These 11 Eyeshadows Never, Ever Miss",
+     "u": "https://www.whowhatwear.com/beauty/makeup/best-eyeshadows",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "I Scrolled Through Net-a-Porter, Zara and Space NK—Now My Dream Wish List Is Complete",
+     "u": "https://www.whowhatwear.com/fashion/shopping/net-a-porter-zara-space-nk-shopping-list-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Beautiful Winter Blush Is My Thing—6 Makeup Artist-Approved Trends I'm Adding to My \"Must-Try\" List",
+     "u": "https://www.whowhatwear.com/beauty/makeup/winter-2026-blush-trends",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
+     "u": "https://coveteur.com/holiday-party-makeup-ideas",
+     "s": "Coveteur",
+     "d": "2026-12-14"
+    },
+    {
+     "t": "Carisa Janes’ New Beauty Concept Store Wants Guests to Linger",
+     "u": "https://wwd.com/beauty-industry-news/beauty-features/new-york-beauty-store-outside-in-nature-things-1239203608/",
+     "s": "WWD Beauty",
+     "d": "2026-09-10"
+    }
+   ],
+   "Makeup by Mario": [
+    {
+     "t": "It's My Job to Find the Best Makeup Products—These 11 Eyeshadows Never, Ever Miss",
+     "u": "https://www.whowhatwear.com/beauty/makeup/best-eyeshadows",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "From Alex Cooper's \"Champagne Angel\" Makeup to Kylie Jenner's Fluttery VS Lashes: 3 Celeb Looks to Copy for NYE",
+     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-eve-makeup-looks",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "Your Ultimate 2027 Beauty Horoscope — Decoded",
+     "u": "https://www.refinery29.com/en-us/2027-beauty-horoscope-products?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-16"
+    },
+    {
+     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
+     "u": "https://coveteur.com/holiday-party-makeup-ideas",
+     "s": "Coveteur",
+     "d": "2026-12-14"
+    },
+    {
+     "t": "How Hannah Montana Inspired an Entire Generation of Fashion and Beauty Professionals (Best of 2026)",
+     "u": "https://fashionista.com/2026/12/hannah-montana-anniversary-fashion-beauty-gen-z-influence-2",
+     "s": "Fashionista",
+     "d": "2026-12-14"
+    }
+   ],
+   "Morphe": [
+    {
+     "t": "It's My Job to Find the Best Makeup Products—These 11 Eyeshadows Never, Ever Miss",
+     "u": "https://www.whowhatwear.com/beauty/makeup/best-eyeshadows",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Beautiful Winter Blush Is My Thing—6 Makeup Artist-Approved Trends I'm Adding to My \"Must-Try\" List",
+     "u": "https://www.whowhatwear.com/beauty/makeup/winter-2026-blush-trends",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "Glossy Pop Newsletter: The influencers fueling the mass beauty comeback",
+     "u": "https://www.glossy.co/beauty/the-influencers-fueling-the-mass-beauty-comeback/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-06-05"
+    }
+   ],
+   "Saie": [
+    {
+     "t": "It's My Job to Find the Best Makeup Products—These 11 Eyeshadows Never, Ever Miss",
+     "u": "https://www.whowhatwear.com/beauty/makeup/best-eyeshadows",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Beautiful Winter Blush Is My Thing—6 Makeup Artist-Approved Trends I'm Adding to My \"Must-Try\" List",
+     "u": "https://www.whowhatwear.com/beauty/makeup/winter-2026-blush-trends",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "From Hero Bronzer to '90s French Twists—These Beauty Trends Will See a Chic Resurgence in 2027",
+     "u": "https://www.whowhatwear.com/beauty/beauty-trends-making-a-comeback-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "Your Ultimate 2027 Beauty Horoscope — Decoded",
+     "u": "https://www.refinery29.com/en-us/2027-beauty-horoscope-products?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-16"
+    },
+    {
+     "t": "The Reviews Are In: These Were the Top 10 Beauty Launches of 2026, Period",
+     "u": "https://www.whowhatwear.com/beauty/best-beauty-launches-of-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-16"
+    }
+   ],
+   "Armani Beauty": [
+    {
+     "t": "I Scrolled Through Net-a-Porter, Zara and Space NK—Now My Dream Wish List Is Complete",
+     "u": "https://www.whowhatwear.com/fashion/shopping/net-a-porter-zara-space-nk-shopping-list-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "From Alex Cooper's \"Champagne Angel\" Makeup to Kylie Jenner's Fluttery VS Lashes: 3 Celeb Looks to Copy for NYE",
+     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-eve-makeup-looks",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
+     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-11"
+    },
+    {
+     "t": "The 53 Best Cyber Monday 2026 Fragrance Deals to Round Out Your Collection",
+     "u": "https://www.harpersbazaar.com/beauty/health/a74548976/best-black-friday-cyber-monday-fragrance-sales-deals-2026/",
+     "s": "Harper's Bazaar",
+     "d": "2026-11-30"
+    },
+    {
+     "t": "Armani Beauty at Venice Film Festival: More Than Glamour, Contributing to the Culture",
+     "u": "https://wwd.com/beauty-industry-news/beauty-features/armani-beauty-venice-film-festival-1239194970/",
+     "s": "WWD Beauty",
+     "d": "2026-09-03"
+    }
+   ],
+   "OUAI": [
+    {
+     "t": "I Scrolled Through Net-a-Porter, Zara and Space NK—Now My Dream Wish List Is Complete",
+     "u": "https://www.whowhatwear.com/fashion/shopping/net-a-porter-zara-space-nk-shopping-list-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "How Can Gen Alpha Beauty Brands Successfully Age Up With Their Consumers? (Best of 2026)",
+     "u": "https://fashionista.com/2026/12/gen-alpha-beauty-brands-aging-up-with-consumers-millennial-gen-z-advice-2",
+     "s": "Fashionista",
+     "d": "2026-12-15"
+    },
+    {
+     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
+     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-11"
+    },
+    {
+     "t": "Weekly Drop Watch: Reformation x Ciara Miller, Damson Madder, Cecilie Bahnsen x Alpha Industries and More",
+     "u": "https://fashionista.com/2026/12/best-fashion-beauty-launches-collaborations-december-10",
+     "s": "Fashionista",
+     "d": "2026-12-11"
+    },
+    {
+     "t": "Amanda Martinez, Ouai | Glossy 50 2026",
+     "u": "https://www.glossy.co/beauty/amanda-martinez-ouai-glossy-50-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-11-26"
+    }
+   ],
+   "Dior Beauty": [
+    {
+     "t": "Must Read: Good American Must Pay $9 Million to Fired Employee, Gap Inc. Cuts 124 Jobs",
+     "u": "https://fashionista.com/2026/12/good-american-9-million-fired-employee-lawsuit",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Here's the Paris Haute Couture Week Spring 2027 Provisional Calendar",
+     "u": "https://fashionista.com/2026/12/paris-haute-couture-week-january-2027-schedule",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "The 22 Best Fashion Ad Campaigns of 2026",
+     "u": "https://fashionista.com/2026/12/best-fashion-ad-campaigns-2026",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Souvenir Chic: Juergen Teller Shoots Couture on the Sidewalks of Paris",
+     "u": "https://www.vogue.com/article/juergen-teller-paris-sidewalk-couture",
+     "s": "Vogue",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "Beautiful Winter Blush Is My Thing—6 Makeup Artist-Approved Trends I'm Adding to My \"Must-Try\" List",
+     "u": "https://www.whowhatwear.com/beauty/makeup/winter-2026-blush-trends",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    }
+   ],
+   "Tom Ford Beauty": [
+    {
+     "t": "Must Read: Good American Must Pay $9 Million to Fired Employee, Gap Inc. Cuts 124 Jobs",
+     "u": "https://fashionista.com/2026/12/good-american-9-million-fired-employee-lawsuit",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "They're Here: The Only 2027 Dress Trends Fashion People Will Wear",
+     "u": "https://www.whowhatwear.com/fashion/dresses/dress-trends-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "The Reviews Are In: These Were the Top 10 Beauty Launches of 2026, Period",
+     "u": "https://www.whowhatwear.com/beauty/best-beauty-launches-of-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-16"
+    },
+    {
+     "t": "Reporting for Duty: 2027’s New Style Guard",
+     "u": "https://www.whowhatwear.com/fashion/celebrity-style/rising-stars-fashion-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-16"
+    },
+    {
+     "t": "And Now, the Looks, Outfits and Style Moments That Dominated Fashion in 2026",
+     "u": "https://www.whowhatwear.com/fashion/biggest-fashion-moments-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-16"
+    }
+   ],
+   "Ami Colé": [
+    {
+     "t": "Why Does Beauty Become ‘Niche’ When It’s Black-Founded? (Best of 2026)",
+     "u": "https://fashionista.com/2026/12/black-beauty-club-founder-tomi-talabi-essay-2",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "AS Beauty CEO Joey Shamah on shuttering CoverFX and Mally Beauty (for now), plus warning signs a brand is going under",
+     "u": "https://www.glossy.co/beauty/as-beauty-ceo-joey-shamah-on-shuttering-coverfx-and-mally-beauty-for-now-plus-warning-signs-a-brand-is-going-under/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-01-29"
+    }
+   ],
+   "Estée Lauder": [
+    {
+     "t": "Why Does Beauty Become ‘Niche’ When It’s Black-Founded? (Best of 2026)",
+     "u": "https://fashionista.com/2026/12/black-beauty-club-founder-tomi-talabi-essay-2",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "POV Beauty's CEO on Entering Sephora While Closing Its $15 Million Series A Round",
+     "u": "https://fashionista.com/2026/12/ani-hadjinian-pov-beauty-ceo-interview",
+     "s": "Fashionista",
+     "d": "2026-12-16"
+    },
+    {
+     "t": "The 15 Best Skincare Brands for Women Over 50",
+     "u": "https://www.harpersbazaar.com/beauty/skin-care/a74615845/best-skincare-brands-women-over-50/",
+     "s": "Harper's Bazaar",
+     "d": "2026-12-15"
+    },
+    {
+     "t": "Estée Lauder Partners With Stanford Medicine to Advance Skin Longevity Science",
+     "u": "https://wwd.com/beauty-industry-news/skin-care/estee-lauder-partners-stanford-advance-skin-longevity-1239490700/",
+     "s": "WWD Beauty",
+     "d": "2026-12-15"
+    },
+    {
+     "t": "The Biggest Beauty Deal in 2026? It Didn’t Happen.",
+     "u": "https://wwd.com/beauty-industry-news/beauty-features/biggest-beauty-deal-2026-did-not-happen-puig-lauder-1239491357/",
+     "s": "WWD Beauty",
+     "d": "2026-12-14"
+    }
+   ],
+   "Drunk Elephant": [
+    {
+     "t": "Fashionista Editors' 28 Favorite Beauty Products of 2026",
+     "u": "https://fashionista.com/2026/12/best-beauty-products-2026-fashionista-editors",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Weekly Drop Watch: MZ Wallace x Splits59, Converse x Collina Strada, Freja New York and More",
+     "u": "https://fashionista.com/2026/12/best-fashion-beauty-launches-collaborations-december-18",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Glossy Pop Newsletter: In 2025, Gen Alpha arrived as beauty consumers — in 2026, they will reshape the industry",
+     "u": "https://www.glossy.co/beauty/in-2025-gen-alpha-arrived-as-beauty-consumers-in-2026-they-will-reshape-the-industry/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-01-09"
+    }
+   ],
+   "Innisfree": [
+    {
+     "t": "Fashionista Editors' 28 Favorite Beauty Products of 2026",
+     "u": "https://fashionista.com/2026/12/best-beauty-products-2026-fashionista-editors",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Your favorite beauty brands are now also entertainment brands",
+     "u": "https://www.glossy.co/beauty/your-favorite-beauty-brands-are-now-also-entertainment-brands/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-08-05"
+    }
+   ],
+   "L'Oréal": [
+    {
+     "t": "Fashionista Editors' 28 Favorite Beauty Products of 2026",
+     "u": "https://fashionista.com/2026/12/best-beauty-products-2026-fashionista-editors",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "From Hero Bronzer to '90s French Twists—These Beauty Trends Will See a Chic Resurgence in 2027",
+     "u": "https://www.whowhatwear.com/beauty/beauty-trends-making-a-comeback-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "No Eye Cream Can Rival Botox, But These 6 Instantly Tightening Formulas Come Close",
+     "u": "https://www.whowhatwear.com/beauty/skin/best-instant-eye-creams",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "Must Read: Valentino Denies Rumors of Alessandro Michele’s Exit, NYC Ban on Surveillance Pricing Takes Effect",
+     "u": "https://fashionista.com/2026/12/valentino-denies-alessandro-michele-exit-rumors",
+     "s": "Fashionista",
+     "d": "2026-12-16"
+    },
+    {
+     "t": "L’Oréal China Taps Young Talent to Explore AI Consumer Potential",
+     "u": "https://wwd.com/beauty-industry-news/beauty-features/loreal-china-hackathon-ai-consumer-use-1239491167/",
+     "s": "WWD Beauty",
+     "d": "2026-12-14"
+    }
+   ],
+   "Patrick Ta": [
+    {
+     "t": "Fashionista Editors' 28 Favorite Beauty Products of 2026",
+     "u": "https://fashionista.com/2026/12/best-beauty-products-2026-fashionista-editors",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
+     "u": "https://coveteur.com/holiday-party-makeup-ideas",
+     "s": "Coveteur",
+     "d": "2026-12-14"
+    },
+    {
+     "t": "How is CVS sneaking brands into its stores without brand approval?",
+     "u": "https://www.glossy.co/podcasts/how-is-cvs-sneaking-brands-into-its-stores-without-brand-approval/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-11-05"
+    },
+    {
+     "t": "Mary Phillips, Patrick Ta to Headline Beautyworld Dubai’s 30th Edition",
+     "u": "https://wwd.com/beauty-industry-news/products/mary-phillips-patrick-ta-headline-beautyworld-dubais-30th-edition-1239146314/",
+     "s": "WWD Beauty",
+     "d": "2026-08-21"
+    },
+    {
+     "t": "Exclusive: Patrick Ta sets the record straight on ‘transition blush’",
+     "u": "https://www.glossy.co/beauty/exclusive-patrick-ta-sets-the-record-straight-on-transition-blush/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-05-28"
     }
    ],
    "Glossier": [
@@ -1965,40 +2615,6 @@
      "u": "https://www.glossy.co/beauty/front-row-bets-on-the-continued-k-beauty-craze-with-the-opening-of-a-new-office-in-seoul/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
      "s": "Glossy",
      "d": "2026-10-29"
-    }
-   ],
-   "Hourglass": [
-    {
-     "t": "Beautiful Winter Blush Is My Thing—6 Makeup Artist-Approved Trends I'm Adding to My \"Must-Try\" List",
-     "u": "https://www.whowhatwear.com/beauty/makeup/winter-2026-blush-trends",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
-     "u": "https://coveteur.com/holiday-party-makeup-ideas",
-     "s": "Coveteur",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "Carisa Janes’ New Beauty Concept Store Wants Guests to Linger",
-     "u": "https://wwd.com/beauty-industry-news/beauty-features/new-york-beauty-store-outside-in-nature-things-1239203608/",
-     "s": "WWD Beauty",
-     "d": "2026-09-10"
-    }
-   ],
-   "Morphe": [
-    {
-     "t": "Beautiful Winter Blush Is My Thing—6 Makeup Artist-Approved Trends I'm Adding to My \"Must-Try\" List",
-     "u": "https://www.whowhatwear.com/beauty/makeup/winter-2026-blush-trends",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "Glossy Pop Newsletter: The influencers fueling the mass beauty comeback",
-     "u": "https://www.glossy.co/beauty/the-influencers-fueling-the-mass-beauty-comeback/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-06-05"
     }
    ],
    "NARS": [
@@ -2045,70 +2661,6 @@
      "u": "https://www.glossy.co/pop/lola-blankets-have-made-300-blankets-into-a-coveted-accessory-but-are-they-worth-it/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
      "s": "Glossy",
      "d": "2026-12-11"
-    }
-   ],
-   "Saie": [
-    {
-     "t": "Beautiful Winter Blush Is My Thing—6 Makeup Artist-Approved Trends I'm Adding to My \"Must-Try\" List",
-     "u": "https://www.whowhatwear.com/beauty/makeup/winter-2026-blush-trends",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "From Hero Bronzer to '90s French Twists—These Beauty Trends Will See a Chic Resurgence in 2027",
-     "u": "https://www.whowhatwear.com/beauty/beauty-trends-making-a-comeback-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "Your Ultimate 2027 Beauty Horoscope — Decoded",
-     "u": "https://www.refinery29.com/en-us/2027-beauty-horoscope-products?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "The Reviews Are In: These Were the Top 10 Beauty Launches of 2026, Period",
-     "u": "https://www.whowhatwear.com/beauty/best-beauty-launches-of-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "Why Beauty Brands Are Cutting SKUs Instead of Launching More (Best of 2026)",
-     "u": "https://fashionista.com/2026/12/beauty-brands-sku-reduction-retail-strategy-2",
-     "s": "Fashionista",
-     "d": "2026-12-11"
-    }
-   ],
-   "Fenty Beauty": [
-    {
-     "t": "Jennifer Hudson on Beauty Stocking Stuffers and What She Really Thinks of *That* LV Bag From Sex and the City",
-     "u": "https://www.whowhatwear.com/beauty/jennifer-hudson-ulta-beauty-holiday-interview",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "Crowd-Pleasing Nordstrom Gifts On Sale For Everyone On Your List",
-     "u": "https://www.refinery29.com/en-us/best-nordstrom-gifts-sale?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-10"
-    },
-    {
-     "t": "Veteran exec Jaimee Holmes unpacks ‘eye patch gate’ and why innovation spurred Fel Beauty’s quick Sephora sell out",
-     "u": "https://www.glossy.co/podcasts/veteran-exec-jaimee-holmes-unpacks-eye-patch-gate-and-why-innovation-spurred-fel-beautys-quick-sephora-sell-out/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-10-01"
-    },
-    {
-     "t": "Fenty Beauty Reinvents Foundation: Rihanna Unveils Pro Filt’r Fluid Flex Formula",
-     "u": "https://wwd.com/beauty-industry-news/color-cosmetics/fenty-beauty-foundation-rihanna-pro-filtr-fluid-flex-1239128037/",
-     "s": "WWD Beauty",
-     "d": "2026-08-19"
-    },
-    {
-     "t": "Exclusive: Fenty Beauty launches WhatsApp AI advisor as messaging becomes beauty’s next commerce channel",
-     "u": "https://www.glossy.co/beauty/exclusive-fenty-beauty-launches-whatsapp-ai-advisor-as-messaging-becomes-beautys-next-commerce-channel/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-04-01"
     }
    ],
    "Tatcha": [
@@ -2169,96 +2721,6 @@
      "d": "2026-08-13"
     }
    ],
-   "Tom Ford Beauty": [
-    {
-     "t": "They're Here: The Only 2027 Dress Trends Fashion People Will Wear",
-     "u": "https://www.whowhatwear.com/fashion/dresses/dress-trends-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "The Reviews Are In: These Were the Top 10 Beauty Launches of 2026, Period",
-     "u": "https://www.whowhatwear.com/beauty/best-beauty-launches-of-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "Reporting for Duty: 2027’s New Style Guard",
-     "u": "https://www.whowhatwear.com/fashion/celebrity-style/rising-stars-fashion-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "And Now, the Looks, Outfits and Style Moments That Dominated Fashion in 2026",
-     "u": "https://www.whowhatwear.com/fashion/biggest-fashion-moments-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "The 2026 Runway Moments We’re Still Thinking About",
-     "u": "https://coveteur.com/most-iconic-runway-moments-2026",
-     "s": "Coveteur",
-     "d": "2026-12-16"
-    }
-   ],
-   "Armani Beauty": [
-    {
-     "t": "From Alex Cooper's \"Champagne Angel\" Makeup to Kylie Jenner's Fluttery VS Lashes: 3 Celeb Looks to Copy for NYE",
-     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-eve-makeup-looks",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
-     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "The 53 Best Cyber Monday 2026 Fragrance Deals to Round Out Your Collection",
-     "u": "https://www.harpersbazaar.com/beauty/health/a74548976/best-black-friday-cyber-monday-fragrance-sales-deals-2026/",
-     "s": "Harper's Bazaar",
-     "d": "2026-11-30"
-    },
-    {
-     "t": "Armani Beauty at Venice Film Festival: More Than Glamour, Contributing to the Culture",
-     "u": "https://wwd.com/beauty-industry-news/beauty-features/armani-beauty-venice-film-festival-1239194970/",
-     "s": "WWD Beauty",
-     "d": "2026-09-03"
-    }
-   ],
-   "Charlotte Tilbury": [
-    {
-     "t": "From Alex Cooper's \"Champagne Angel\" Makeup to Kylie Jenner's Fluttery VS Lashes: 3 Celeb Looks to Copy for NYE",
-     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-eve-makeup-looks",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "The Stats Don't Lie: These Were *Officially* the Most Popular Beauty Products of 2026",
-     "u": "https://www.whowhatwear.com/beauty/most-popular-beauty-products-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
-     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "Crowd-Pleasing Nordstrom Gifts On Sale For Everyone On Your List",
-     "u": "https://www.refinery29.com/en-us/best-nordstrom-gifts-sale?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-10"
-    },
-    {
-     "t": "The Data Is In: These Are The 29 Best Products To Gift, According To Readers",
-     "u": "https://www.refinery29.com/en-us/most-wanted-best-selling-products-holiday-gifts?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-09"
-    }
-   ],
    "Haus Labs": [
     {
      "t": "From Alex Cooper's \"Champagne Angel\" Makeup to Kylie Jenner's Fluttery VS Lashes: 3 Celeb Looks to Copy for NYE",
@@ -2277,38 +2739,6 @@
      "u": "https://www.glossy.co/beauty/with-new-launch-hailey-biebers-makeup-artist-aims-to-dominate-foundation-sales-at-sephora/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
      "s": "Glossy",
      "d": "2026-02-05"
-    }
-   ],
-   "Makeup by Mario": [
-    {
-     "t": "From Alex Cooper's \"Champagne Angel\" Makeup to Kylie Jenner's Fluttery VS Lashes: 3 Celeb Looks to Copy for NYE",
-     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-eve-makeup-looks",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "Your Ultimate 2027 Beauty Horoscope — Decoded",
-     "u": "https://www.refinery29.com/en-us/2027-beauty-horoscope-products?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
-     "u": "https://coveteur.com/holiday-party-makeup-ideas",
-     "s": "Coveteur",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "How Hannah Montana Inspired an Entire Generation of Fashion and Beauty Professionals (Best of 2026)",
-     "u": "https://fashionista.com/2026/12/hannah-montana-anniversary-fashion-beauty-gen-z-influence-2",
-     "s": "Fashionista",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "How Makeup by Mario balances paid and organic content",
-     "u": "https://www.glossy.co/beauty/how-makeup-by-mario-balances-paid-and-organic-content/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-05-20"
     }
    ],
    "Maybelline": [
@@ -2385,70 +2815,6 @@
      "d": "2026-12-11"
     }
    ],
-   "L'Oréal": [
-    {
-     "t": "From Hero Bronzer to '90s French Twists—These Beauty Trends Will See a Chic Resurgence in 2027",
-     "u": "https://www.whowhatwear.com/beauty/beauty-trends-making-a-comeback-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "No Eye Cream Can Rival Botox, But These 6 Instantly Tightening Formulas Come Close",
-     "u": "https://www.whowhatwear.com/beauty/skin/best-instant-eye-creams",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "Must Read: Valentino Denies Rumors of Alessandro Michele’s Exit, NYC Ban on Surveillance Pricing Takes Effect",
-     "u": "https://fashionista.com/2026/12/valentino-denies-alessandro-michele-exit-rumors",
-     "s": "Fashionista",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "L’Oréal China Taps Young Talent to Explore AI Consumer Potential",
-     "u": "https://wwd.com/beauty-industry-news/beauty-features/loreal-china-hackathon-ai-consumer-use-1239491167/",
-     "s": "WWD Beauty",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "Must Read: The Biggest Marketing Trends of 2026, Buyer of Princess Diana's 'Revenge Dress' Shares His Plans",
-     "u": "https://fashionista.com/2026/12/biggest-marketing-trends-of-2026-fashion",
-     "s": "Fashionista",
-     "d": "2026-12-14"
-    }
-   ],
-   "YSL Beauty": [
-    {
-     "t": "72 Hours in a Private Chalet in Courchevel With Alo",
-     "u": "https://www.whowhatwear.com/living/travel/alo-winter-atelier-courchevel-trip-recap-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "The 15 Most-Purchased Beauty Products Of 2026, According To R29 Readers",
-     "u": "https://www.refinery29.com/en-us/most-wanted-best-selling-beauty-products-2026?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-15"
-    },
-    {
-     "t": "Is YSL Beauty’s New Lip Stain Worth the Hype? We Tried It Before Everyone Else",
-     "u": "https://coveteur.com/ysl-lovenude-lip-stain-review",
-     "s": "Coveteur",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
-     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "The Data Is In: These Are The 29 Best Products To Gift, According To Readers",
-     "u": "https://www.refinery29.com/en-us/most-wanted-best-selling-products-holiday-gifts?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-09"
-    }
-   ],
    "Natasha Denona": [
     {
      "t": "Pantone's 2027 Color of the Year Is Iridescent and Dreamy—14 Beauty Products That Channel the Vibe",
@@ -2489,70 +2855,6 @@
      "d": "2026-08-21"
     }
    ],
-   "e.l.f.": [
-    {
-     "t": "The e.l.f. Cosmetics Gift Edit for Everyone in Your Group Chat",
-     "u": "https://www.cosmopolitan.com/style-beauty/a74602653/the-elf-cosmetics-gift-edit-for-everyone-in-your-group-chat/",
-     "s": "Cosmopolitan",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
-     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "‘There is still a little bit more risk aversion’: How beauty M&A is shaping up for 2027",
-     "u": "https://www.glossy.co/beauty/there-is-still-a-little-bit-more-risk-aversion-how-beauty-ma-is-shaping-up-for-2027/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-11-30"
-    },
-    {
-     "t": "Inside E.l.f.’s 5-days-a-week Twitch strategy",
-     "u": "https://www.glossy.co/beauty/elf-twitch-livestreaming-strategy/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-11-30"
-    },
-    {
-     "t": "Rhode’s Road Map to $1 Billion in Sales",
-     "u": "https://wwd.com/beauty-industry-news/beauty-features/rhodes-roadmap-1-billion-sales-1239408689/",
-     "s": "WWD Beauty",
-     "d": "2026-11-11"
-    }
-   ],
-   "Clinique": [
-    {
-     "t": "It’s Time To Lock In—These 29 Last-Minute Stocking Stuffers Will Make Everyone Jealous of Each Other",
-     "u": "https://www.whowhatwear.com/fashion/shopping/best-last-minute-stocking-stuffer-gifts-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "Lorne Lucree, Wizard Wellness | Glossy 50 2026",
-     "u": "https://www.glossy.co/beauty/wellness/lorne-lucree-wizard-wellness-glossy-50-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-11-26"
-    },
-    {
-     "t": "The Latest Beauty Executive Moves at Front Row, the Estée Lauder Cos. and More",
-     "u": "https://wwd.com/beauty-industry-news/beauty-features/beauty-executive-moves-november-2026-1239398638/",
-     "s": "WWD Beauty",
-     "d": "2026-11-10"
-    },
-    {
-     "t": "Jo Malone and Tom Ford are now ‘billion-dollar brands’ as the Estée Lauder Companies reports return to sales growth",
-     "u": "https://www.glossy.co/beauty/jo-malone-and-tom-ford-are-now-billion-dollar-brands-as-the-estee-lauder-companies-reports-return-to-sales-growth/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-08-19"
-    },
-    {
-     "t": "Exclusive: Clinique expands the Black Honey franchise to nail polish",
-     "u": "https://www.glossy.co/beauty/exclusive-clinique-expands-the-black-honey-franchise-to-nail-polish/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-06-24"
-    }
-   ],
    "Pat McGrath Labs": [
     {
      "t": "It’s Time To Lock In—These 29 Last-Minute Stocking Stuffers Will Make Everyone Jealous of Each Other",
@@ -2583,160 +2885,6 @@
      "u": "https://www.glossy.co/beauty/beauty-briefing-under-new-ownership-classic-brands-st-ives-and-noxzema-are-ready-for-a-modern-makeover/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
      "s": "Glossy",
      "d": "2026-01-27"
-    }
-   ],
-   "MAC": [
-    {
-     "t": "The Reviews Are In: These Were the Top 10 Beauty Launches of 2026, Period",
-     "u": "https://www.whowhatwear.com/beauty/best-beauty-launches-of-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "From Bleached Brows To Bieber Collabs, These Were The Standout Beauty Moments Of 2026",
-     "u": "https://coveteur.com/best-beauty-moments-2026",
-     "s": "Coveteur",
-     "d": "2026-12-15"
-    },
-    {
-     "t": "Must Read: Depop CEO Peter Semple Exits, The Quality Group Buys Kourtney Kardashian's Lemme",
-     "u": "https://fashionista.com/2026/12/depop-ceo-peter-semple-exits",
-     "s": "Fashionista",
-     "d": "2026-12-15"
-    },
-    {
-     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
-     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "MAC Cosmetics to Launch ‘Made for China’ Setting Powder",
-     "u": "https://wwd.com/beauty-industry-news/color-cosmetics/mac-cosmetics-asia-exclusive-setting-powder-1239463596/",
-     "s": "WWD Beauty",
-     "d": "2026-11-24"
-    }
-   ],
-   "Bobbi Brown": [
-    {
-     "t": "POV Beauty's CEO on Entering Sephora While Closing Its $15 Million Series A Round",
-     "u": "https://fashionista.com/2026/12/ani-hadjinian-pov-beauty-ceo-interview",
-     "s": "Fashionista",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
-     "u": "https://coveteur.com/holiday-party-makeup-ideas",
-     "s": "Coveteur",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
-     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "Gaétane Baudry Joins Bobbi Brown to Lead Brand’s Next Growth Chapter",
-     "u": "https://wwd.com/beauty-industry-news/color-cosmetics/gaetane-baudry-joins-bobbi-brown-1239319698/",
-     "s": "WWD Beauty",
-     "d": "2026-10-08"
-    },
-    {
-     "t": "Beauty Briefing: Urban Outfitters doubles down on Gen Zalpha beauty, and Coty offloads Gucci ahead of schedule",
-     "u": "https://www.glossy.co/beauty/beauty-briefing-urban-outfitters-doubles-down-on-gen-zalpha-beauty-with-yes-day-and-coty-offloads-gucci-ahead-of-schedule/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-07-14"
-    }
-   ],
-   "Estée Lauder": [
-    {
-     "t": "POV Beauty's CEO on Entering Sephora While Closing Its $15 Million Series A Round",
-     "u": "https://fashionista.com/2026/12/ani-hadjinian-pov-beauty-ceo-interview",
-     "s": "Fashionista",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "The 15 Best Skincare Brands for Women Over 50",
-     "u": "https://www.harpersbazaar.com/beauty/skin-care/a74615845/best-skincare-brands-women-over-50/",
-     "s": "Harper's Bazaar",
-     "d": "2026-12-15"
-    },
-    {
-     "t": "Estée Lauder Partners With Stanford Medicine to Advance Skin Longevity Science",
-     "u": "https://wwd.com/beauty-industry-news/skin-care/estee-lauder-partners-stanford-advance-skin-longevity-1239490700/",
-     "s": "WWD Beauty",
-     "d": "2026-12-15"
-    },
-    {
-     "t": "The Biggest Beauty Deal in 2026? It Didn’t Happen.",
-     "u": "https://wwd.com/beauty-industry-news/beauty-features/biggest-beauty-deal-2026-did-not-happen-puig-lauder-1239491357/",
-     "s": "WWD Beauty",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "Must Read: The Met Announces Co-Chairs for Spring 2027 Met Gala, Estée Lauder and Puig Compete for Lead in Prestige Fragrance",
-     "u": "https://fashionista.com/2026/12/met-gala-spring-2027-co-chairs-announcement",
-     "s": "Fashionista",
-     "d": "2026-12-10"
-    }
-   ],
-   "Lancôme": [
-    {
-     "t": "9 Best Lancôme Products 2026 to Upgrade Your Routines",
-     "u": "https://www.allure.com/story/best-lancome-makeup-skin-care",
-     "s": "Allure",
-     "d": "2026-12-15"
-    },
-    {
-     "t": "A Bouncy Blowout Between Art Basel Plans? K18 Had a Chair for That",
-     "u": "https://coveteur.com/k18-casa-vayner-art-basel",
-     "s": "Coveteur",
-     "d": "2026-12-09"
-    },
-    {
-     "t": "EXCLUSIVE: Lancôme Is Launching the ‘I’m Fine’ Women’s Mental Health Program",
-     "u": "https://wwd.com/beauty-industry-news/beauty-features/lancome-womens-mental-health-program-im-fine-launch-1239319661/",
-     "s": "WWD Beauty",
-     "d": "2026-10-08"
-    },
-    {
-     "t": "L’Oréal-owned Lancôme is leveraging longevity in prestige skin care under veteran exec Vania Lacascade",
-     "u": "https://www.glossy.co/beauty/loreal-owned-lancome-is-leveraging-longevity-in-prestige-skin-care-under-veteran-exec-vania-lacascade/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-05-21"
-    },
-    {
-     "t": "Lancôme gets serious about longevity with new skin-care line",
-     "u": "https://www.glossy.co/beauty/wellness/lancome-takes-longevity-to-dermatologists-raising-the-bar-for-beautys-buzziest-category/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-03-27"
-    }
-   ],
-   "Merit": [
-    {
-     "t": "The 15 Most-Purchased Beauty Products Of 2026, According To R29 Readers",
-     "u": "https://www.refinery29.com/en-us/most-wanted-best-selling-beauty-products-2026?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-15"
-    },
-    {
-     "t": "How to Build a Beauty Brand That Stands Out in a Crowded Market (Best of 2026)",
-     "u": "https://fashionista.com/2026/12/how-to-build-a-beauty-brand-to-stand-out-2",
-     "s": "Fashionista",
-     "d": "2026-12-10"
-    },
-    {
-     "t": "The Data Is In: These Are The 29 Best Products To Gift, According To Readers",
-     "u": "https://www.refinery29.com/en-us/most-wanted-best-selling-products-holiday-gifts?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-09"
-    },
-    {
-     "t": "Glossy Pop Newsletter: Merit leans into humor with its ‘The Five Minute Face Off’ campaign",
-     "u": "https://www.glossy.co/beauty/merit-leans-into-humor-with-its-the-five-minute-face-off-campaign/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2025-11-28"
     }
    ],
    "Huda Beauty": [
@@ -2779,38 +2927,6 @@
      "u": "https://fashionista.com/2026/12/gen-alpha-beauty-brands-aging-up-with-consumers-millennial-gen-z-advice-2",
      "s": "Fashionista",
      "d": "2026-12-15"
-    }
-   ],
-   "OUAI": [
-    {
-     "t": "How Can Gen Alpha Beauty Brands Successfully Age Up With Their Consumers? (Best of 2026)",
-     "u": "https://fashionista.com/2026/12/gen-alpha-beauty-brands-aging-up-with-consumers-millennial-gen-z-advice-2",
-     "s": "Fashionista",
-     "d": "2026-12-15"
-    },
-    {
-     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
-     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "Weekly Drop Watch: Reformation x Ciara Miller, Damson Madder, Cecilie Bahnsen x Alpha Industries and More",
-     "u": "https://fashionista.com/2026/12/best-fashion-beauty-launches-collaborations-december-10",
-     "s": "Fashionista",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "Amanda Martinez, Ouai | Glossy 50 2026",
-     "u": "https://www.glossy.co/beauty/amanda-martinez-ouai-glossy-50-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-11-26"
-    },
-    {
-     "t": "EXCLUSIVE: Ouai and Heaven Mayhem Team Up on Refillable Fragrance Necklaces",
-     "u": "https://wwd.com/beauty-industry-news/fragrance/ouai-heaven-mayhem-fragrance-necklace-collaboration-1239394550/",
-     "s": "WWD Beauty",
-     "d": "2026-10-31"
     }
    ],
    "Tower 28": [
@@ -2857,38 +2973,6 @@
      "u": "https://www.glossy.co/beauty/laura-mercier-is-replacing-traditional-influencers-with-tastemaker-consultants/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
      "s": "Glossy",
      "d": "2026-07-29"
-    }
-   ],
-   "Patrick Ta": [
-    {
-     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
-     "u": "https://coveteur.com/holiday-party-makeup-ideas",
-     "s": "Coveteur",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "How is CVS sneaking brands into its stores without brand approval?",
-     "u": "https://www.glossy.co/podcasts/how-is-cvs-sneaking-brands-into-its-stores-without-brand-approval/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-11-05"
-    },
-    {
-     "t": "Mary Phillips, Patrick Ta to Headline Beautyworld Dubai’s 30th Edition",
-     "u": "https://wwd.com/beauty-industry-news/products/mary-phillips-patrick-ta-headline-beautyworld-dubais-30th-edition-1239146314/",
-     "s": "WWD Beauty",
-     "d": "2026-08-21"
-    },
-    {
-     "t": "Exclusive: Patrick Ta sets the record straight on ‘transition blush’",
-     "u": "https://www.glossy.co/beauty/exclusive-patrick-ta-sets-the-record-straight-on-transition-blush/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-05-28"
-    },
-    {
-     "t": "Jacqueline Barrett, Patrick Ta Beauty | Glossy 50 2025",
-     "u": "https://www.glossy.co/beauty/jacqueline-barrett-patrick-ta-beauty-glossy-50-2025/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2025-11-24"
     }
    ],
    "Urban Decay": [
@@ -3093,14 +3177,6 @@
      "d": "2026-02-23"
     }
    ],
-   "Innisfree": [
-    {
-     "t": "Your favorite beauty brands are now also entertainment brands",
-     "u": "https://www.glossy.co/beauty/your-favorite-beauty-brands-are-now-also-entertainment-brands/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-08-05"
-    }
-   ],
    "Paula's Choice": [
     {
      "t": "Beauty Briefing: Fragrance layering makes its way to the mall",
@@ -3127,22 +3203,6 @@
      "u": "https://www.glossy.co/beauty/exclusive-target-continues-to-lean-into-k-beauty-with-the-addition-of-haruharu-wonder/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
      "s": "Glossy",
      "d": "2025-12-19"
-    }
-   ],
-   "Ami Colé": [
-    {
-     "t": "AS Beauty CEO Joey Shamah on shuttering CoverFX and Mally Beauty (for now), plus warning signs a brand is going under",
-     "u": "https://www.glossy.co/beauty/as-beauty-ceo-joey-shamah-on-shuttering-coverfx-and-mally-beauty-for-now-plus-warning-signs-a-brand-is-going-under/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-01-29"
-    }
-   ],
-   "Drunk Elephant": [
-    {
-     "t": "Glossy Pop Newsletter: In 2025, Gen Alpha arrived as beauty consumers — in 2026, they will reshape the industry",
-     "u": "https://www.glossy.co/beauty/in-2025-gen-alpha-arrived-as-beauty-consumers-in-2026-they-will-reshape-the-industry/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-01-09"
     }
    ]
   },
@@ -3243,7 +3303,89 @@
      "d": "2026-11-20"
     }
    ],
+   "Clinique": [
+    {
+     "t": "I Shop For A Living— These Are The Anthropologie, Shopbop, and Ulta Items I’m Eyeing This Week",
+     "u": "https://www.whowhatwear.com/fashion/shopping/best-anthropologie-shopbop-ulta-items-december-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "It’s Time To Lock In—These 29 Last-Minute Stocking Stuffers Will Make Everyone Jealous of Each Other",
+     "u": "https://www.whowhatwear.com/fashion/shopping/best-last-minute-stocking-stuffer-gifts-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-16"
+    },
+    {
+     "t": "A Little Luxury, A Lot of Value",
+     "u": "https://thekit.ca/sponsored/a-little-luxury-a-lot-of-value/",
+     "s": "The Kit",
+     "d": "2026-12-07"
+    },
+    {
+     "t": "On the Town: The Kit’s Home for the Holidays",
+     "u": "https://thekit.ca/events/on-the-town-the-kits-home-for-the-holidays/",
+     "s": "The Kit",
+     "d": "2026-12-02"
+    },
+    {
+     "t": "Lorne Lucree, Wizard Wellness | Glossy 50 2026",
+     "u": "https://www.glossy.co/beauty/wellness/lorne-lucree-wizard-wellness-glossy-50-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-11-26"
+    }
+   ],
+   "Lancôme": [
+    {
+     "t": "I Shop For A Living— These Are The Anthropologie, Shopbop, and Ulta Items I’m Eyeing This Week",
+     "u": "https://www.whowhatwear.com/fashion/shopping/best-anthropologie-shopbop-ulta-items-december-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "9 Best Lancôme Products 2026 to Upgrade Your Routines",
+     "u": "https://www.allure.com/story/best-lancome-makeup-skin-care",
+     "s": "Allure",
+     "d": "2026-12-15"
+    },
+    {
+     "t": "A Bouncy Blowout Between Art Basel Plans? K18 Had a Chair for That",
+     "u": "https://coveteur.com/k18-casa-vayner-art-basel",
+     "s": "Coveteur",
+     "d": "2026-12-09"
+    },
+    {
+     "t": "A Little Luxury, A Lot of Value",
+     "u": "https://thekit.ca/sponsored/a-little-luxury-a-lot-of-value/",
+     "s": "The Kit",
+     "d": "2026-12-07"
+    },
+    {
+     "t": "The 12 Advent Calendars Actually Worth the Splurge",
+     "u": "https://thekit.ca/shopping/gift-guide/best-advent-calendars-2026/",
+     "s": "The Kit",
+     "d": "2026-11-09"
+    }
+   ],
    "Chanel Beauty": [
+    {
+     "t": "This, This, and This Are the First Things I'm Buying in 2027",
+     "u": "https://www.whowhatwear.com/fashion/shopping/what-to-buy-from-ralph-lauren-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Here's the Paris Haute Couture Week Spring 2027 Provisional Calendar",
+     "u": "https://fashionista.com/2026/12/paris-haute-couture-week-january-2027-schedule",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "The 22 Best Fashion Ad Campaigns of 2026",
+     "u": "https://fashionista.com/2026/12/best-fashion-ad-campaigns-2026",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
     {
      "t": "Souvenir Chic: Juergen Teller Shoots Couture on the Sidewalks of Paris",
      "u": "https://www.vogue.com/article/juergen-teller-paris-sidewalk-couture",
@@ -3255,59 +3397,111 @@
      "u": "https://www.vogue.com/article/what-moms-are-gifting-nannies-this-holiday-season",
      "s": "Vogue",
      "d": "2026-12-17"
-    },
-    {
-     "t": "They're Here: The Only 2027 Dress Trends Fashion People Will Wear",
-     "u": "https://www.whowhatwear.com/fashion/dresses/dress-trends-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "72 Hours in a Private Chalet in Courchevel With Alo",
-     "u": "https://www.whowhatwear.com/living/travel/alo-winter-atelier-courchevel-trip-recap-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "15 Best Chanel Beauty Products 2026, According to Editors",
-     "u": "https://www.allure.com/story/best-chanel-beauty-products",
-     "s": "Allure",
-     "d": "2026-12-16"
     }
    ],
-   "Dior Beauty": [
+   "Fenty Beauty": [
     {
-     "t": "Souvenir Chic: Juergen Teller Shoots Couture on the Sidewalks of Paris",
-     "u": "https://www.vogue.com/article/juergen-teller-paris-sidewalk-couture",
-     "s": "Vogue",
-     "d": "2026-12-17"
+     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
+     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
     },
     {
-     "t": "Beautiful Winter Blush Is My Thing—6 Makeup Artist-Approved Trends I'm Adding to My \"Must-Try\" List",
-     "u": "https://www.whowhatwear.com/beauty/makeup/winter-2026-blush-trends",
+     "t": "Jennifer Hudson on Beauty Stocking Stuffers and What She Really Thinks of *That* LV Bag From Sex and the City",
+     "u": "https://www.whowhatwear.com/beauty/jennifer-hudson-ulta-beauty-holiday-interview",
      "s": "Who What Wear",
      "d": "2026-12-17"
     },
     {
-     "t": "They're Here: The Only 2027 Dress Trends Fashion People Will Wear",
-     "u": "https://www.whowhatwear.com/fashion/dresses/dress-trends-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
+     "t": "Crowd-Pleasing Nordstrom Gifts On Sale For Everyone On Your List",
+     "u": "https://www.refinery29.com/en-us/best-nordstrom-gifts-sale?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-10"
     },
     {
-     "t": "How Dune: Part Three's Costume Designer Built the Wardrobe of Arrakis",
-     "u": "https://www.whowhatwear.com/living/who-what-wear-podcast-jacqueline-west",
+     "t": "The Seriously Stylish Guide to Black Friday Shopping in Canada",
+     "u": "https://thekit.ca/shopping/gift-guide/best-black-friday-deals-canada-2026/",
+     "s": "The Kit",
+     "d": "2026-11-26"
+    },
+    {
+     "t": "Chic New Ways to Make Your Hair and Makeup Sparkle for Party Season",
+     "u": "https://thekit.ca/beauty/how-to-wear-glitter-hair-makeup/",
+     "s": "The Kit",
+     "d": "2026-11-17"
+    }
+   ],
+   "MAC": [
+    {
+     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
+     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "It's My Job to Find the Best Makeup Products—These 11 Eyeshadows Never, Ever Miss",
+     "u": "https://www.whowhatwear.com/beauty/makeup/best-eyeshadows",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "The Reviews Are In: These Were the Top 10 Beauty Launches of 2026, Period",
+     "u": "https://www.whowhatwear.com/beauty/best-beauty-launches-of-2026",
      "s": "Who What Wear",
      "d": "2026-12-16"
     },
     {
-     "t": "Reporting for Duty: 2027’s New Style Guard",
-     "u": "https://www.whowhatwear.com/fashion/celebrity-style/rising-stars-fashion-2027",
+     "t": "From Bleached Brows To Bieber Collabs, These Were The Standout Beauty Moments Of 2026",
+     "u": "https://coveteur.com/best-beauty-moments-2026",
+     "s": "Coveteur",
+     "d": "2026-12-15"
+    },
+    {
+     "t": "Must Read: Depop CEO Peter Semple Exits, The Quality Group Buys Kourtney Kardashian's Lemme",
+     "u": "https://fashionista.com/2026/12/depop-ceo-peter-semple-exits",
+     "s": "Fashionista",
+     "d": "2026-12-15"
+    }
+   ],
+   "Merit": [
+    {
+     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
+     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
      "s": "Who What Wear",
-     "d": "2026-12-16"
+     "d": "2026-12-18"
+    },
+    {
+     "t": "It's My Job to Find the Best Makeup Products—These 11 Eyeshadows Never, Ever Miss",
+     "u": "https://www.whowhatwear.com/beauty/makeup/best-eyeshadows",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "The 15 Most-Purchased Beauty Products Of 2026, According To R29 Readers",
+     "u": "https://www.refinery29.com/en-us/most-wanted-best-selling-beauty-products-2026?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-15"
+    },
+    {
+     "t": "How to Build a Beauty Brand That Stands Out in a Crowded Market (Best of 2026)",
+     "u": "https://fashionista.com/2026/12/how-to-build-a-beauty-brand-to-stand-out-2",
+     "s": "Fashionista",
+     "d": "2026-12-10"
+    },
+    {
+     "t": "The Data Is In: These Are The 29 Best Products To Gift, According To Readers",
+     "u": "https://www.refinery29.com/en-us/most-wanted-best-selling-products-holiday-gifts?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-09"
     }
    ],
    "Rhode": [
+    {
+     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
+     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
     {
      "t": "Last Month, Readers Carted Up Big Ticket Items On Sale (& Lots of Pants)",
      "u": "https://www.refinery29.com/en-us/most-wanted-best-selling-products-november-2026?utm_source=feed&utm_medium=rss",
@@ -3331,12 +3525,572 @@
      "u": "https://www.whowhatwear.com/beauty/most-popular-beauty-products-2026",
      "s": "Who What Wear",
      "d": "2026-12-16"
+    }
+   ],
+   "YSL Beauty": [
+    {
+     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
+     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
     },
     {
-     "t": "From Bleached Brows To Bieber Collabs, These Were The Standout Beauty Moments Of 2026",
-     "u": "https://coveteur.com/best-beauty-moments-2026",
-     "s": "Coveteur",
+     "t": "72 Hours in a Private Chalet in Courchevel With Alo",
+     "u": "https://www.whowhatwear.com/living/travel/alo-winter-atelier-courchevel-trip-recap-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "The 15 Most-Purchased Beauty Products Of 2026, According To R29 Readers",
+     "u": "https://www.refinery29.com/en-us/most-wanted-best-selling-beauty-products-2026?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
      "d": "2026-12-15"
+    },
+    {
+     "t": "Is YSL Beauty’s New Lip Stain Worth the Hype? We Tried It Before Everyone Else",
+     "u": "https://coveteur.com/ysl-lovenude-lip-stain-review",
+     "s": "Coveteur",
+     "d": "2026-12-14"
+    },
+    {
+     "t": "Fragrance Icon Status Wrapped and Ready to Gift",
+     "u": "https://thekit.ca/sponsored/fragrance-icon-status-wrapped-and-ready-to-gift/",
+     "s": "The Kit",
+     "d": "2026-12-14"
+    }
+   ],
+   "e.l.f.": [
+    {
+     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
+     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Chatelaine’s Most-Read Beauty Stories Of 2026",
+     "u": "https://chatelaine.com/style/beauty/most-popular-beauty-stories-2026/",
+     "s": "Chatelaine",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "The e.l.f. Cosmetics Gift Edit for Everyone in Your Group Chat",
+     "u": "https://www.cosmopolitan.com/style-beauty/a74602653/the-elf-cosmetics-gift-edit-for-everyone-in-your-group-chat/",
+     "s": "Cosmopolitan",
+     "d": "2026-12-16"
+    },
+    {
+     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
+     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-11"
+    },
+    {
+     "t": "‘There is still a little bit more risk aversion’: How beauty M&A is shaping up for 2027",
+     "u": "https://www.glossy.co/beauty/there-is-still-a-little-bit-more-risk-aversion-how-beauty-ma-is-shaping-up-for-2027/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-11-30"
+    }
+   ],
+   "Bobbi Brown": [
+    {
+     "t": "It's My Job to Find the Best Makeup Products—These 11 Eyeshadows Never, Ever Miss",
+     "u": "https://www.whowhatwear.com/beauty/makeup/best-eyeshadows",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "POV Beauty's CEO on Entering Sephora While Closing Its $15 Million Series A Round",
+     "u": "https://fashionista.com/2026/12/ani-hadjinian-pov-beauty-ceo-interview",
+     "s": "Fashionista",
+     "d": "2026-12-16"
+    },
+    {
+     "t": "FASHION Celebrates Its Inaugural Drop Awards",
+     "u": "https://fashionmagazine.com/style/fashion-celebrates-its-inaugural-drop-awards/",
+     "s": "FASHION Magazine",
+     "d": "2026-12-15"
+    },
+    {
+     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
+     "u": "https://coveteur.com/holiday-party-makeup-ideas",
+     "s": "Coveteur",
+     "d": "2026-12-14"
+    },
+    {
+     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
+     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-11"
+    }
+   ],
+   "Charlotte Tilbury": [
+    {
+     "t": "It's My Job to Find the Best Makeup Products—These 11 Eyeshadows Never, Ever Miss",
+     "u": "https://www.whowhatwear.com/beauty/makeup/best-eyeshadows",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "I Scrolled Through Net-a-Porter, Zara and Space NK—Now My Dream Wish List Is Complete",
+     "u": "https://www.whowhatwear.com/fashion/shopping/net-a-porter-zara-space-nk-shopping-list-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Fashionista Editors' 28 Favorite Beauty Products of 2026",
+     "u": "https://fashionista.com/2026/12/best-beauty-products-2026-fashionista-editors",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "From Alex Cooper's \"Champagne Angel\" Makeup to Kylie Jenner's Fluttery VS Lashes: 3 Celeb Looks to Copy for NYE",
+     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-eve-makeup-looks",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "The Stats Don't Lie: These Were *Officially* the Most Popular Beauty Products of 2026",
+     "u": "https://www.whowhatwear.com/beauty/most-popular-beauty-products-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-16"
+    }
+   ],
+   "Hourglass": [
+    {
+     "t": "It's My Job to Find the Best Makeup Products—These 11 Eyeshadows Never, Ever Miss",
+     "u": "https://www.whowhatwear.com/beauty/makeup/best-eyeshadows",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "I Scrolled Through Net-a-Porter, Zara and Space NK—Now My Dream Wish List Is Complete",
+     "u": "https://www.whowhatwear.com/fashion/shopping/net-a-porter-zara-space-nk-shopping-list-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Beautiful Winter Blush Is My Thing—6 Makeup Artist-Approved Trends I'm Adding to My \"Must-Try\" List",
+     "u": "https://www.whowhatwear.com/beauty/makeup/winter-2026-blush-trends",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
+     "u": "https://coveteur.com/holiday-party-makeup-ideas",
+     "s": "Coveteur",
+     "d": "2026-12-14"
+    },
+    {
+     "t": "Carisa Janes’ New Beauty Concept Store Wants Guests to Linger",
+     "u": "https://wwd.com/beauty-industry-news/beauty-features/new-york-beauty-store-outside-in-nature-things-1239203608/",
+     "s": "WWD Beauty",
+     "d": "2026-09-10"
+    }
+   ],
+   "Makeup by Mario": [
+    {
+     "t": "It's My Job to Find the Best Makeup Products—These 11 Eyeshadows Never, Ever Miss",
+     "u": "https://www.whowhatwear.com/beauty/makeup/best-eyeshadows",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "From Alex Cooper's \"Champagne Angel\" Makeup to Kylie Jenner's Fluttery VS Lashes: 3 Celeb Looks to Copy for NYE",
+     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-eve-makeup-looks",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "Your Ultimate 2027 Beauty Horoscope — Decoded",
+     "u": "https://www.refinery29.com/en-us/2027-beauty-horoscope-products?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-16"
+    },
+    {
+     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
+     "u": "https://coveteur.com/holiday-party-makeup-ideas",
+     "s": "Coveteur",
+     "d": "2026-12-14"
+    },
+    {
+     "t": "How Hannah Montana Inspired an Entire Generation of Fashion and Beauty Professionals (Best of 2026)",
+     "u": "https://fashionista.com/2026/12/hannah-montana-anniversary-fashion-beauty-gen-z-influence-2",
+     "s": "Fashionista",
+     "d": "2026-12-14"
+    }
+   ],
+   "Morphe": [
+    {
+     "t": "It's My Job to Find the Best Makeup Products—These 11 Eyeshadows Never, Ever Miss",
+     "u": "https://www.whowhatwear.com/beauty/makeup/best-eyeshadows",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Beautiful Winter Blush Is My Thing—6 Makeup Artist-Approved Trends I'm Adding to My \"Must-Try\" List",
+     "u": "https://www.whowhatwear.com/beauty/makeup/winter-2026-blush-trends",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "Glossy Pop Newsletter: The influencers fueling the mass beauty comeback",
+     "u": "https://www.glossy.co/beauty/the-influencers-fueling-the-mass-beauty-comeback/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-06-05"
+    },
+    {
+     "t": "Do These 2016 Beauty Trends Still Hold Up Today?",
+     "u": "https://fashionmagazine.com/beauty-grooming/2016-beauty-trends/",
+     "s": "FASHION Magazine",
+     "d": "2026-01-23"
+    }
+   ],
+   "Saie": [
+    {
+     "t": "It's My Job to Find the Best Makeup Products—These 11 Eyeshadows Never, Ever Miss",
+     "u": "https://www.whowhatwear.com/beauty/makeup/best-eyeshadows",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Beautiful Winter Blush Is My Thing—6 Makeup Artist-Approved Trends I'm Adding to My \"Must-Try\" List",
+     "u": "https://www.whowhatwear.com/beauty/makeup/winter-2026-blush-trends",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "From Hero Bronzer to '90s French Twists—These Beauty Trends Will See a Chic Resurgence in 2027",
+     "u": "https://www.whowhatwear.com/beauty/beauty-trends-making-a-comeback-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "Your Ultimate 2027 Beauty Horoscope — Decoded",
+     "u": "https://www.refinery29.com/en-us/2027-beauty-horoscope-products?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-16"
+    },
+    {
+     "t": "The Reviews Are In: These Were the Top 10 Beauty Launches of 2026, Period",
+     "u": "https://www.whowhatwear.com/beauty/best-beauty-launches-of-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-16"
+    }
+   ],
+   "Armani Beauty": [
+    {
+     "t": "I Scrolled Through Net-a-Porter, Zara and Space NK—Now My Dream Wish List Is Complete",
+     "u": "https://www.whowhatwear.com/fashion/shopping/net-a-porter-zara-space-nk-shopping-list-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "From Alex Cooper's \"Champagne Angel\" Makeup to Kylie Jenner's Fluttery VS Lashes: 3 Celeb Looks to Copy for NYE",
+     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-eve-makeup-looks",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "More Scents. More Fun. More to Unwrap.",
+     "u": "https://thekit.ca/sponsored/more-scents-more-fun-more-to-unwrap/",
+     "s": "The Kit",
+     "d": "2026-12-14"
+    },
+    {
+     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
+     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-11"
+    },
+    {
+     "t": "Gifts for Your Favourite Beauty Lover Are Here!",
+     "u": "https://thekit.ca/sponsored/gifts-for-your-favourite-beauty-lover-are-here/",
+     "s": "The Kit",
+     "d": "2026-12-08"
+    }
+   ],
+   "OUAI": [
+    {
+     "t": "I Scrolled Through Net-a-Porter, Zara and Space NK—Now My Dream Wish List Is Complete",
+     "u": "https://www.whowhatwear.com/fashion/shopping/net-a-porter-zara-space-nk-shopping-list-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "How Can Gen Alpha Beauty Brands Successfully Age Up With Their Consumers? (Best of 2026)",
+     "u": "https://fashionista.com/2026/12/gen-alpha-beauty-brands-aging-up-with-consumers-millennial-gen-z-advice-2",
+     "s": "Fashionista",
+     "d": "2026-12-15"
+    },
+    {
+     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
+     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-11"
+    },
+    {
+     "t": "Weekly Drop Watch: Reformation x Ciara Miller, Damson Madder, Cecilie Bahnsen x Alpha Industries and More",
+     "u": "https://fashionista.com/2026/12/best-fashion-beauty-launches-collaborations-december-10",
+     "s": "Fashionista",
+     "d": "2026-12-11"
+    },
+    {
+     "t": "Amanda Martinez, Ouai | Glossy 50 2026",
+     "u": "https://www.glossy.co/beauty/amanda-martinez-ouai-glossy-50-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-11-26"
+    }
+   ],
+   "Dior Beauty": [
+    {
+     "t": "Must Read: Good American Must Pay $9 Million to Fired Employee, Gap Inc. Cuts 124 Jobs",
+     "u": "https://fashionista.com/2026/12/good-american-9-million-fired-employee-lawsuit",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Here's the Paris Haute Couture Week Spring 2027 Provisional Calendar",
+     "u": "https://fashionista.com/2026/12/paris-haute-couture-week-january-2027-schedule",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "The 22 Best Fashion Ad Campaigns of 2026",
+     "u": "https://fashionista.com/2026/12/best-fashion-ad-campaigns-2026",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "An Inside Look at Dior’s New Prestige La Crème",
+     "u": "https://fashionmagazine.com/beauty-grooming/dior-prestige-la-creme-2/",
+     "s": "FASHION Magazine",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Souvenir Chic: Juergen Teller Shoots Couture on the Sidewalks of Paris",
+     "u": "https://www.vogue.com/article/juergen-teller-paris-sidewalk-couture",
+     "s": "Vogue",
+     "d": "2026-12-17"
+    }
+   ],
+   "Tom Ford Beauty": [
+    {
+     "t": "Must Read: Good American Must Pay $9 Million to Fired Employee, Gap Inc. Cuts 124 Jobs",
+     "u": "https://fashionista.com/2026/12/good-american-9-million-fired-employee-lawsuit",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "They're Here: The Only 2027 Dress Trends Fashion People Will Wear",
+     "u": "https://www.whowhatwear.com/fashion/dresses/dress-trends-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "The Reviews Are In: These Were the Top 10 Beauty Launches of 2026, Period",
+     "u": "https://www.whowhatwear.com/beauty/best-beauty-launches-of-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-16"
+    },
+    {
+     "t": "Reporting for Duty: 2027’s New Style Guard",
+     "u": "https://www.whowhatwear.com/fashion/celebrity-style/rising-stars-fashion-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-16"
+    },
+    {
+     "t": "And Now, the Looks, Outfits and Style Moments That Dominated Fashion in 2026",
+     "u": "https://www.whowhatwear.com/fashion/biggest-fashion-moments-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-16"
+    }
+   ],
+   "Ami Colé": [
+    {
+     "t": "Why Does Beauty Become ‘Niche’ When It’s Black-Founded? (Best of 2026)",
+     "u": "https://fashionista.com/2026/12/black-beauty-club-founder-tomi-talabi-essay-2",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "AS Beauty CEO Joey Shamah on shuttering CoverFX and Mally Beauty (for now), plus warning signs a brand is going under",
+     "u": "https://www.glossy.co/beauty/as-beauty-ceo-joey-shamah-on-shuttering-coverfx-and-mally-beauty-for-now-plus-warning-signs-a-brand-is-going-under/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-01-29"
+    }
+   ],
+   "Estée Lauder": [
+    {
+     "t": "Why Does Beauty Become ‘Niche’ When It’s Black-Founded? (Best of 2026)",
+     "u": "https://fashionista.com/2026/12/black-beauty-club-founder-tomi-talabi-essay-2",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "POV Beauty's CEO on Entering Sephora While Closing Its $15 Million Series A Round",
+     "u": "https://fashionista.com/2026/12/ani-hadjinian-pov-beauty-ceo-interview",
+     "s": "Fashionista",
+     "d": "2026-12-16"
+    },
+    {
+     "t": "The 15 Best Skincare Brands for Women Over 50",
+     "u": "https://www.harpersbazaar.com/beauty/skin-care/a74615845/best-skincare-brands-women-over-50/",
+     "s": "Harper's Bazaar",
+     "d": "2026-12-15"
+    },
+    {
+     "t": "Estée Lauder Partners With Stanford Medicine to Advance Skin Longevity Science",
+     "u": "https://wwd.com/beauty-industry-news/skin-care/estee-lauder-partners-stanford-advance-skin-longevity-1239490700/",
+     "s": "WWD Beauty",
+     "d": "2026-12-15"
+    },
+    {
+     "t": "FASHION Celebrates Its Inaugural Drop Awards",
+     "u": "https://fashionmagazine.com/style/fashion-celebrates-its-inaugural-drop-awards/",
+     "s": "FASHION Magazine",
+     "d": "2026-12-15"
+    }
+   ],
+   "Drunk Elephant": [
+    {
+     "t": "Fashionista Editors' 28 Favorite Beauty Products of 2026",
+     "u": "https://fashionista.com/2026/12/best-beauty-products-2026-fashionista-editors",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Weekly Drop Watch: MZ Wallace x Splits59, Converse x Collina Strada, Freja New York and More",
+     "u": "https://fashionista.com/2026/12/best-fashion-beauty-launches-collaborations-december-18",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "The Seriously Stylish Guide to Black Friday Shopping in Canada",
+     "u": "https://thekit.ca/shopping/gift-guide/best-black-friday-deals-canada-2026/",
+     "s": "The Kit",
+     "d": "2026-11-26"
+    },
+    {
+     "t": "I Spent Years Trying to Have My Own Style—Then I Realized I’m Turning Into My Mother",
+     "u": "https://thekit.ca/living/mother-daughter-style-inspiration/",
+     "s": "The Kit",
+     "d": "2026-05-08"
+    },
+    {
+     "t": "These Jelly Beauty Products Will Bring Joy (+ Hydration) to Your Routine",
+     "u": "https://fashionmagazine.com/beauty-grooming/jelly-beauty-products/",
+     "s": "FASHION Magazine",
+     "d": "2026-04-28"
+    }
+   ],
+   "Innisfree": [
+    {
+     "t": "Fashionista Editors' 28 Favorite Beauty Products of 2026",
+     "u": "https://fashionista.com/2026/12/best-beauty-products-2026-fashionista-editors",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Your favorite beauty brands are now also entertainment brands",
+     "u": "https://www.glossy.co/beauty/your-favorite-beauty-brands-are-now-also-entertainment-brands/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-08-05"
+    }
+   ],
+   "L'Oréal": [
+    {
+     "t": "Fashionista Editors' 28 Favorite Beauty Products of 2026",
+     "u": "https://fashionista.com/2026/12/best-beauty-products-2026-fashionista-editors",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "From Hero Bronzer to '90s French Twists—These Beauty Trends Will See a Chic Resurgence in 2027",
+     "u": "https://www.whowhatwear.com/beauty/beauty-trends-making-a-comeback-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "No Eye Cream Can Rival Botox, But These 6 Instantly Tightening Formulas Come Close",
+     "u": "https://www.whowhatwear.com/beauty/skin/best-instant-eye-creams",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "Must Read: Valentino Denies Rumors of Alessandro Michele’s Exit, NYC Ban on Surveillance Pricing Takes Effect",
+     "u": "https://fashionista.com/2026/12/valentino-denies-alessandro-michele-exit-rumors",
+     "s": "Fashionista",
+     "d": "2026-12-16"
+    },
+    {
+     "t": "L’Oréal China Taps Young Talent to Explore AI Consumer Potential",
+     "u": "https://wwd.com/beauty-industry-news/beauty-features/loreal-china-hackathon-ai-consumer-use-1239491167/",
+     "s": "WWD Beauty",
+     "d": "2026-12-14"
+    }
+   ],
+   "Patrick Ta": [
+    {
+     "t": "Fashionista Editors' 28 Favorite Beauty Products of 2026",
+     "u": "https://fashionista.com/2026/12/best-beauty-products-2026-fashionista-editors",
+     "s": "Fashionista",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
+     "u": "https://coveteur.com/holiday-party-makeup-ideas",
+     "s": "Coveteur",
+     "d": "2026-12-14"
+    },
+    {
+     "t": "How is CVS sneaking brands into its stores without brand approval?",
+     "u": "https://www.glossy.co/podcasts/how-is-cvs-sneaking-brands-into-its-stores-without-brand-approval/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-11-05"
+    },
+    {
+     "t": "Mary Phillips, Patrick Ta to Headline Beautyworld Dubai’s 30th Edition",
+     "u": "https://wwd.com/beauty-industry-news/products/mary-phillips-patrick-ta-headline-beautyworld-dubais-30th-edition-1239146314/",
+     "s": "WWD Beauty",
+     "d": "2026-08-21"
+    },
+    {
+     "t": "Backstage With Heidi Montag",
+     "u": "https://fashionmagazine.com/beauty-grooming/backstage-with-heidi-montag/",
+     "s": "FASHION Magazine",
+     "d": "2026-07-29"
+    }
+   ],
+   "Tatcha": [
+    {
+     "t": "These Last-Minute Holiday Gifts Are Anything but an Afterthought",
+     "u": "https://thekit.ca/shopping/gift-guide/last-minute-christmas-gifts/",
+     "s": "The Kit",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Jennifer Hudson on Beauty Stocking Stuffers and What She Really Thinks of *That* LV Bag From Sex and the City",
+     "u": "https://www.whowhatwear.com/beauty/jennifer-hudson-ulta-beauty-holiday-interview",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
+     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-11"
+    },
+    {
+     "t": "NARS Gives Lips A Glossy Upgrade + More Beauty News",
+     "u": "https://fashionmagazine.com/beauty-grooming/nars-afterglow-lip-gelee-beauty-news/",
+     "s": "FASHION Magazine",
+     "d": "2026-12-11"
+    },
+    {
+     "t": "Lorne Lucree, Wizard Wellness | Glossy 50 2026",
+     "u": "https://www.glossy.co/beauty/wellness/lorne-lucree-wizard-wellness-glossy-50-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-11-26"
     }
    ],
    "Glossier": [
@@ -3369,52 +4123,6 @@
      "u": "https://fashionmagazine.com/beauty-grooming/fragrance-formats/",
      "s": "FASHION Magazine",
      "d": "2026-11-12"
-    }
-   ],
-   "Hourglass": [
-    {
-     "t": "Beautiful Winter Blush Is My Thing—6 Makeup Artist-Approved Trends I'm Adding to My \"Must-Try\" List",
-     "u": "https://www.whowhatwear.com/beauty/makeup/winter-2026-blush-trends",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
-     "u": "https://coveteur.com/holiday-party-makeup-ideas",
-     "s": "Coveteur",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "Carisa Janes’ New Beauty Concept Store Wants Guests to Linger",
-     "u": "https://wwd.com/beauty-industry-news/beauty-features/new-york-beauty-store-outside-in-nature-things-1239203608/",
-     "s": "WWD Beauty",
-     "d": "2026-09-10"
-    },
-    {
-     "t": "5 Beauty Products A 40-Something Is Adding To Her Cart During The Sephora Spring Sale",
-     "u": "https://chatelaine.com/style/beauty/sephora-spring-sale-2026/",
-     "s": "Chatelaine",
-     "d": "2026-03-27"
-    }
-   ],
-   "Morphe": [
-    {
-     "t": "Beautiful Winter Blush Is My Thing—6 Makeup Artist-Approved Trends I'm Adding to My \"Must-Try\" List",
-     "u": "https://www.whowhatwear.com/beauty/makeup/winter-2026-blush-trends",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "Glossy Pop Newsletter: The influencers fueling the mass beauty comeback",
-     "u": "https://www.glossy.co/beauty/the-influencers-fueling-the-mass-beauty-comeback/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-06-05"
-    },
-    {
-     "t": "Do These 2016 Beauty Trends Still Hold Up Today?",
-     "u": "https://fashionmagazine.com/beauty-grooming/2016-beauty-trends/",
-     "s": "FASHION Magazine",
-     "d": "2026-01-23"
     }
    ],
    "NARS": [
@@ -3481,102 +4189,6 @@
      "d": "2026-12-14"
     }
    ],
-   "Saie": [
-    {
-     "t": "Beautiful Winter Blush Is My Thing—6 Makeup Artist-Approved Trends I'm Adding to My \"Must-Try\" List",
-     "u": "https://www.whowhatwear.com/beauty/makeup/winter-2026-blush-trends",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "From Hero Bronzer to '90s French Twists—These Beauty Trends Will See a Chic Resurgence in 2027",
-     "u": "https://www.whowhatwear.com/beauty/beauty-trends-making-a-comeback-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "Your Ultimate 2027 Beauty Horoscope — Decoded",
-     "u": "https://www.refinery29.com/en-us/2027-beauty-horoscope-products?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "The Reviews Are In: These Were the Top 10 Beauty Launches of 2026, Period",
-     "u": "https://www.whowhatwear.com/beauty/best-beauty-launches-of-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "Why Beauty Brands Are Cutting SKUs Instead of Launching More (Best of 2026)",
-     "u": "https://fashionista.com/2026/12/beauty-brands-sku-reduction-retail-strategy-2",
-     "s": "Fashionista",
-     "d": "2026-12-11"
-    }
-   ],
-   "Fenty Beauty": [
-    {
-     "t": "Jennifer Hudson on Beauty Stocking Stuffers and What She Really Thinks of *That* LV Bag From Sex and the City",
-     "u": "https://www.whowhatwear.com/beauty/jennifer-hudson-ulta-beauty-holiday-interview",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "Crowd-Pleasing Nordstrom Gifts On Sale For Everyone On Your List",
-     "u": "https://www.refinery29.com/en-us/best-nordstrom-gifts-sale?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-10"
-    },
-    {
-     "t": "The Seriously Stylish Guide to Black Friday Shopping in Canada",
-     "u": "https://thekit.ca/shopping/gift-guide/best-black-friday-deals-canada-2026/",
-     "s": "The Kit",
-     "d": "2026-11-26"
-    },
-    {
-     "t": "Chic New Ways to Make Your Hair and Makeup Sparkle for Party Season",
-     "u": "https://thekit.ca/beauty/how-to-wear-glitter-hair-makeup/",
-     "s": "The Kit",
-     "d": "2026-11-17"
-    },
-    {
-     "t": "Veteran exec Jaimee Holmes unpacks ‘eye patch gate’ and why innovation spurred Fel Beauty’s quick Sephora sell out",
-     "u": "https://www.glossy.co/podcasts/veteran-exec-jaimee-holmes-unpacks-eye-patch-gate-and-why-innovation-spurred-fel-beautys-quick-sephora-sell-out/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-10-01"
-    }
-   ],
-   "Tatcha": [
-    {
-     "t": "Jennifer Hudson on Beauty Stocking Stuffers and What She Really Thinks of *That* LV Bag From Sex and the City",
-     "u": "https://www.whowhatwear.com/beauty/jennifer-hudson-ulta-beauty-holiday-interview",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
-     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "NARS Gives Lips A Glossy Upgrade + More Beauty News",
-     "u": "https://fashionmagazine.com/beauty-grooming/nars-afterglow-lip-gelee-beauty-news/",
-     "s": "FASHION Magazine",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "Lorne Lucree, Wizard Wellness | Glossy 50 2026",
-     "u": "https://www.glossy.co/beauty/wellness/lorne-lucree-wizard-wellness-glossy-50-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-11-26"
-    },
-    {
-     "t": "The Seriously Stylish Guide to Black Friday Shopping in Canada",
-     "u": "https://thekit.ca/shopping/gift-guide/best-black-friday-deals-canada-2026/",
-     "s": "The Kit",
-     "d": "2026-11-26"
-    }
-   ],
    "NYX": [
     {
      "t": "They're Here: The Only 2027 Dress Trends Fashion People Will Wear",
@@ -3609,102 +4221,6 @@
      "d": "2026-08-13"
     }
    ],
-   "Tom Ford Beauty": [
-    {
-     "t": "They're Here: The Only 2027 Dress Trends Fashion People Will Wear",
-     "u": "https://www.whowhatwear.com/fashion/dresses/dress-trends-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "The Reviews Are In: These Were the Top 10 Beauty Launches of 2026, Period",
-     "u": "https://www.whowhatwear.com/beauty/best-beauty-launches-of-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "Reporting for Duty: 2027’s New Style Guard",
-     "u": "https://www.whowhatwear.com/fashion/celebrity-style/rising-stars-fashion-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "And Now, the Looks, Outfits and Style Moments That Dominated Fashion in 2026",
-     "u": "https://www.whowhatwear.com/fashion/biggest-fashion-moments-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "The 2026 Runway Moments We’re Still Thinking About",
-     "u": "https://coveteur.com/most-iconic-runway-moments-2026",
-     "s": "Coveteur",
-     "d": "2026-12-16"
-    }
-   ],
-   "Armani Beauty": [
-    {
-     "t": "From Alex Cooper's \"Champagne Angel\" Makeup to Kylie Jenner's Fluttery VS Lashes: 3 Celeb Looks to Copy for NYE",
-     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-eve-makeup-looks",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "More Scents. More Fun. More to Unwrap.",
-     "u": "https://thekit.ca/sponsored/more-scents-more-fun-more-to-unwrap/",
-     "s": "The Kit",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
-     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "Gifts for Your Favourite Beauty Lover Are Here!",
-     "u": "https://thekit.ca/sponsored/gifts-for-your-favourite-beauty-lover-are-here/",
-     "s": "The Kit",
-     "d": "2026-12-08"
-    },
-    {
-     "t": "The 53 Best Cyber Monday 2026 Fragrance Deals to Round Out Your Collection",
-     "u": "https://www.harpersbazaar.com/beauty/health/a74548976/best-black-friday-cyber-monday-fragrance-sales-deals-2026/",
-     "s": "Harper's Bazaar",
-     "d": "2026-11-30"
-    }
-   ],
-   "Charlotte Tilbury": [
-    {
-     "t": "From Alex Cooper's \"Champagne Angel\" Makeup to Kylie Jenner's Fluttery VS Lashes: 3 Celeb Looks to Copy for NYE",
-     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-eve-makeup-looks",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "The Stats Don't Lie: These Were *Officially* the Most Popular Beauty Products of 2026",
-     "u": "https://www.whowhatwear.com/beauty/most-popular-beauty-products-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
-     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "NARS Gives Lips A Glossy Upgrade + More Beauty News",
-     "u": "https://fashionmagazine.com/beauty-grooming/nars-afterglow-lip-gelee-beauty-news/",
-     "s": "FASHION Magazine",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "Crowd-Pleasing Nordstrom Gifts On Sale For Everyone On Your List",
-     "u": "https://www.refinery29.com/en-us/best-nordstrom-gifts-sale?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-10"
-    }
-   ],
    "Haus Labs": [
     {
      "t": "From Alex Cooper's \"Champagne Angel\" Makeup to Kylie Jenner's Fluttery VS Lashes: 3 Celeb Looks to Copy for NYE",
@@ -3735,38 +4251,6 @@
      "u": "https://fashionmagazine.com/beauty-grooming/fashion-teams-favourite-lipsticks-of-all-time/",
      "s": "FASHION Magazine",
      "d": "2026-07-29"
-    }
-   ],
-   "Makeup by Mario": [
-    {
-     "t": "From Alex Cooper's \"Champagne Angel\" Makeup to Kylie Jenner's Fluttery VS Lashes: 3 Celeb Looks to Copy for NYE",
-     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-eve-makeup-looks",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "Your Ultimate 2027 Beauty Horoscope — Decoded",
-     "u": "https://www.refinery29.com/en-us/2027-beauty-horoscope-products?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
-     "u": "https://coveteur.com/holiday-party-makeup-ideas",
-     "s": "Coveteur",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "How Hannah Montana Inspired an Entire Generation of Fashion and Beauty Professionals (Best of 2026)",
-     "u": "https://fashionista.com/2026/12/hannah-montana-anniversary-fashion-beauty-gen-z-influence-2",
-     "s": "Fashionista",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "How Makeup by Mario balances paid and organic content",
-     "u": "https://www.glossy.co/beauty/how-makeup-by-mario-balances-paid-and-organic-content/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-05-20"
     }
    ],
    "Maybelline": [
@@ -3885,70 +4369,6 @@
      "d": "2026-02-18"
     }
    ],
-   "L'Oréal": [
-    {
-     "t": "From Hero Bronzer to '90s French Twists—These Beauty Trends Will See a Chic Resurgence in 2027",
-     "u": "https://www.whowhatwear.com/beauty/beauty-trends-making-a-comeback-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "No Eye Cream Can Rival Botox, But These 6 Instantly Tightening Formulas Come Close",
-     "u": "https://www.whowhatwear.com/beauty/skin/best-instant-eye-creams",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "Must Read: Valentino Denies Rumors of Alessandro Michele’s Exit, NYC Ban on Surveillance Pricing Takes Effect",
-     "u": "https://fashionista.com/2026/12/valentino-denies-alessandro-michele-exit-rumors",
-     "s": "Fashionista",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "L’Oréal China Taps Young Talent to Explore AI Consumer Potential",
-     "u": "https://wwd.com/beauty-industry-news/beauty-features/loreal-china-hackathon-ai-consumer-use-1239491167/",
-     "s": "WWD Beauty",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "Must Read: The Biggest Marketing Trends of 2026, Buyer of Princess Diana's 'Revenge Dress' Shares His Plans",
-     "u": "https://fashionista.com/2026/12/biggest-marketing-trends-of-2026-fashion",
-     "s": "Fashionista",
-     "d": "2026-12-14"
-    }
-   ],
-   "YSL Beauty": [
-    {
-     "t": "72 Hours in a Private Chalet in Courchevel With Alo",
-     "u": "https://www.whowhatwear.com/living/travel/alo-winter-atelier-courchevel-trip-recap-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "The 15 Most-Purchased Beauty Products Of 2026, According To R29 Readers",
-     "u": "https://www.refinery29.com/en-us/most-wanted-best-selling-beauty-products-2026?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-15"
-    },
-    {
-     "t": "Is YSL Beauty’s New Lip Stain Worth the Hype? We Tried It Before Everyone Else",
-     "u": "https://coveteur.com/ysl-lovenude-lip-stain-review",
-     "s": "Coveteur",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "Fragrance Icon Status Wrapped and Ready to Gift",
-     "u": "https://thekit.ca/sponsored/fragrance-icon-status-wrapped-and-ready-to-gift/",
-     "s": "The Kit",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "Give Him the Fragrance He Didn’t Know He Needed",
-     "u": "https://thekit.ca/sponsored/give-him-the-fragrance-he-didnt-know-he-needed/",
-     "s": "The Kit",
-     "d": "2026-12-14"
-    }
-   ],
    "Natasha Denona": [
     {
      "t": "Pantone's 2027 Color of the Year Is Iridescent and Dreamy—14 Beauty Products That Channel the Vibe",
@@ -3989,70 +4409,6 @@
      "d": "2026-11-17"
     }
    ],
-   "e.l.f.": [
-    {
-     "t": "Chatelaine’s Most-Read Beauty Stories Of 2026",
-     "u": "https://chatelaine.com/style/beauty/most-popular-beauty-stories-2026/",
-     "s": "Chatelaine",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "The e.l.f. Cosmetics Gift Edit for Everyone in Your Group Chat",
-     "u": "https://www.cosmopolitan.com/style-beauty/a74602653/the-elf-cosmetics-gift-edit-for-everyone-in-your-group-chat/",
-     "s": "Cosmopolitan",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
-     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "‘There is still a little bit more risk aversion’: How beauty M&A is shaping up for 2027",
-     "u": "https://www.glossy.co/beauty/there-is-still-a-little-bit-more-risk-aversion-how-beauty-ma-is-shaping-up-for-2027/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-11-30"
-    },
-    {
-     "t": "Inside E.l.f.’s 5-days-a-week Twitch strategy",
-     "u": "https://www.glossy.co/beauty/elf-twitch-livestreaming-strategy/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-11-30"
-    }
-   ],
-   "Clinique": [
-    {
-     "t": "It’s Time To Lock In—These 29 Last-Minute Stocking Stuffers Will Make Everyone Jealous of Each Other",
-     "u": "https://www.whowhatwear.com/fashion/shopping/best-last-minute-stocking-stuffer-gifts-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "A Little Luxury, A Lot of Value",
-     "u": "https://thekit.ca/sponsored/a-little-luxury-a-lot-of-value/",
-     "s": "The Kit",
-     "d": "2026-12-07"
-    },
-    {
-     "t": "On the Town: The Kit’s Home for the Holidays",
-     "u": "https://thekit.ca/events/on-the-town-the-kits-home-for-the-holidays/",
-     "s": "The Kit",
-     "d": "2026-12-02"
-    },
-    {
-     "t": "Lorne Lucree, Wizard Wellness | Glossy 50 2026",
-     "u": "https://www.glossy.co/beauty/wellness/lorne-lucree-wizard-wellness-glossy-50-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-11-26"
-    },
-    {
-     "t": "The Latest Beauty Executive Moves at Front Row, the Estée Lauder Cos. and More",
-     "u": "https://wwd.com/beauty-industry-news/beauty-features/beauty-executive-moves-november-2026-1239398638/",
-     "s": "WWD Beauty",
-     "d": "2026-11-10"
-    }
-   ],
    "Pat McGrath Labs": [
     {
      "t": "It’s Time To Lock In—These 29 Last-Minute Stocking Stuffers Will Make Everyone Jealous of Each Other",
@@ -4083,166 +4439,6 @@
      "u": "https://fashionmagazine.com/beauty-grooming/kristen-bell-loreal-paris-beauty-news/",
      "s": "FASHION Magazine",
      "d": "2026-08-28"
-    }
-   ],
-   "MAC": [
-    {
-     "t": "The Reviews Are In: These Were the Top 10 Beauty Launches of 2026, Period",
-     "u": "https://www.whowhatwear.com/beauty/best-beauty-launches-of-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "From Bleached Brows To Bieber Collabs, These Were The Standout Beauty Moments Of 2026",
-     "u": "https://coveteur.com/best-beauty-moments-2026",
-     "s": "Coveteur",
-     "d": "2026-12-15"
-    },
-    {
-     "t": "Must Read: Depop CEO Peter Semple Exits, The Quality Group Buys Kourtney Kardashian's Lemme",
-     "u": "https://fashionista.com/2026/12/depop-ceo-peter-semple-exits",
-     "s": "Fashionista",
-     "d": "2026-12-15"
-    },
-    {
-     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
-     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "MAC Cosmetics to Launch ‘Made for China’ Setting Powder",
-     "u": "https://wwd.com/beauty-industry-news/color-cosmetics/mac-cosmetics-asia-exclusive-setting-powder-1239463596/",
-     "s": "WWD Beauty",
-     "d": "2026-11-24"
-    }
-   ],
-   "Bobbi Brown": [
-    {
-     "t": "POV Beauty's CEO on Entering Sephora While Closing Its $15 Million Series A Round",
-     "u": "https://fashionista.com/2026/12/ani-hadjinian-pov-beauty-ceo-interview",
-     "s": "Fashionista",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "FASHION Celebrates Its Inaugural Drop Awards",
-     "u": "https://fashionmagazine.com/style/fashion-celebrates-its-inaugural-drop-awards/",
-     "s": "FASHION Magazine",
-     "d": "2026-12-15"
-    },
-    {
-     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
-     "u": "https://coveteur.com/holiday-party-makeup-ideas",
-     "s": "Coveteur",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
-     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "Gaétane Baudry Joins Bobbi Brown to Lead Brand’s Next Growth Chapter",
-     "u": "https://wwd.com/beauty-industry-news/color-cosmetics/gaetane-baudry-joins-bobbi-brown-1239319698/",
-     "s": "WWD Beauty",
-     "d": "2026-10-08"
-    }
-   ],
-   "Estée Lauder": [
-    {
-     "t": "POV Beauty's CEO on Entering Sephora While Closing Its $15 Million Series A Round",
-     "u": "https://fashionista.com/2026/12/ani-hadjinian-pov-beauty-ceo-interview",
-     "s": "Fashionista",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "The 15 Best Skincare Brands for Women Over 50",
-     "u": "https://www.harpersbazaar.com/beauty/skin-care/a74615845/best-skincare-brands-women-over-50/",
-     "s": "Harper's Bazaar",
-     "d": "2026-12-15"
-    },
-    {
-     "t": "Estée Lauder Partners With Stanford Medicine to Advance Skin Longevity Science",
-     "u": "https://wwd.com/beauty-industry-news/skin-care/estee-lauder-partners-stanford-advance-skin-longevity-1239490700/",
-     "s": "WWD Beauty",
-     "d": "2026-12-15"
-    },
-    {
-     "t": "FASHION Celebrates Its Inaugural Drop Awards",
-     "u": "https://fashionmagazine.com/style/fashion-celebrates-its-inaugural-drop-awards/",
-     "s": "FASHION Magazine",
-     "d": "2026-12-15"
-    },
-    {
-     "t": "The Biggest Beauty Deal in 2026? It Didn’t Happen.",
-     "u": "https://wwd.com/beauty-industry-news/beauty-features/biggest-beauty-deal-2026-did-not-happen-puig-lauder-1239491357/",
-     "s": "WWD Beauty",
-     "d": "2026-12-14"
-    }
-   ],
-   "Lancôme": [
-    {
-     "t": "9 Best Lancôme Products 2026 to Upgrade Your Routines",
-     "u": "https://www.allure.com/story/best-lancome-makeup-skin-care",
-     "s": "Allure",
-     "d": "2026-12-15"
-    },
-    {
-     "t": "A Bouncy Blowout Between Art Basel Plans? K18 Had a Chair for That",
-     "u": "https://coveteur.com/k18-casa-vayner-art-basel",
-     "s": "Coveteur",
-     "d": "2026-12-09"
-    },
-    {
-     "t": "A Little Luxury, A Lot of Value",
-     "u": "https://thekit.ca/sponsored/a-little-luxury-a-lot-of-value/",
-     "s": "The Kit",
-     "d": "2026-12-07"
-    },
-    {
-     "t": "The 12 Advent Calendars Actually Worth the Splurge",
-     "u": "https://thekit.ca/shopping/gift-guide/best-advent-calendars-2026/",
-     "s": "The Kit",
-     "d": "2026-11-09"
-    },
-    {
-     "t": "EXCLUSIVE: Lancôme Is Launching the ‘I’m Fine’ Women’s Mental Health Program",
-     "u": "https://wwd.com/beauty-industry-news/beauty-features/lancome-womens-mental-health-program-im-fine-launch-1239319661/",
-     "s": "WWD Beauty",
-     "d": "2026-10-08"
-    }
-   ],
-   "Merit": [
-    {
-     "t": "The 15 Most-Purchased Beauty Products Of 2026, According To R29 Readers",
-     "u": "https://www.refinery29.com/en-us/most-wanted-best-selling-beauty-products-2026?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-15"
-    },
-    {
-     "t": "How to Build a Beauty Brand That Stands Out in a Crowded Market (Best of 2026)",
-     "u": "https://fashionista.com/2026/12/how-to-build-a-beauty-brand-to-stand-out-2",
-     "s": "Fashionista",
-     "d": "2026-12-10"
-    },
-    {
-     "t": "The Data Is In: These Are The 29 Best Products To Gift, According To Readers",
-     "u": "https://www.refinery29.com/en-us/most-wanted-best-selling-products-holiday-gifts?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-09"
-    },
-    {
-     "t": "The Cyber Monday 2026 Beauty and Grooming Deals We’re Adding to Our Carts",
-     "u": "https://fashionmagazine.com/beauty-grooming/black-friday-cyber-monday-2026-canada-beauty-grooming/",
-     "s": "FASHION Magazine",
-     "d": "2026-11-24"
-    },
-    {
-     "t": "Tatcha is Helping You De-Stress Your Skin + More Beauty News",
-     "u": "https://fashionmagazine.com/beauty-grooming/tatcha-neuroskin-science/",
-     "s": "FASHION Magazine",
-     "d": "2026-09-18"
     }
    ],
    "Huda Beauty": [
@@ -4323,38 +4519,6 @@
      "d": "2026-02-18"
     }
    ],
-   "OUAI": [
-    {
-     "t": "How Can Gen Alpha Beauty Brands Successfully Age Up With Their Consumers? (Best of 2026)",
-     "u": "https://fashionista.com/2026/12/gen-alpha-beauty-brands-aging-up-with-consumers-millennial-gen-z-advice-2",
-     "s": "Fashionista",
-     "d": "2026-12-15"
-    },
-    {
-     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
-     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "Weekly Drop Watch: Reformation x Ciara Miller, Damson Madder, Cecilie Bahnsen x Alpha Industries and More",
-     "u": "https://fashionista.com/2026/12/best-fashion-beauty-launches-collaborations-december-10",
-     "s": "Fashionista",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "Amanda Martinez, Ouai | Glossy 50 2026",
-     "u": "https://www.glossy.co/beauty/amanda-martinez-ouai-glossy-50-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-11-26"
-    },
-    {
-     "t": "The Fragrance Industry’s Next Frontier? Solids, Accessories, Jellies and Balms",
-     "u": "https://fashionmagazine.com/beauty-grooming/fragrance-formats/",
-     "s": "FASHION Magazine",
-     "d": "2026-11-12"
-    }
-   ],
    "Tower 28": [
     {
      "t": "How Can Gen Alpha Beauty Brands Successfully Age Up With Their Consumers? (Best of 2026)",
@@ -4411,38 +4575,6 @@
      "u": "https://fashionmagazine.com/beauty-grooming/makeup-reformulations-explained/",
      "s": "FASHION Magazine",
      "d": "2026-04-13"
-    }
-   ],
-   "Patrick Ta": [
-    {
-     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
-     "u": "https://coveteur.com/holiday-party-makeup-ideas",
-     "s": "Coveteur",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "How is CVS sneaking brands into its stores without brand approval?",
-     "u": "https://www.glossy.co/podcasts/how-is-cvs-sneaking-brands-into-its-stores-without-brand-approval/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-11-05"
-    },
-    {
-     "t": "Mary Phillips, Patrick Ta to Headline Beautyworld Dubai’s 30th Edition",
-     "u": "https://wwd.com/beauty-industry-news/products/mary-phillips-patrick-ta-headline-beautyworld-dubais-30th-edition-1239146314/",
-     "s": "WWD Beauty",
-     "d": "2026-08-21"
-    },
-    {
-     "t": "Backstage With Heidi Montag",
-     "u": "https://fashionmagazine.com/beauty-grooming/backstage-with-heidi-montag/",
-     "s": "FASHION Magazine",
-     "d": "2026-07-29"
-    },
-    {
-     "t": "Exclusive: Patrick Ta sets the record straight on ‘transition blush’",
-     "u": "https://www.glossy.co/beauty/exclusive-patrick-ta-sets-the-record-straight-on-transition-blush/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-05-28"
     }
    ],
    "Urban Decay": [
@@ -4651,38 +4783,6 @@
      "d": "2026-07-15"
     }
    ],
-   "Drunk Elephant": [
-    {
-     "t": "The Seriously Stylish Guide to Black Friday Shopping in Canada",
-     "u": "https://thekit.ca/shopping/gift-guide/best-black-friday-deals-canada-2026/",
-     "s": "The Kit",
-     "d": "2026-11-26"
-    },
-    {
-     "t": "I Spent Years Trying to Have My Own Style—Then I Realized I’m Turning Into My Mother",
-     "u": "https://thekit.ca/living/mother-daughter-style-inspiration/",
-     "s": "The Kit",
-     "d": "2026-05-08"
-    },
-    {
-     "t": "These Jelly Beauty Products Will Bring Joy (+ Hydration) to Your Routine",
-     "u": "https://fashionmagazine.com/beauty-grooming/jelly-beauty-products/",
-     "s": "FASHION Magazine",
-     "d": "2026-04-28"
-    },
-    {
-     "t": "Glossy Pop Newsletter: In 2025, Gen Alpha arrived as beauty consumers — in 2026, they will reshape the industry",
-     "u": "https://www.glossy.co/beauty/in-2025-gen-alpha-arrived-as-beauty-consumers-in-2026-they-will-reshape-the-industry/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-01-09"
-    },
-    {
-     "t": "Start the Car(t)! 27 Black Friday and Cyber Monday Beauty and Wellness Deals We’re Stocking Up On",
-     "u": "https://thekit.ca/beauty/best-cyber-monday-beauty-deals-2025/",
-     "s": "The Kit",
-     "d": "2025-11-28"
-    }
-   ],
    "Revlon": [
     {
      "t": "‘There’s nothing wrong with being a heritage brand’: How Revlon is updating its image by looking to the past",
@@ -4747,14 +4847,6 @@
      "d": "2026-05-29"
     }
    ],
-   "Innisfree": [
-    {
-     "t": "Your favorite beauty brands are now also entertainment brands",
-     "u": "https://www.glossy.co/beauty/your-favorite-beauty-brands-are-now-also-entertainment-brands/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-08-05"
-    }
-   ],
    "Beautyblender": [
     {
      "t": "The Only Tinted Moisturizer I Use as a Busy Mom",
@@ -4796,17 +4888,73 @@
      "s": "Glossy",
      "d": "2025-12-19"
     }
-   ],
-   "Ami Colé": [
-    {
-     "t": "AS Beauty CEO Joey Shamah on shuttering CoverFX and Mally Beauty (for now), plus warning signs a brand is going under",
-     "u": "https://www.glossy.co/beauty/as-beauty-ceo-joey-shamah-on-shuttering-coverfx-and-mally-beauty-for-now-plus-warning-signs-a-brand-is-going-under/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-01-29"
-    }
    ]
   },
   "CA": {
+   "Dior Beauty": [
+    {
+     "t": "An Inside Look at Dior’s New Prestige La Crème",
+     "u": "https://fashionmagazine.com/beauty-grooming/dior-prestige-la-creme-2/",
+     "s": "FASHION Magazine",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "The Rise of Designer Bags Among Male Athletes",
+     "u": "https://fashionmagazine.com/style/designer-bags-male-athletes/",
+     "s": "FASHION Magazine",
+     "d": "2026-12-16"
+    },
+    {
+     "t": "Innovation Meets Tradition at Global Sustainable Fashion Week in Budapest",
+     "u": "https://fashionmagazine.com/style/global-sustainable-fashion-week-budapest/",
+     "s": "FASHION Magazine",
+     "d": "2026-12-11"
+    },
+    {
+     "t": "The 14 Best Experiential Gifts for the Person Who Has Everything",
+     "u": "https://fashionmagazine.com/gift-guide-2026/best-experiential-gifts-for-person-who-has-everything/",
+     "s": "FASHION Magazine",
+     "d": "2026-12-10"
+    },
+    {
+     "t": "Time Slows Down at this Dreamy Escape in Turks and Caicos",
+     "u": "https://thekit.ca/living/travel-life/wymara-resort-turks-and-caicos/",
+     "s": "The Kit",
+     "d": "2026-12-10"
+    }
+   ],
+   "Tatcha": [
+    {
+     "t": "These Last-Minute Holiday Gifts Are Anything but an Afterthought",
+     "u": "https://thekit.ca/shopping/gift-guide/last-minute-christmas-gifts/",
+     "s": "The Kit",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "NARS Gives Lips A Glossy Upgrade + More Beauty News",
+     "u": "https://fashionmagazine.com/beauty-grooming/nars-afterglow-lip-gelee-beauty-news/",
+     "s": "FASHION Magazine",
+     "d": "2026-12-11"
+    },
+    {
+     "t": "The Seriously Stylish Guide to Black Friday Shopping in Canada",
+     "u": "https://thekit.ca/shopping/gift-guide/best-black-friday-deals-canada-2026/",
+     "s": "The Kit",
+     "d": "2026-11-26"
+    },
+    {
+     "t": "The Cyber Monday 2026 Beauty and Grooming Deals We’re Adding to Our Carts",
+     "u": "https://fashionmagazine.com/beauty-grooming/black-friday-cyber-monday-2026-canada-beauty-grooming/",
+     "s": "FASHION Magazine",
+     "d": "2026-11-24"
+    },
+    {
+     "t": "The Very Best Advent Calendars of 2026",
+     "u": "https://fashionmagazine.com/style/shopping/best-advent-calendars-2026-canada/",
+     "s": "FASHION Magazine",
+     "d": "2026-11-09"
+    }
+   ],
    "Haus Labs": [
     {
      "t": "Chatelaine’s Most-Read Beauty Stories Of 2026",
@@ -4901,38 +5049,6 @@
      "u": "https://fashionmagazine.com/style/pinterest-predicts-2027-is-here-these-are-the-7-trends-were-saving/",
      "s": "FASHION Magazine",
      "d": "2026-12-08"
-    }
-   ],
-   "Dior Beauty": [
-    {
-     "t": "The Rise of Designer Bags Among Male Athletes",
-     "u": "https://fashionmagazine.com/style/designer-bags-male-athletes/",
-     "s": "FASHION Magazine",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "Innovation Meets Tradition at Global Sustainable Fashion Week in Budapest",
-     "u": "https://fashionmagazine.com/style/global-sustainable-fashion-week-budapest/",
-     "s": "FASHION Magazine",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "The 14 Best Experiential Gifts for the Person Who Has Everything",
-     "u": "https://fashionmagazine.com/gift-guide-2026/best-experiential-gifts-for-person-who-has-everything/",
-     "s": "FASHION Magazine",
-     "d": "2026-12-10"
-    },
-    {
-     "t": "Time Slows Down at this Dreamy Escape in Turks and Caicos",
-     "u": "https://thekit.ca/living/travel-life/wymara-resort-turks-and-caicos/",
-     "s": "The Kit",
-     "d": "2026-12-10"
-    },
-    {
-     "t": "18 Home Decor Gifts for People With Impeccable Taste",
-     "u": "https://thekit.ca/shopping/gift-guide/best-home-gifts-2026/",
-     "s": "The Kit",
-     "d": "2026-12-10"
     }
    ],
    "Bobbi Brown": [
@@ -5253,38 +5369,6 @@
      "u": "https://fashionmagazine.com/beauty-grooming/best-beauty-gifts-2026/",
      "s": "FASHION Magazine",
      "d": "2026-11-18"
-    }
-   ],
-   "Tatcha": [
-    {
-     "t": "NARS Gives Lips A Glossy Upgrade + More Beauty News",
-     "u": "https://fashionmagazine.com/beauty-grooming/nars-afterglow-lip-gelee-beauty-news/",
-     "s": "FASHION Magazine",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "The Seriously Stylish Guide to Black Friday Shopping in Canada",
-     "u": "https://thekit.ca/shopping/gift-guide/best-black-friday-deals-canada-2026/",
-     "s": "The Kit",
-     "d": "2026-11-26"
-    },
-    {
-     "t": "The Cyber Monday 2026 Beauty and Grooming Deals We’re Adding to Our Carts",
-     "u": "https://fashionmagazine.com/beauty-grooming/black-friday-cyber-monday-2026-canada-beauty-grooming/",
-     "s": "FASHION Magazine",
-     "d": "2026-11-24"
-    },
-    {
-     "t": "The Very Best Advent Calendars of 2026",
-     "u": "https://fashionmagazine.com/style/shopping/best-advent-calendars-2026-canada/",
-     "s": "FASHION Magazine",
-     "d": "2026-11-09"
-    },
-    {
-     "t": "The 12 Advent Calendars Actually Worth the Splurge",
-     "u": "https://thekit.ca/shopping/gift-guide/best-advent-calendars-2026/",
-     "s": "The Kit",
-     "d": "2026-11-09"
     }
    ],
    "The Ordinary": [
