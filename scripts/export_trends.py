@@ -33,7 +33,7 @@ def fetch_trending_rss(session, geo):
         title = item.findtext("title")
         if title:
             terms.append(sanitize_text(title, 120))
-        for child in item:
+        for child in item.iter():  # news titles sit inside <ht:news_item>
             if child.tag.endswith("news_item_title") and child.text:
                 terms.append(sanitize_text(child.text, 120))
     return dedupe_strings([t for t in terms if t])
