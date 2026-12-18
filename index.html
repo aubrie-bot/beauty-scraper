@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>North America Beauty Brand Trend Ranking · Google Trends Edition</title>
+<script src="https://cdn.jsdelivr.net/npm/plotly.js-dist-min@2.35.2/plotly.min.js"></script>
+<style>
+  :root{--pink:#d81b60;--ink:#2d2328;--muted:#7a6a72;--line:#f1d8e4;--bg:#fffafc}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI","Noto Sans TC",sans-serif;color:var(--ink);background:var(--bg)}
+  .layout{display:grid;grid-template-columns:320px 1fr;min-height:100vh}
+  aside{background:#fff;border-right:1px solid var(--line);padding:22px 20px;position:sticky;top:0;max-height:100vh;overflow-y:auto}
+  main{padding:28px 36px;min-width:0;max-width:1150px}
+  h2{font-size:1.1rem;margin:0 0 12px}
+  label.f{display:block;font-size:.82rem;color:var(--muted);margin:14px 0 5px}
+  select,textarea{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.9rem;background:#fff}
+  textarea{resize:vertical}
+  .radio label,.toggle{display:flex;align-items:center;gap:8px;font-size:.9rem;margin:5px 0;cursor:pointer}
+  .cap{font-size:.78rem;color:var(--muted);margin:4px 0}
+  .hero{padding:1.2rem 1.4rem;border-radius:20px;background:linear-gradient(135deg,#ffedf4 0%,#f7ecff 100%);border:1px solid rgba(233,30,99,.12);margin-bottom:1rem}
+  .hero h1{margin:0 0 6px;font-size:1.7rem}.hero p{margin:0;color:#5c4a53}
+  .run{width:100%;padding:12px;border:0;border-radius:12px;background:var(--pink);color:#fff;font-size:1rem;font-weight:700;cursor:pointer;margin:8px 0 18px}
+  .run:hover{background:#ad1457}
+  .btn{width:100%;padding:8px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;margin-top:14px}
+  .metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:12px}
+  .metric{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+  .metric .l{font-size:.78rem;color:var(--muted)}.metric .v{font-size:1.5rem;font-weight:700}
+  details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0}
+  summary{cursor:pointer;font-weight:600;font-size:.92rem}
+  .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 18px;margin-bottom:10px}
+  .rank{font-size:1.15rem;font-weight:800;color:var(--pink)}
+  .subtle{color:var(--muted);font-size:.9rem}.tiny{color:#8d7b84;font-size:.8rem}
+  .card details{border:0;padding:6px 0 0;margin:0}.card summary{font-weight:500;font-size:.85rem;color:var(--muted)}
+  .info{background:#eef6ff;color:#1e40af;padding:12px 14px;border-radius:12px}
+  .warn{background:#fff7e6;color:#8a5300;padding:12px 14px;border-radius:12px;margin:8px 0}
+  table{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff}
+  th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left}
+  th{background:#fff3f8}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:900px){.layout{grid-template-columns:1fr}aside{position:static;max-height:none}.metrics,.grid2{grid-template-columns:1fr 1fr}main{padding:18px}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside>
+  <h2>Analysis Settings</h2>
+  <label class="f">Region</label>
+  <select id="geo"><option>US</option><option>CA</option></select>
+
+  <label class="f">Category Scope</label>
+  <div class="radio" id="cat">
+    <label><input type="radio" name="cat" value="makeup" checked> Makeup Only</label>
+    <label><input type="radio" name="cat" value="skincare"> Skincare Only</label>
+    <label><input type="radio" name="cat" value="both"> Makeup + Skincare</label>
+  </div>
+
+  <label class="toggle" style="margin-top:14px"><input type="checkbox" id="useDefault" checked> Use default Sephora / Ulta brand pool</label>
+
+  <label class="f">Custom Brand List (one per line or comma-separated)</label>
+  <textarea id="custom" rows="6">Rhode
+Saie
+Merit
+Haus Labs</textarea>
+
+  <label class="toggle" style="margin-top:12px"><input type="checkbox" id="useFallback" checked> Use brand monitoring keyword library when live trends are insufficient</label>
+
+  <label class="f">Extra live terms to score (optional)</label>
+  <textarea id="extra" rows="3" placeholder="e.g. rare beauty blush viral"></textarea>
+  <p class="cap">Paste terms you saw on Google Trends; they are scored together with the latest snapshot.</p>
+
+  <p class="cap" id="capCustom"></p>
+  <p class="cap" id="capDefault"></p>
+  <button class="btn" id="clearBtn">♻️ Clear results</button>
+</aside>
+
+<main>
+  <div class="hero">
+    <h1>💄 North America Beauty Brand Trend Ranking</h1>
+    <p>Ranks only verified, existing brands by combining Google Trends Trending Now with a curated pool of popular Sephora / Ulta brands for trend monitoring.</p>
+  </div>
+  <p class="cap" id="snap">Loading the latest Google Trends snapshot…</p>
+  <button class="run" id="runBtn">🔍 Start Analysis</button>
+  <div id="out"><div class="info">Configure your settings in the sidebar, then click 'Start Analysis'.</div></div>
+</main>
+</div>
+
+<script>
+// ======== Ported from utils.py ========
+const DEFAULT_BRANDS = ["Rare Beauty","Fenty Beauty","NARS","Charlotte Tilbury","MAC","Urban Decay","Too Faced","Tarte","Benefit Cosmetics","Clinique","Estée Lauder","Estee Lauder","Lancôme","Lancome","Maybelline","L'Oréal","Loreal","Revlon","NYX","e.l.f.","Elf","CeraVe","The Ordinary","Paula's Choice","Drunk Elephant","Tatcha","Glossier","Tower 28","Kosas","Patrick Ta","Makeup by Mario","Natasha Denona","Huda Beauty","Anastasia Beverly Hills","ABH","Morphe","Laura Mercier","Bobbi Brown","Dior","Chanel","YSL","Tom Ford","Hourglass","ColourPop","Colourpop","IT Cosmetics","Fresh","Laneige","Innisfree","COSRX","Rhode","Saie","Merit","Armani Beauty","Haus Labs","Milk Makeup","Beautyblender","bareMinerals","Ami Colé","Basma","Biossance","belif","Beauty of Joseon","Supergoop!","Shiseido","Sol de Janeiro","Dior Beauty","Sephora Collection","Ulta Beauty Collection","about-face","PAT McGRATH LABS","Tula","A313","Ahava","Algenist","ANUA","Aquaphor","Ardell","OUAI"];
+const MAKEUP_KEYWORDS = ["makeup","blush","foundation","concealer","mascara","lipstick","lip gloss","eyeshadow","palette","primer","setting spray","setting powder","bronzer","highlighter","lip liner","tint","skin tint","cushion","powder","sephora","ulta"];
+const SKINCARE_KEYWORDS = ["skincare","serum","moisturizer","cleanser","sunscreen","spf","retinol","vitamin c","niacinamide","hyaluronic","toner","exfoliant","cream","lotion","mask"];
+const DEFAULT_MONITOR_TERMS = ["Rare Beauty blush","Fenty Beauty gloss","Charlotte Tilbury foundation","NARS concealer","Maybelline mascara","e.l.f. blush","CeraVe moisturizer","The Ordinary serum","Tower 28 blush","Kosas concealer","Rhode peptide lip treatment","Saie blush","Merit beauty stick","Haus Labs foundation","Milk Makeup blush","Supergoop sunscreen","Laneige lip mask","Beauty of Joseon sunscreen","PAT McGRATH LABS palette","about-face eye paint"];
+const TREND_WORDS = ["viral","best","favorite","favourite","top","trending","must have"];
+
+const sanitize = (t, max=300) => { if (t == null) return ''; t = String(t).replace(/\s+/g,' ').trim(); return t.length > max ? t.slice(0, max-3) + '...' : t; };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function dedupe(items){ const seen = new Set(), out = []; for (const i of items){ const k = i.toLowerCase(); if (!seen.has(k)){ seen.add(k); out.push(i); } } return out; }
+function parseBrandInput(text){ if (!text) return []; return dedupe(text.split(/[\n,;|]+/).map(p => sanitize(p, 80)).filter(Boolean)); }
+function buildBrandPool(useDefault, custom){ return dedupe([...(useDefault ? DEFAULT_BRANDS : []), ...custom]); }
+function findBrandMentions(text, pool){ const t = text.toLowerCase(); return dedupe(pool.filter(b => t.includes(b.toLowerCase()))); }
+function isBeautyRelated(text, cats){
+  const t = text.toLowerCase();
+  if (TREND_WORDS.some(w => t.includes(w))) return true;
+  if (cats.includes('makeup') && MAKEUP_KEYWORDS.some(w => t.includes(w))) return true;
+  if (cats.includes('skincare') && SKINCARE_KEYWORDS.some(w => t.includes(w))) return true;
+  return false;
+}
+function scoreTerm(term, cats, pool, source='google_trends_trending_now'){
+  const m = findBrandMentions(term, pool);
+  if (!m.length || !isBeautyRelated(term, cats)) return null;
+  return {keyword: term, brand_mentions: m, trend_score: m.length*20, source};
+}
+function buildMonitorResults(cats, pool){
+  const res = [];
+  for (const term of DEFAULT_MONITOR_TERMS){
+    const m = findBrandMentions(term, pool);
+    if (!m.length || !isBeautyRelated(term, cats)) continue;
+    res.push({keyword: term, brand_mentions: m, trend_score: m.length*15, source: 'beauty_monitor_list'});
+  }
+  for (const brand of pool.slice(0, 60)){
+    const terms = [cats.includes('makeup') ? `${brand} blush` : '', cats.includes('skincare') ? `${brand} serum` : '', `${brand} Sephora`, `${brand} Ulta`];
+    for (const term of terms){
+      if (!term) continue;
+      const m = findBrandMentions(term, pool);
+      if (!m.length || !isBeautyRelated(term, cats)) continue;
+      res.push({keyword: term, brand_mentions: m, trend_score: m.length*10, source: 'custom_brand_monitor'});
+    }
+  }
+  return res.sort((a,b) => b.trend_score - a.trend_score);
+}
+function aggregate(results){
+  const stats = new Map();
+  for (const it of results){
+    for (const brand of it.brand_mentions){
+      if (!stats.has(brand)) stats.set(brand, {brand, mention_count:0, total_score:0, top_items:[], sources:new Set()});
+      const r = stats.get(brand);
+      r.mention_count += 1; r.total_score += it.trend_score; r.sources.add(it.source);
+      r.top_items.push({keyword: it.keyword, source: it.source, trend_score: it.trend_score});
+    }
+  }
+  const final = [...stats.values()].map(r => ({...r, top_items: [...r.top_items].sort((a,b) => b.trend_score - a.trend_score).slice(0,3), sources: [...r.sources].sort()}));
+  final.sort((a,b) => (b.total_score - a.total_score) || (b.mention_count - a.mention_count) || (b.brand.toLowerCase() > a.brand.toLowerCase() ? 1 : b.brand.toLowerCase() < a.brand.toLowerCase() ? -1 : 0));
+  return final.slice(0, 50);
+}
+function runAnalysis({geo, cats, useFallback, useDefault, custom, liveTerms}){
+  const logs = [];
+  const pool = buildBrandPool(useDefault, custom);
+  logs.push(`品牌池數量：${pool.length}`);
+  logs.push(`讀取 Google Trends Trending Now 快照（${geo}）：${liveTerms.length} 個詞`);
+  const scored = liveTerms.map(t => scoreTerm(t, cats, pool)).filter(Boolean);
+  let fallback = [];
+  if (useFallback && scored.length < 5){ logs.push('即時命中品牌不足，啟用品牌監測關鍵字庫...'); fallback = buildMonitorResults(cats, pool); }
+  return {aggregated: aggregate([...scored, ...fallback]), live_terms_count: liveTerms.length, matched_live_count: scored.length,
+          fallback_used: fallback.length > 0, progress_logs: logs, raw_live_terms: liveTerms.slice(0,50), brand_pool: pool};
+}
+
+// ======== Snapshot from the scheduled GitHub Action ========
+const SNAP_URL = 'https://raw.githubusercontent.com/aubrie-bot/beauty-scraper/master/data/trends.json';
+let snapshot = {generated_at: 0, geos: {US: [], CA: []}};
+fetch(SNAP_URL, {cache:'no-store'}).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(j => {
+  snapshot = j;
+  const when = j.generated_at ? new Date(j.generated_at*1000).toLocaleString() : 'never';
+  $('snap').textContent = `Google Trends snapshot: ${when} · US ${j.geos.US?.length||0} terms · CA ${j.geos.CA?.length||0} terms (refreshed every 6 h by GitHub Actions)`;
+}).catch(() => { $('snap').textContent = 'No Google Trends snapshot yet — the ranking will use the brand monitoring library and any terms you paste.'; });
+
+// ======== UI ========
+function $(id){ return document.getElementById(id); }
+function cats(){ const v = document.querySelector('input[name=cat]:checked').value; return v === 'both' ? ['makeup','skincare'] : [v]; }
+function caps(){ $('capCustom').textContent = `Custom brands: ${parseBrandInput($('custom').value).length}`; $('capDefault').textContent = `Built-in reference brands: ${DEFAULT_BRANDS.length}`; }
+$('custom').addEventListener('input', caps); caps();
+
+$('runBtn').onclick = () => {
+  const geo = $('geo').value;
+  const extra = $('extra').value.split(/\n+/).map(t => sanitize(t, 120)).filter(Boolean);
+  const liveTerms = dedupe([...(snapshot.geos?.[geo] || []), ...extra]);
+  render(runAnalysis({geo, cats: cats(), useFallback: $('useFallback').checked, useDefault: $('useDefault').checked, custom: parseBrandInput($('custom').value), liveTerms}));
+};
+$('clearBtn').onclick = () => { $('out').innerHTML = `<div class="info">Configure your settings in the sidebar, then click 'Start Analysis'.</div>`; };
+
+function render(r){
+  const agg = r.aggregated;
+  let h = `<div class="metrics">
+    <div class="metric"><div class="l">Raw Live Trend Terms</div><div class="v">${r.live_terms_count}</div></div>
+    <div class="metric"><div class="l">Matched Brand Terms</div><div class="v">${r.matched_live_count}</div></div>
+    <div class="metric"><div class="l">Fallback</div><div class="v">${r.fallback_used ? 'Enabled' : 'Not Used'}</div></div>
+    <div class="metric"><div class="l">Brand Pool Size</div><div class="v">${r.brand_pool.length}</div></div></div>
+  <details><summary>Current Brand Pool</summary><p>${r.brand_pool.length ? esc(r.brand_pool.join(', ')) : 'No brands in pool.'}</p></details>
+  <details><summary>Fetch Logs</summary>${r.progress_logs.map(l => `<p>${esc(sanitize(l))}</p>`).join('')}</details>
+  <details><summary>Raw Google Trends Terms</summary>${r.raw_live_terms.length ? '<ul>' + r.raw_live_terms.map(t => `<li>${esc(sanitize(t,120))}</li>`).join('') + '</ul>' : '<p>No raw trending terms captured.</p>'}</details>`;
+  h += `<h2 style="margin-top:22px">🏆 Brand Ranking</h2>`;
+  if (!agg.length) h += `<div class="warn">No matching brand results found. Try adding custom brands, switching to Makeup + Skincare, or enabling fallback.</div>`;
+  else h += `<div class="card"><div id="chart" style="height:${Math.max(300, Math.min(agg.length,20)*26+80)}px"></div></div>`;
+  agg.forEach((it, i) => {
+    h += `<div class="card"><div class="rank">#${i+1} ${esc(sanitize(it.brand,100))}</div>
+      <div class="subtle">Mentions: ${it.mention_count} | Trend Score: ${it.total_score}</div>
+      <div class="tiny">Sources: ${esc(it.sources.join(', '))}</div>
+      <details><summary>View Top Trending Terms</summary>${it.top_items.length ? it.top_items.map(t => `<p><b>${esc(sanitize(t.keyword,140))}</b><br><span class="tiny">Source: ${esc(sanitize(t.source,40))} | Score: ${t.trend_score}</span></p>`).join('') : '<p>No representative trending terms.</p>'}</details></div>`;
+  });
+  h += `<h2 style="margin-top:22px">📊 Raw Statistics Table</h2><div style="overflow-x:auto"><table><tr><th>Rank</th><th>Brand</th><th>Mentions</th><th>Trend Score</th><th>Sources</th></tr>` +
+    agg.map((p,i) => `<tr><td>${i+1}</td><td>${esc(sanitize(p.brand,100))}</td><td>${p.mention_count}</td><td>${p.total_score}</td><td>${esc(p.sources.join(', '))}</td></tr>`).join('') + `</table></div>`;
+  $('out').innerHTML = h;
+  if (agg.length){
+    const top = agg.slice(0, 20).reverse();
+    const srcColor = {google_trends_trending_now:'#d81b60', beauty_monitor_list:'#ab47bc', custom_brand_monitor:'#f48fb1'};
+    Plotly.newPlot('chart', [{type:'bar', orientation:'h', y: top.map(a => a.brand), x: top.map(a => a.total_score),
+      marker:{color: top.map(a => srcColor[a.sources.includes('google_trends_trending_now') ? 'google_trends_trending_now' : a.sources[0]] || '#d81b60')},
+      hovertemplate:'%{y}<br>Trend score: %{x}<extra></extra>'}],
+      {title:{text:'Top 20 brands by trend score (dark pink = hit in live Google Trends)', font:{size:13}}, margin:{t:40,l:170,r:20,b:40}, xaxis:{title:'Trend score'}}, {responsive:true, displayModeBar:false});
+  }
+}
+</script>
+</body>
+</html>
