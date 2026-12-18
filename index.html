@@ -98,7 +98,9 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 function dedupe(items){ const seen = new Set(), out = []; for (const i of items){ const k = i.toLowerCase(); if (!seen.has(k)){ seen.add(k); out.push(i); } } return out; }
 function parseBrandInput(text){ if (!text) return []; return dedupe(text.split(/[\n,;|]+/).map(p => sanitize(p, 80)).filter(Boolean)); }
 function buildBrandPool(useDefault, custom){ return dedupe([...(useDefault ? DEFAULT_BRANDS : []), ...custom]); }
-function findBrandMentions(text, pool){ const t = text.toLowerCase(); return dedupe(pool.filter(b => t.includes(b.toLowerCase()))); }
+const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+// Whole-word match (same rule as utils.find_brand_mentions): "IT Cosmetics" must not match inside "Benefit Cosmetics".
+function findBrandMentions(text, pool){ const t = text.toLowerCase(); return dedupe(pool.filter(b => new RegExp('(?<![\\p{L}\\p{N}_])' + reEsc(b.toLowerCase()) + '(?![\\p{L}\\p{N}_])', 'u').test(t))); }
 function isBeautyRelated(text, cats){
   const t = text.toLowerCase();
   if (TREND_WORDS.some(w => t.includes(w))) return true;
