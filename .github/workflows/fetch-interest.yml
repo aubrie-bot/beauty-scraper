@@ -1,0 +1,43 @@
+name: Fetch monthly brand search interest
+
+on:
+  schedule:
+    - cron: "41 9 * * 1"   # every Monday 09:41 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-interest
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Fetch Google Trends interest over time
+        run: python scripts/fetch_interest.py
+
+      - name: Commit data/interest.json if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add data/interest.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "chore: refresh monthly brand search interest"
+            git pull --rebase origin master
+            git push
+          fi
