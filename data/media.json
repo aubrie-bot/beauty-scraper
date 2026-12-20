@@ -1,6 +1,6 @@
 {
- "generated_at": 1797702165,
- "first_article": "2025-11-14",
+ "generated_at": 1797789063,
+ "first_article": "2025-11-17",
  "collection_started": "2026-12-18",
  "feeds": [
   {
@@ -8,21 +8,21 @@
    "geo": "US",
    "ok": true,
    "items": 30,
-   "new": 5
+   "new": 2
   },
   {
    "name": "Vogue",
    "geo": "US",
    "ok": true,
-   "items": 29,
-   "new": 19
+   "items": 28,
+   "new": 10
   },
   {
    "name": "Glamour",
    "geo": "US",
    "ok": true,
    "items": 30,
-   "new": 2
+   "new": 1
   },
   {
    "name": "Teen Vogue",
@@ -64,20 +64,20 @@
    "geo": "US",
    "ok": true,
    "items": 50,
-   "new": 2
+   "new": 0
   },
   {
    "name": "Cosmopolitan",
    "geo": "US",
    "ok": true,
    "items": 50,
-   "new": 8
+   "new": 1
   },
   {
    "name": "Women's Health",
    "geo": "US",
    "ok": true,
-   "items": 30,
+   "items": 28,
    "new": 0
   },
   {
@@ -85,7 +85,7 @@
    "geo": "US",
    "ok": true,
    "items": 50,
-   "new": 33
+   "new": 23
   },
   {
    "name": "Into The Gloss",
@@ -120,28 +120,28 @@
    "geo": "US",
    "ok": true,
    "items": 40,
-   "new": 5
+   "new": 0
   },
   {
    "name": "Fashionista",
    "geo": "US",
    "ok": true,
    "items": 50,
-   "new": 1
+   "new": 0
   },
   {
    "name": "FASHION Magazine",
    "geo": "CA",
    "ok": true,
    "items": 30,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Chatelaine",
    "geo": "CA",
    "ok": true,
    "items": 40,
-   "new": 1
+   "new": 0
   },
   {
    "name": "ELLE Canada",
@@ -155,7 +155,7 @@
    "geo": "CA",
    "ok": true,
    "items": 15,
-   "new": 1
+   "new": 0
   },
   {
    "name": "Flare",
@@ -374,9 +374,9 @@
  "months": {
   "2025-11": {
    "total": {
-    "US": 37,
-    "ALL": 110,
-    "CA": 73
+    "US": 36,
+    "ALL": 101,
+    "CA": 65
    },
    "sources": {
     "US": [
@@ -401,7 +401,7 @@
      "Dior Beauty": 1,
      "L'Oréal": 6,
      "Patrick Ta": 1,
-     "Rare Beauty": 3,
+     "Rare Beauty": 2,
      "Lancôme": 1,
      "Rhode": 2,
      "e.l.f.": 1,
@@ -409,15 +409,15 @@
      "Charlotte Tilbury": 1
     },
     "ALL": {
-     "Merit": 4,
-     "Chanel Beauty": 11,
-     "Dior Beauty": 9,
-     "Rare Beauty": 4,
+     "Merit": 3,
+     "Chanel Beauty": 8,
+     "Dior Beauty": 7,
+     "Rare Beauty": 3,
      "Bobbi Brown": 1,
-     "CeraVe": 2,
-     "Charlotte Tilbury": 4,
+     "CeraVe": 1,
+     "Charlotte Tilbury": 3,
      "Drunk Elephant": 1,
-     "Estée Lauder": 4,
+     "Estée Lauder": 3,
      "Maybelline": 1,
      "L'Oréal": 6,
      "Patrick Ta": 1,
@@ -431,23 +431,19 @@
      "Haus Labs": 1,
      "NYX": 1,
      "Revlon": 1,
-     "Supergoop!": 1,
-     "Clinique": 1,
-     "Milk Makeup": 1,
-     "Saie": 1,
-     "Shiseido": 1
+     "Supergoop!": 1
     },
     "CA": {
-     "Chanel Beauty": 9,
-     "Dior Beauty": 8,
+     "Chanel Beauty": 6,
+     "Dior Beauty": 6,
      "Rare Beauty": 1,
      "Bobbi Brown": 1,
-     "CeraVe": 2,
-     "Charlotte Tilbury": 3,
+     "CeraVe": 1,
+     "Charlotte Tilbury": 2,
      "Drunk Elephant": 1,
-     "Estée Lauder": 3,
+     "Estée Lauder": 2,
      "Maybelline": 1,
-     "Merit": 3,
+     "Merit": 2,
      "Tatcha": 2,
      "OUAI": 1,
      "Sol de Janeiro": 1,
@@ -456,11 +452,7 @@
      "Haus Labs": 1,
      "NYX": 1,
      "Revlon": 1,
-     "Supergoop!": 1,
-     "Clinique": 1,
-     "Milk Makeup": 1,
-     "Saie": 1,
-     "Shiseido": 1
+     "Supergoop!": 1
     }
    }
   },
@@ -1569,8 +1561,8 @@
   },
   "2026-12": {
    "total": {
-    "US": 641,
-    "ALL": 767,
+    "US": 678,
+    "ALL": 804,
     "CA": 126
    },
    "sources": {
@@ -1617,21 +1609,21 @@
    },
    "brands": {
     "US": {
-     "Chanel Beauty": 33,
-     "Dior Beauty": 24,
+     "YSL Beauty": 10,
+     "e.l.f.": 4,
+     "Chanel Beauty": 37,
+     "Clinique": 4,
+     "Dior Beauty": 25,
      "Tom Ford Beauty": 15,
      "Merit": 6,
      "Supergoop!": 2,
      "Rhode": 10,
-     "YSL Beauty": 8,
      "ANUA": 4,
      "Sol de Janeiro": 4,
      "The Ordinary": 3,
-     "Clinique": 3,
      "Lancôme": 4,
      "Fenty Beauty": 3,
      "MAC": 6,
-     "e.l.f.": 3,
      "Bobbi Brown": 4,
      "Charlotte Tilbury": 8,
      "Hourglass": 4,
@@ -1672,21 +1664,21 @@
      "CeraVe": 1
     },
     "ALL": {
-     "Chanel Beauty": 45,
-     "Dior Beauty": 33,
+     "YSL Beauty": 14,
+     "e.l.f.": 6,
+     "Chanel Beauty": 49,
+     "Clinique": 6,
+     "Dior Beauty": 34,
      "Tom Ford Beauty": 16,
      "Merit": 6,
      "Supergoop!": 2,
      "Rhode": 12,
-     "YSL Beauty": 12,
      "ANUA": 4,
      "Sol de Janeiro": 6,
      "The Ordinary": 4,
-     "Clinique": 5,
      "Lancôme": 5,
      "Fenty Beauty": 3,
      "MAC": 6,
-     "e.l.f.": 5,
      "Bobbi Brown": 5,
      "Charlotte Tilbury": 9,
      "Hourglass": 4,
@@ -1752,7 +1744,89 @@
  },
  "headlines": {
   "US": {
+   "YSL Beauty": [
+    {
+     "t": "Charli XCX on Her Rock ’n’ Roll ‘SNL’ Glam and What She’s Leaving Behind in 2026",
+     "u": "https://www.vogue.com/article/charli-xcx-snl-beauty-glam-interview-2026-12-20",
+     "s": "Vogue",
+     "d": "2026-12-20"
+    },
+    {
+     "t": "I’m a Fashion Editor So I Know About Designer Bags: This Specific Style Will Be Everywhere in 2027",
+     "u": "https://www.whowhatwear.com/fashion/handbags/flap-bag-trend-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-20"
+    },
+    {
+     "t": "YSL Spoke, We Listened: The Color Trend Set to Takeover in 2027",
+     "u": "https://www.whowhatwear.com/fashion/trends/gilded-gold-color-trend-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-19"
+    },
+    {
+     "t": "I Love Sweet Perfumes, But These *Spicy* Scents Get Me Chased Down the Street",
+     "u": "https://www.whowhatwear.com/beauty/fragrance/best-spicy-vanilla-perfumes",
+     "s": "Who What Wear",
+     "d": "2026-12-19"
+    },
+    {
+     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
+     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    }
+   ],
+   "e.l.f.": [
+    {
+     "t": "The Smartest Beauty Shoppers Check Walmart First—17 Brands to Buy for Less, From Prada to Dyson",
+     "u": "https://www.whowhatwear.com/beauty/best-beauty-brands-at-walmart",
+     "s": "Who What Wear",
+     "d": "2026-12-20"
+    },
+    {
+     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
+     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "The e.l.f. Cosmetics Gift Edit for Everyone in Your Group Chat",
+     "u": "https://www.cosmopolitan.com/style-beauty/a74602653/the-elf-cosmetics-gift-edit-for-everyone-in-your-group-chat/",
+     "s": "Cosmopolitan",
+     "d": "2026-12-16"
+    },
+    {
+     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
+     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-11"
+    },
+    {
+     "t": "‘There is still a little bit more risk aversion’: How beauty M&A is shaping up for 2027",
+     "u": "https://www.glossy.co/beauty/there-is-still-a-little-bit-more-risk-aversion-how-beauty-ma-is-shaping-up-for-2027/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-11-30"
+    }
+   ],
    "Chanel Beauty": [
+    {
+     "t": "I’m a Fashion Editor So I Know About Designer Bags: This Specific Style Will Be Everywhere in 2027",
+     "u": "https://www.whowhatwear.com/fashion/handbags/flap-bag-trend-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-20"
+    },
+    {
+     "t": "The Countdown Is on—These 16 Nail Looks Will Ensure Your Mani Is New Year’s Eve Ready",
+     "u": "https://www.whowhatwear.com/beauty/nails/new-years-eve-nails",
+     "s": "Who What Wear",
+     "d": "2026-12-20"
+    },
+    {
+     "t": "Move Over, Beige—These Are the 7 Dynamic New Colour Trends Set to Shake Up 2027",
+     "u": "https://www.whowhatwear.com/fashion/trends/fashion-colour-trends-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-20"
+    },
     {
      "t": "I'm Planning a Winter Trip to Paris—Here's Everything I'll Add to My Suitcase",
      "u": "https://www.whowhatwear.com/fashion/shopping/editor-paris-winter-packing-2026",
@@ -1764,27 +1838,47 @@
      "u": "https://www.whowhatwear.com/fashion/shopping/amazon-feather-brooch-trend-2026",
      "s": "Who What Wear",
      "d": "2026-12-19"
+    }
+   ],
+   "Clinique": [
+    {
+     "t": "The Countdown Is on—These 16 Nail Looks Will Ensure Your Mani Is New Year’s Eve Ready",
+     "u": "https://www.whowhatwear.com/beauty/nails/new-years-eve-nails",
+     "s": "Who What Wear",
+     "d": "2026-12-20"
     },
     {
-     "t": "Forget It Bags and Shoes—in 2027, This Accessory Will Mark the Most Advanced Outfits",
-     "u": "https://www.whowhatwear.com/fashion/jewelry/necklace-trends-2027",
+     "t": "I Shop For A Living— These Are The Anthropologie, Shopbop, and Ulta Items I’m Eyeing This Week",
+     "u": "https://www.whowhatwear.com/fashion/shopping/best-anthropologie-shopbop-ulta-items-december-2026",
      "s": "Who What Wear",
-     "d": "2026-12-19"
+     "d": "2026-12-18"
     },
     {
-     "t": "YSL Spoke, We Listened: The Color Trend Set to Takeover in 2027",
-     "u": "https://www.whowhatwear.com/fashion/trends/gilded-gold-color-trend-2027",
+     "t": "My Chic 57-Year-Old Mom Is a Picky Shopper—31 Under-$100 Nordstrom Finds She Approves Of",
+     "u": "https://www.whowhatwear.com/fashion/shopping/affordable-nordstrom-finds-winter-2027",
      "s": "Who What Wear",
-     "d": "2026-12-19"
+     "d": "2026-12-18"
     },
     {
-     "t": "Camille Rowe Married Theo Niarchos in Paris Wearing a Minimally Elegant Look",
-     "u": "https://www.whowhatwear.com/fashion/camille-rowe-paris-wedding-look",
+     "t": "It’s Time To Lock In—These 29 Last-Minute Stocking Stuffers Will Make Everyone Jealous of Each Other",
+     "u": "https://www.whowhatwear.com/fashion/shopping/best-last-minute-stocking-stuffer-gifts-2026",
      "s": "Who What Wear",
-     "d": "2026-12-19"
+     "d": "2026-12-16"
+    },
+    {
+     "t": "Lorne Lucree, Wizard Wellness | Glossy 50 2026",
+     "u": "https://www.glossy.co/beauty/wellness/lorne-lucree-wizard-wellness-glossy-50-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-11-26"
     }
    ],
    "Dior Beauty": [
+    {
+     "t": "Move Over, Beige—These Are the 7 Dynamic New Colour Trends Set to Shake Up 2027",
+     "u": "https://www.whowhatwear.com/fashion/trends/fashion-colour-trends-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-20"
+    },
     {
      "t": "I'm a 2027 Bride and Stylist—17 Nontraditional \"Wedding Dresses\" I'd Get Married In",
      "u": "https://www.whowhatwear.com/living/wedding/stylist-rae-harrison-non-traditional-bridal-looks",
@@ -1806,12 +1900,6 @@
     {
      "t": "Here's the Paris Haute Couture Week Spring 2027 Provisional Calendar",
      "u": "https://fashionista.com/2026/12/paris-haute-couture-week-january-2027-schedule",
-     "s": "Fashionista",
-     "d": "2026-12-18"
-    },
-    {
-     "t": "The 22 Best Fashion Ad Campaigns of 2026",
-     "u": "https://fashionista.com/2026/12/best-fashion-ad-campaigns-2026",
      "s": "Fashionista",
      "d": "2026-12-18"
     }
@@ -1944,38 +2032,6 @@
      "d": "2026-12-17"
     }
    ],
-   "YSL Beauty": [
-    {
-     "t": "YSL Spoke, We Listened: The Color Trend Set to Takeover in 2027",
-     "u": "https://www.whowhatwear.com/fashion/trends/gilded-gold-color-trend-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-19"
-    },
-    {
-     "t": "I Love Sweet Perfumes, But These *Spicy* Scents Get Me Chased Down the Street",
-     "u": "https://www.whowhatwear.com/beauty/fragrance/best-spicy-vanilla-perfumes",
-     "s": "Who What Wear",
-     "d": "2026-12-19"
-    },
-    {
-     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
-     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
-     "s": "Who What Wear",
-     "d": "2026-12-18"
-    },
-    {
-     "t": "72 Hours in a Private Chalet in Courchevel With Alo",
-     "u": "https://www.whowhatwear.com/living/travel/alo-winter-atelier-courchevel-trip-recap-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "The 15 Most-Purchased Beauty Products Of 2026, According To R29 Readers",
-     "u": "https://www.refinery29.com/en-us/most-wanted-best-selling-beauty-products-2026?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-15"
-    }
-   ],
    "ANUA": [
     {
      "t": "My Friend Panic-Texted Me for Help With Last-Minute Beauty Gifts—I Sent Her These 10 Amazon Links",
@@ -2064,38 +2120,6 @@
      "u": "https://www.glossy.co/beauty/ingredient-led-brands-are-dominating-ai-beauty-citations/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
      "s": "Glossy",
      "d": "2026-07-15"
-    }
-   ],
-   "Clinique": [
-    {
-     "t": "I Shop For A Living— These Are The Anthropologie, Shopbop, and Ulta Items I’m Eyeing This Week",
-     "u": "https://www.whowhatwear.com/fashion/shopping/best-anthropologie-shopbop-ulta-items-december-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-18"
-    },
-    {
-     "t": "My Chic 57-Year-Old Mom Is a Picky Shopper—31 Under-$100 Nordstrom Finds She Approves Of",
-     "u": "https://www.whowhatwear.com/fashion/shopping/affordable-nordstrom-finds-winter-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-18"
-    },
-    {
-     "t": "It’s Time To Lock In—These 29 Last-Minute Stocking Stuffers Will Make Everyone Jealous of Each Other",
-     "u": "https://www.whowhatwear.com/fashion/shopping/best-last-minute-stocking-stuffer-gifts-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "Lorne Lucree, Wizard Wellness | Glossy 50 2026",
-     "u": "https://www.glossy.co/beauty/wellness/lorne-lucree-wizard-wellness-glossy-50-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-11-26"
-    },
-    {
-     "t": "The Latest Beauty Executive Moves at Front Row, the Estée Lauder Cos. and More",
-     "u": "https://wwd.com/beauty-industry-news/beauty-features/beauty-executive-moves-november-2026-1239398638/",
-     "s": "WWD Beauty",
-     "d": "2026-11-10"
     }
    ],
    "Lancôme": [
@@ -2192,38 +2216,6 @@
      "u": "https://fashionista.com/2026/12/depop-ceo-peter-semple-exits",
      "s": "Fashionista",
      "d": "2026-12-15"
-    }
-   ],
-   "e.l.f.": [
-    {
-     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
-     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
-     "s": "Who What Wear",
-     "d": "2026-12-18"
-    },
-    {
-     "t": "The e.l.f. Cosmetics Gift Edit for Everyone in Your Group Chat",
-     "u": "https://www.cosmopolitan.com/style-beauty/a74602653/the-elf-cosmetics-gift-edit-for-everyone-in-your-group-chat/",
-     "s": "Cosmopolitan",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
-     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "‘There is still a little bit more risk aversion’: How beauty M&A is shaping up for 2027",
-     "u": "https://www.glossy.co/beauty/there-is-still-a-little-bit-more-risk-aversion-how-beauty-ma-is-shaping-up-for-2027/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-11-30"
-    },
-    {
-     "t": "Inside E.l.f.’s 5-days-a-week Twitch strategy",
-     "u": "https://www.glossy.co/beauty/elf-twitch-livestreaming-strategy/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-11-30"
     }
    ],
    "Bobbi Brown": [
@@ -3222,7 +3214,89 @@
    ]
   },
   "ALL": {
+   "YSL Beauty": [
+    {
+     "t": "Charli XCX on Her Rock ’n’ Roll ‘SNL’ Glam and What She’s Leaving Behind in 2026",
+     "u": "https://www.vogue.com/article/charli-xcx-snl-beauty-glam-interview-2026-12-20",
+     "s": "Vogue",
+     "d": "2026-12-20"
+    },
+    {
+     "t": "I’m a Fashion Editor So I Know About Designer Bags: This Specific Style Will Be Everywhere in 2027",
+     "u": "https://www.whowhatwear.com/fashion/handbags/flap-bag-trend-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-20"
+    },
+    {
+     "t": "YSL Spoke, We Listened: The Color Trend Set to Takeover in 2027",
+     "u": "https://www.whowhatwear.com/fashion/trends/gilded-gold-color-trend-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-19"
+    },
+    {
+     "t": "I Love Sweet Perfumes, But These *Spicy* Scents Get Me Chased Down the Street",
+     "u": "https://www.whowhatwear.com/beauty/fragrance/best-spicy-vanilla-perfumes",
+     "s": "Who What Wear",
+     "d": "2026-12-19"
+    },
+    {
+     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
+     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    }
+   ],
+   "e.l.f.": [
+    {
+     "t": "The Smartest Beauty Shoppers Check Walmart First—17 Brands to Buy for Less, From Prada to Dyson",
+     "u": "https://www.whowhatwear.com/beauty/best-beauty-brands-at-walmart",
+     "s": "Who What Wear",
+     "d": "2026-12-20"
+    },
+    {
+     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
+     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "What Chatelaine Readers Bought And Loved This Year",
+     "u": "https://chatelaine.com/style/best-purchases-chatelaine-readers-2026/",
+     "s": "Chatelaine",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "Chatelaine’s Most-Read Beauty Stories Of 2026",
+     "u": "https://chatelaine.com/style/beauty/most-popular-beauty-stories-2026/",
+     "s": "Chatelaine",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "The e.l.f. Cosmetics Gift Edit for Everyone in Your Group Chat",
+     "u": "https://www.cosmopolitan.com/style-beauty/a74602653/the-elf-cosmetics-gift-edit-for-everyone-in-your-group-chat/",
+     "s": "Cosmopolitan",
+     "d": "2026-12-16"
+    }
+   ],
    "Chanel Beauty": [
+    {
+     "t": "I’m a Fashion Editor So I Know About Designer Bags: This Specific Style Will Be Everywhere in 2027",
+     "u": "https://www.whowhatwear.com/fashion/handbags/flap-bag-trend-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-20"
+    },
+    {
+     "t": "The Countdown Is on—These 16 Nail Looks Will Ensure Your Mani Is New Year’s Eve Ready",
+     "u": "https://www.whowhatwear.com/beauty/nails/new-years-eve-nails",
+     "s": "Who What Wear",
+     "d": "2026-12-20"
+    },
+    {
+     "t": "Move Over, Beige—These Are the 7 Dynamic New Colour Trends Set to Shake Up 2027",
+     "u": "https://www.whowhatwear.com/fashion/trends/fashion-colour-trends-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-20"
+    },
     {
      "t": "I'm Planning a Winter Trip to Paris—Here's Everything I'll Add to My Suitcase",
      "u": "https://www.whowhatwear.com/fashion/shopping/editor-paris-winter-packing-2026",
@@ -3234,27 +3308,47 @@
      "u": "https://www.whowhatwear.com/fashion/shopping/amazon-feather-brooch-trend-2026",
      "s": "Who What Wear",
      "d": "2026-12-19"
+    }
+   ],
+   "Clinique": [
+    {
+     "t": "The Countdown Is on—These 16 Nail Looks Will Ensure Your Mani Is New Year’s Eve Ready",
+     "u": "https://www.whowhatwear.com/beauty/nails/new-years-eve-nails",
+     "s": "Who What Wear",
+     "d": "2026-12-20"
     },
     {
-     "t": "Forget It Bags and Shoes—in 2027, This Accessory Will Mark the Most Advanced Outfits",
-     "u": "https://www.whowhatwear.com/fashion/jewelry/necklace-trends-2027",
+     "t": "I Shop For A Living— These Are The Anthropologie, Shopbop, and Ulta Items I’m Eyeing This Week",
+     "u": "https://www.whowhatwear.com/fashion/shopping/best-anthropologie-shopbop-ulta-items-december-2026",
      "s": "Who What Wear",
-     "d": "2026-12-19"
+     "d": "2026-12-18"
     },
     {
-     "t": "YSL Spoke, We Listened: The Color Trend Set to Takeover in 2027",
-     "u": "https://www.whowhatwear.com/fashion/trends/gilded-gold-color-trend-2027",
+     "t": "My Chic 57-Year-Old Mom Is a Picky Shopper—31 Under-$100 Nordstrom Finds She Approves Of",
+     "u": "https://www.whowhatwear.com/fashion/shopping/affordable-nordstrom-finds-winter-2027",
      "s": "Who What Wear",
-     "d": "2026-12-19"
+     "d": "2026-12-18"
     },
     {
-     "t": "Camille Rowe Married Theo Niarchos in Paris Wearing a Minimally Elegant Look",
-     "u": "https://www.whowhatwear.com/fashion/camille-rowe-paris-wedding-look",
+     "t": "It’s Time To Lock In—These 29 Last-Minute Stocking Stuffers Will Make Everyone Jealous of Each Other",
+     "u": "https://www.whowhatwear.com/fashion/shopping/best-last-minute-stocking-stuffer-gifts-2026",
      "s": "Who What Wear",
-     "d": "2026-12-19"
+     "d": "2026-12-16"
+    },
+    {
+     "t": "A Little Luxury, A Lot of Value",
+     "u": "https://thekit.ca/sponsored/a-little-luxury-a-lot-of-value/",
+     "s": "The Kit",
+     "d": "2026-12-07"
     }
    ],
    "Dior Beauty": [
+    {
+     "t": "Move Over, Beige—These Are the 7 Dynamic New Colour Trends Set to Shake Up 2027",
+     "u": "https://www.whowhatwear.com/fashion/trends/fashion-colour-trends-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-20"
+    },
     {
      "t": "I'm a 2027 Bride and Stylist—17 Nontraditional \"Wedding Dresses\" I'd Get Married In",
      "u": "https://www.whowhatwear.com/living/wedding/stylist-rae-harrison-non-traditional-bridal-looks",
@@ -3276,12 +3370,6 @@
     {
      "t": "Here's the Paris Haute Couture Week Spring 2027 Provisional Calendar",
      "u": "https://fashionista.com/2026/12/paris-haute-couture-week-january-2027-schedule",
-     "s": "Fashionista",
-     "d": "2026-12-18"
-    },
-    {
-     "t": "The 22 Best Fashion Ad Campaigns of 2026",
-     "u": "https://fashionista.com/2026/12/best-fashion-ad-campaigns-2026",
      "s": "Fashionista",
      "d": "2026-12-18"
     }
@@ -3414,38 +3502,6 @@
      "d": "2026-12-17"
     }
    ],
-   "YSL Beauty": [
-    {
-     "t": "YSL Spoke, We Listened: The Color Trend Set to Takeover in 2027",
-     "u": "https://www.whowhatwear.com/fashion/trends/gilded-gold-color-trend-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-19"
-    },
-    {
-     "t": "I Love Sweet Perfumes, But These *Spicy* Scents Get Me Chased Down the Street",
-     "u": "https://www.whowhatwear.com/beauty/fragrance/best-spicy-vanilla-perfumes",
-     "s": "Who What Wear",
-     "d": "2026-12-19"
-    },
-    {
-     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
-     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
-     "s": "Who What Wear",
-     "d": "2026-12-18"
-    },
-    {
-     "t": "72 Hours in a Private Chalet in Courchevel With Alo",
-     "u": "https://www.whowhatwear.com/living/travel/alo-winter-atelier-courchevel-trip-recap-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "The 15 Most-Purchased Beauty Products Of 2026, According To R29 Readers",
-     "u": "https://www.refinery29.com/en-us/most-wanted-best-selling-beauty-products-2026?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-15"
-    }
-   ],
    "ANUA": [
     {
      "t": "My Friend Panic-Texted Me for Help With Last-Minute Beauty Gifts—I Sent Her These 10 Amazon Links",
@@ -3542,38 +3598,6 @@
      "d": "2026-11-20"
     }
    ],
-   "Clinique": [
-    {
-     "t": "I Shop For A Living— These Are The Anthropologie, Shopbop, and Ulta Items I’m Eyeing This Week",
-     "u": "https://www.whowhatwear.com/fashion/shopping/best-anthropologie-shopbop-ulta-items-december-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-18"
-    },
-    {
-     "t": "My Chic 57-Year-Old Mom Is a Picky Shopper—31 Under-$100 Nordstrom Finds She Approves Of",
-     "u": "https://www.whowhatwear.com/fashion/shopping/affordable-nordstrom-finds-winter-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-18"
-    },
-    {
-     "t": "It’s Time To Lock In—These 29 Last-Minute Stocking Stuffers Will Make Everyone Jealous of Each Other",
-     "u": "https://www.whowhatwear.com/fashion/shopping/best-last-minute-stocking-stuffer-gifts-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "A Little Luxury, A Lot of Value",
-     "u": "https://thekit.ca/sponsored/a-little-luxury-a-lot-of-value/",
-     "s": "The Kit",
-     "d": "2026-12-07"
-    },
-    {
-     "t": "On the Town: The Kit’s Home for the Holidays",
-     "u": "https://thekit.ca/events/on-the-town-the-kits-home-for-the-holidays/",
-     "s": "The Kit",
-     "d": "2026-12-02"
-    }
-   ],
    "Lancôme": [
     {
      "t": "I Shop For A Living— These Are The Anthropologie, Shopbop, and Ulta Items I’m Eyeing This Week",
@@ -3668,38 +3692,6 @@
      "u": "https://fashionista.com/2026/12/depop-ceo-peter-semple-exits",
      "s": "Fashionista",
      "d": "2026-12-15"
-    }
-   ],
-   "e.l.f.": [
-    {
-     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
-     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
-     "s": "Who What Wear",
-     "d": "2026-12-18"
-    },
-    {
-     "t": "What Chatelaine Readers Bought And Loved This Year",
-     "u": "https://chatelaine.com/style/best-purchases-chatelaine-readers-2026/",
-     "s": "Chatelaine",
-     "d": "2026-12-18"
-    },
-    {
-     "t": "Chatelaine’s Most-Read Beauty Stories Of 2026",
-     "u": "https://chatelaine.com/style/beauty/most-popular-beauty-stories-2026/",
-     "s": "Chatelaine",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "The e.l.f. Cosmetics Gift Edit for Everyone in Your Group Chat",
-     "u": "https://www.cosmopolitan.com/style-beauty/a74602653/the-elf-cosmetics-gift-edit-for-everyone-in-your-group-chat/",
-     "s": "Cosmopolitan",
-     "d": "2026-12-16"
-    },
-    {
-     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
-     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-11"
     }
    ],
    "Bobbi Brown": [
@@ -5172,12 +5164,6 @@
      "u": "https://fashionmagazine.com/beauty-grooming/tower-28-releases-a-pain-free-lip-plumping-gloss-more-beauty-news/",
      "s": "FASHION Magazine",
      "d": "2026-05-15"
-    },
-    {
-     "t": "14 Gift Ideas for Your Beauty-Obsessed Friends",
-     "u": "https://fashionmagazine.com/beauty-grooming/best-beauty-gifts/",
-     "s": "FASHION Magazine",
-     "d": "2025-11-14"
     }
    ],
    "Rare Beauty": [
