@@ -1,6 +1,6 @@
 {
- "generated_at": 1798661965,
- "first_article": "2025-11-25",
+ "generated_at": 1798749397,
+ "first_article": "2025-11-26",
  "collection_started": "2026-12-18",
  "feeds": [
   {
@@ -15,21 +15,21 @@
    "geo": "US",
    "ok": true,
    "items": 30,
-   "new": 13
+   "new": 12
   },
   {
    "name": "Glamour",
    "geo": "US",
    "ok": true,
    "items": 30,
-   "new": 5
+   "new": 6
   },
   {
    "name": "Teen Vogue",
    "geo": "US",
    "ok": true,
    "items": 30,
-   "new": 2
+   "new": 1
   },
   {
    "name": "Byrdie",
@@ -57,35 +57,35 @@
    "geo": "US",
    "ok": true,
    "items": 50,
-   "new": 10
+   "new": 4
   },
   {
    "name": "Harper's Bazaar",
    "geo": "US",
    "ok": true,
    "items": 50,
-   "new": 0
+   "new": 1
   },
   {
    "name": "Cosmopolitan",
    "geo": "US",
    "ok": true,
    "items": 50,
-   "new": 9
+   "new": 10
   },
   {
    "name": "Women's Health",
    "geo": "US",
    "ok": true,
-   "items": 26,
-   "new": 2
+   "items": 25,
+   "new": 1
   },
   {
    "name": "Who What Wear",
    "geo": "US",
    "ok": true,
    "items": 50,
-   "new": 23
+   "new": 24
   },
   {
    "name": "Into The Gloss",
@@ -99,7 +99,7 @@
    "geo": "US",
    "ok": true,
    "items": 10,
-   "new": 2
+   "new": 1
   },
   {
    "name": "Beauty Independent",
@@ -120,14 +120,14 @@
    "geo": "US",
    "ok": true,
    "items": 40,
-   "new": 4
+   "new": 0
   },
   {
    "name": "Fashionista",
    "geo": "US",
    "ok": true,
    "items": 50,
-   "new": 5
+   "new": 0
   },
   {
    "name": "FASHION Magazine",
@@ -141,7 +141,7 @@
    "geo": "CA",
    "ok": true,
    "items": 40,
-   "new": 2
+   "new": 0
   },
   {
    "name": "ELLE Canada",
@@ -374,9 +374,9 @@
  "months": {
   "2025-11": {
    "total": {
-    "US": 5,
-    "ALL": 27,
-    "CA": 22
+    "US": 4,
+    "ALL": 22,
+    "CA": 18
    },
    "sources": {
     "US": [
@@ -398,8 +398,7 @@
     "US": {
      "Merit": 1,
      "Chanel Beauty": 1,
-     "Dior Beauty": 1,
-     "L'Oréal": 1
+     "Dior Beauty": 1
     },
     "ALL": {
      "Merit": 2,
@@ -411,8 +410,7 @@
      "Charlotte Tilbury": 1,
      "Drunk Elephant": 1,
      "Estée Lauder": 1,
-     "Maybelline": 1,
-     "L'Oréal": 1
+     "Maybelline": 1
     },
     "CA": {
      "Chanel Beauty": 1,
@@ -1533,9 +1531,9 @@
   },
   "2026-12": {
    "total": {
-    "US": 1383,
-    "ALL": 1526,
-    "CA": 143
+    "US": 1446,
+    "ALL": 1591,
+    "CA": 145
    },
    "sources": {
     "US": [
@@ -1581,25 +1579,27 @@
    },
    "brands": {
     "US": {
-     "The Ordinary": 6,
+     "Haus Labs": 5,
+     "Chanel Beauty": 93,
+     "Laura Mercier": 4,
+     "NYX": 3,
+     "Rhode": 17,
+     "The Ordinary": 7,
+     "L'Oréal": 17,
+     "e.l.f.": 8,
+     "Dior Beauty": 53,
+     "YSL Beauty": 29,
+     "Tom Ford Beauty": 26,
+     "Rare Beauty": 11,
      "ANUA": 6,
-     "Chanel Beauty": 88,
-     "Dior Beauty": 52,
      "Laneige": 5,
      "Merit": 9,
      "NARS": 3,
      "Tatcha": 4,
      "Anastasia Beverly Hills": 3,
      "Paula's Choice": 1,
-     "Rare Beauty": 10,
-     "L'Oréal": 16,
      "Sol de Janeiro": 5,
      "Fenty Beauty": 6,
-     "Rhode": 16,
-     "YSL Beauty": 27,
-     "Tom Ford Beauty": 25,
-     "Haus Labs": 4,
-     "e.l.f.": 7,
      "Tarte": 2,
      "Beauty of Joseon": 3,
      "COSRX": 4,
@@ -1617,7 +1617,6 @@
      "Estée Lauder": 8,
      "Revlon": 1,
      "Lancôme": 5,
-     "Laura Mercier": 3,
      "Shiseido": 4,
      "Huda Beauty": 4,
      "OUAI": 5,
@@ -1632,7 +1631,6 @@
      "Drunk Elephant": 2,
      "Innisfree": 1,
      "Natasha Denona": 2,
-     "NYX": 2,
      "Aquaphor": 2,
      "Pat McGrath Labs": 1,
      "Kosas": 1,
@@ -1641,25 +1639,27 @@
      "CeraVe": 1
     },
     "ALL": {
-     "The Ordinary": 7,
+     "Haus Labs": 6,
+     "Chanel Beauty": 109,
+     "Laura Mercier": 4,
+     "NYX": 3,
+     "Rhode": 20,
+     "The Ordinary": 8,
+     "L'Oréal": 18,
+     "e.l.f.": 10,
+     "Dior Beauty": 67,
+     "YSL Beauty": 34,
+     "Tom Ford Beauty": 28,
+     "Rare Beauty": 13,
      "ANUA": 7,
-     "Chanel Beauty": 104,
-     "Dior Beauty": 66,
      "Laneige": 5,
      "Merit": 10,
      "NARS": 5,
      "Tatcha": 7,
      "Anastasia Beverly Hills": 4,
      "Paula's Choice": 1,
-     "Rare Beauty": 12,
-     "L'Oréal": 17,
      "Sol de Janeiro": 7,
      "Fenty Beauty": 6,
-     "Rhode": 19,
-     "YSL Beauty": 32,
-     "Tom Ford Beauty": 27,
-     "Haus Labs": 5,
-     "e.l.f.": 9,
      "Tarte": 2,
      "Beauty of Joseon": 4,
      "COSRX": 4,
@@ -1677,7 +1677,6 @@
      "Estée Lauder": 11,
      "Revlon": 1,
      "Lancôme": 6,
-     "Laura Mercier": 3,
      "Shiseido": 6,
      "Huda Beauty": 4,
      "OUAI": 5,
@@ -1693,7 +1692,6 @@
      "Ami Colé": 1,
      "Drunk Elephant": 2,
      "Natasha Denona": 2,
-     "NYX": 2,
      "Aquaphor": 2,
      "Pat McGrath Labs": 1,
      "Kosas": 1,
@@ -1735,7 +1733,173 @@
  },
  "headlines": {
   "US": {
+   "Haus Labs": [
+    {
+     "t": "Allure editors review what’s inside the January 2027 Allure Beauty Box",
+     "u": "https://www.allure.com/story/january-allure-beauty-box-27",
+     "s": "Allure",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "Beauty’s Got Milk: The Most Recent Lactose-Inspired Launches by Haus Labs, E.l.f. Skin and More",
+     "u": "https://wwd.com/beauty-industry-news/beauty-features/most-recent-milky-beauty-launches-1239500773/",
+     "s": "WWD Beauty",
+     "d": "2026-12-29"
+    },
+    {
+     "t": "Must Read: Lily-Rose Depp Covers Elle, Model Agencies Push for AI Labels",
+     "u": "https://fashionista.com/2026/12/lily-rose-depp-elle-february-2027-cover",
+     "s": "Fashionista",
+     "d": "2026-12-22"
+    },
+    {
+     "t": "From Alex Cooper's \"Champagne Angel\" Makeup to Kylie Jenner's Fluttery VS Lashes: 3 Celeb Looks to Copy for NYE",
+     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-eve-makeup-looks",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
+     "u": "https://coveteur.com/holiday-party-makeup-ideas",
+     "s": "Coveteur",
+     "d": "2026-12-14"
+    }
+   ],
+   "Chanel Beauty": [
+    {
+     "t": "Every 2027 Bag Trend to Know—All at Nordstrom",
+     "u": "https://www.whowhatwear.com/fashion/shopping/nordstrom-bag-trends-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "I Got a “Nail Facial,” and My Manicure Has Never Looked Better—Now I’m Obsessed With This Polish Duo",
+     "u": "https://www.whowhatwear.com/beauty/nails/nail-facial-manicure",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "What's in an It Girl's Bag Right Now, According to 6 Stylish Women in Paris",
+     "u": "https://www.whowhatwear.com/beauty/products-it-girls-keep-in-their-handbags",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "Spotted in Paris: The 9 Items That Make Up the 2027 French-Girl Capsule",
+     "u": "https://www.whowhatwear.com/fashion/trends/french-capsule-wardrobe-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "Mark My Words: These Are the 11 Luxury Buys That Will Define 2027",
+     "u": "https://www.whowhatwear.com/fashion/luxury/best-luxury-fashion-items-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    }
+   ],
+   "Laura Mercier": [
+    {
+     "t": "What's in an It Girl's Bag Right Now, According to 6 Stylish Women in Paris",
+     "u": "https://www.whowhatwear.com/beauty/products-it-girls-keep-in-their-handbags",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "An Expert Has Spoken: These 6 Makeup Trends Will Come to Define 2027",
+     "u": "https://www.whowhatwear.com/beauty/makeup/makeup-trends-2027-uk",
+     "s": "Who What Wear",
+     "d": "2026-12-23"
+    },
+    {
+     "t": "My Chic 57-Year-Old Mom Is a Picky Shopper—31 Under-$100 Nordstrom Finds She Approves Of",
+     "u": "https://www.whowhatwear.com/fashion/shopping/affordable-nordstrom-finds-winter-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
+     "u": "https://coveteur.com/holiday-party-makeup-ideas",
+     "s": "Coveteur",
+     "d": "2026-12-14"
+    },
+    {
+     "t": "Laura Mercier is replacing traditional influencers with tastemaker-consultants",
+     "u": "https://www.glossy.co/beauty/laura-mercier-is-replacing-traditional-influencers-with-tastemaker-consultants/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-07-29"
+    }
+   ],
+   "NYX": [
+    {
+     "t": "What's in an It Girl's Bag Right Now, According to 6 Stylish Women in Paris",
+     "u": "https://www.whowhatwear.com/beauty/products-it-girls-keep-in-their-handbags",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "They're Here: The Only 2027 Dress Trends Fashion People Will Wear",
+     "u": "https://www.whowhatwear.com/fashion/dresses/dress-trends-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
+     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-11"
+    },
+    {
+     "t": "Target unveils its revamped Soho location as big-box stores seek to become retail destinations",
+     "u": "https://www.glossy.co/fashion/target-unveils-its-revamped-soho-location-as-big-box-stores-seek-to-become-retail-destinations/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-10-22"
+    },
+    {
+     "t": "The ‘ins and outs’ of branded beauty and wellness events with Bilal Kaiser, founder of Agency Guacamole",
+     "u": "https://www.glossy.co/podcasts/the-ins-and-outs-of-branded-beauty-and-wellness-events-with-bilal-kaiser-founder-of-agency-guacamole/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-08-13"
+    }
+   ],
+   "Rhode": [
+    {
+     "t": "What's in an It Girl's Bag Right Now, According to 6 Stylish Women in Paris",
+     "u": "https://www.whowhatwear.com/beauty/products-it-girls-keep-in-their-handbags",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "The 14 Best Beauty Products Fashionista Editors Tried in December",
+     "u": "https://fashionista.com/2026/12/fashionista-editors-favorite-beauty-products-december-2026",
+     "s": "Fashionista",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "I'm Complimented on My Outfits and Makeup Whenever I Travel—Here's What I'm Bringing to Mexico City",
+     "u": "https://www.whowhatwear.com/beauty/mexico-trip-beauty-fashion-diary",
+     "s": "Who What Wear",
+     "d": "2026-12-27"
+    },
+    {
+     "t": "From Hailey to Sabrina, Celebs Know How to Do Festive Makeup—11 Looks to Save for NYE",
+     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-makeup-looks",
+     "s": "Who What Wear",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "The Battle Of The Under Eye Patches",
+     "u": "https://coveteur.com/fenty-beauty-glow-recipe-eye-patches",
+     "s": "Coveteur",
+     "d": "2026-12-23"
+    }
+   ],
    "The Ordinary": [
+    {
+     "t": "What's in an It Girl's Bag Right Now, According to 6 Stylish Women in Paris",
+     "u": "https://www.whowhatwear.com/beauty/products-it-girls-keep-in-their-handbags",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
     {
      "t": "Trust Me: These 13 Chic Amazon Sale Finds Will Instantly Elevate Everything From Your Home to Your Makeup Bag",
      "u": "https://www.whowhatwear.com/fashion/shopping/beauty-and-home-finds-amazon-winter-sale-2027",
@@ -1759,12 +1923,198 @@
      "u": "https://www.whowhatwear.com/beauty/last-minute-amazon-beauty-gifts-2026",
      "s": "Who What Wear",
      "d": "2026-12-18"
+    }
+   ],
+   "L'Oréal": [
+    {
+     "t": "15 Editor- and Celebrity-Loved Beauty Products You Can Snag at Walmart for Under $30",
+     "u": "https://www.whowhatwear.com/beauty/skin/best-affordable-walmart-beauty-products",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
     },
     {
-     "t": "The 15 Most-Purchased Beauty Products Of 2026, According To R29 Readers",
-     "u": "https://www.refinery29.com/en-us/most-wanted-best-selling-beauty-products-2026?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-15"
+     "t": "Can You Really Reverse Grey Hair? I Asked a Top Trichologist for Her Tips",
+     "u": "https://www.whowhatwear.com/beauty/hair/how-to-reverse-grey-hair",
+     "s": "Who What Wear",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Experts Have Confirmed—These 6 Hair Trends Will Be Most Requested in Salons in 2027",
+     "u": "https://www.whowhatwear.com/beauty/hair/hair-trends-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-28"
+    },
+    {
+     "t": "If I See You With One of These 5 Haircuts in 2027, I'll Assume You Have a Celeb Hairstylist on Speed Dial",
+     "u": "https://www.whowhatwear.com/beauty/hair/haircut-trends-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-26"
+    },
+    {
+     "t": "An Expert Has Spoken: These 6 Makeup Trends Will Come to Define 2027",
+     "u": "https://www.whowhatwear.com/beauty/makeup/makeup-trends-2027-uk",
+     "s": "Who What Wear",
+     "d": "2026-12-23"
+    }
+   ],
+   "e.l.f.": [
+    {
+     "t": "15 Editor- and Celebrity-Loved Beauty Products You Can Snag at Walmart for Under $30",
+     "u": "https://www.whowhatwear.com/beauty/skin/best-affordable-walmart-beauty-products",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "Beauty’s Got Milk: The Most Recent Lactose-Inspired Launches by Haus Labs, E.l.f. Skin and More",
+     "u": "https://wwd.com/beauty-industry-news/beauty-features/most-recent-milky-beauty-launches-1239500773/",
+     "s": "WWD Beauty",
+     "d": "2026-12-29"
+    },
+    {
+     "t": "From Hailey to Sabrina, Celebs Know How to Do Festive Makeup—11 Looks to Save for NYE",
+     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-makeup-looks",
+     "s": "Who What Wear",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "Out With the Old, and in With the New: The 2027 Items on My Radar",
+     "u": "https://www.whowhatwear.com/fashion/shopping/out-with-the-old-in-with-the-new-tk-things-on-my-2027-shopping-list",
+     "s": "Who What Wear",
+     "d": "2026-12-23"
+    },
+    {
+     "t": "The Smartest Beauty Shoppers Check Walmart First—17 Brands to Buy for Less, From Prada to Dyson",
+     "u": "https://www.whowhatwear.com/beauty/best-beauty-brands-at-walmart",
+     "s": "Who What Wear",
+     "d": "2026-12-20"
+    }
+   ],
+   "Dior Beauty": [
+    {
+     "t": "Mark My Words: These Are the 11 Luxury Buys That Will Define 2027",
+     "u": "https://www.whowhatwear.com/fashion/luxury/best-luxury-fashion-items-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "Prepare to Screenshot: I Asked Parisian Beauty Insiders To Give Me A Tour of Their Bathroom Shelves",
+     "u": "https://www.whowhatwear.com/beauty/parisian-beauty-bathroom-tour",
+     "s": "Who What Wear",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Dior Addict Just Launched Lip Gloss and Fragrance for Vanilla Lovers",
+     "u": "https://www.harpersbazaar.com/beauty/makeup/a74803745/dior-addict-lip-maximizer-vanilla-glow-perfume-launch/",
+     "s": "Harper's Bazaar",
+     "d": "2026-12-29"
+    },
+    {
+     "t": "Is The Future of Fashion Weeks… Sweat? (Best of 2026)",
+     "u": "https://fashionista.com/2026/12/fashion-week-heatwaves-climate-change-2026-2",
+     "s": "Fashionista",
+     "d": "2026-12-29"
+    },
+    {
+     "t": "How Do Small Beauty Brands Compete in the Labor-Intensive World of Live Selling? (Best of 2026)",
+     "u": "https://fashionista.com/2026/12/live-shopping-indie-beauty-brands-2",
+     "s": "Fashionista",
+     "d": "2026-12-29"
+    }
+   ],
+   "YSL Beauty": [
+    {
+     "t": "Mark My Words: These Are the 11 Luxury Buys That Will Define 2027",
+     "u": "https://www.whowhatwear.com/fashion/luxury/best-luxury-fashion-items-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "Skip the January Slump—9 Stylish and Easy Outfits",
+     "u": "https://www.whowhatwear.com/fashion/outfit-ideas/january-2027-outfit-ideas",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "The 14 Best Beauty Products Fashionista Editors Tried in December",
+     "u": "https://fashionista.com/2026/12/fashionista-editors-favorite-beauty-products-december-2026",
+     "s": "Fashionista",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "10 Bags I'd Genuinely Recommend Taking Into 2027 With You",
+     "u": "https://www.whowhatwear.com/fashion/handbags/top-designer-bags-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-29"
+    },
+    {
+     "t": "It’s True—The Best-Dressed Women In the World Rely On These 11 Classic Pieces to Look More Expensive",
+     "u": "https://www.whowhatwear.com/fashion/shopping/classic-pieces-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-28"
+    }
+   ],
+   "Tom Ford Beauty": [
+    {
+     "t": "Not Blue, Not Black: The 2027 Pant Color That Makes Every Outfit Look Rich",
+     "u": "https://www.whowhatwear.com/fashion/pants-trousers/khaki-colored-pant-trend-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "10 Bags I'd Genuinely Recommend Taking Into 2027 With You",
+     "u": "https://www.whowhatwear.com/fashion/handbags/top-designer-bags-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-29"
+    },
+    {
+     "t": "Basic Black Tights Are Fine, But These 7 Styles Are So Much Chicer With Skirts and Dresses",
+     "u": "https://www.whowhatwear.com/fashion/winter/winter-tights-trends-for-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-26"
+    },
+    {
+     "t": "These 8 Celebs Were Our Style Stars Of 2026—And Are Expected To Dominate In 2027",
+     "u": "https://coveteur.com/most-stylish-celebs-2026",
+     "s": "Coveteur",
+     "d": "2026-12-25"
+    },
+    {
+     "t": "Sorry \"Short Kings\", Killer Heels Are Back—These Pairs Are Set to Trend in 2027",
+     "u": "https://www.whowhatwear.com/fashion/shoes/extreme-high-heel-comeback-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-24"
+    }
+   ],
+   "Rare Beauty": [
+    {
+     "t": "I'm a Beauty Director With High Standards—These 6 Products Earned \"Empty\" Status This Month",
+     "u": "https://www.whowhatwear.com/beauty/shannon-lawlor-beauty-empties-december-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "I Have a Knack for Finding the Best Under-$50 Beauty Products on the Internet—My Top 17, Hands Down",
+     "u": "https://www.whowhatwear.com/beauty/skin/best-affordable-beauty-products-online",
+     "s": "Who What Wear",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "The New Era of Pop Star Fragrances Is Upon Us (Best of 2026)",
+     "u": "https://fashionista.com/2026/12/pop-star-celebrity-fragrance-new-era-trend-2",
+     "s": "Fashionista",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "From Hailey to Sabrina, Celebs Know How to Do Festive Makeup—11 Looks to Save for NYE",
+     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-makeup-looks",
+     "s": "Who What Wear",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "Beautiful Winter Blush Is My Thing—6 Makeup Artist-Approved Trends I'm Adding to My \"Must-Try\" List",
+     "u": "https://www.whowhatwear.com/beauty/makeup/winter-2026-blush-trends",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
     }
    ],
    "ANUA": [
@@ -1797,70 +2147,6 @@
      "u": "https://fashionista.com/2026/12/song-of-skin-store-opening-new-york-k-beauty-curation",
      "s": "Fashionista",
      "d": "2026-12-15"
-    }
-   ],
-   "Chanel Beauty": [
-    {
-     "t": "Prepare to Screenshot: I Asked Parisian Beauty Insiders To Give Me A Tour of Their Bathroom Shelves",
-     "u": "https://www.whowhatwear.com/beauty/parisian-beauty-bathroom-tour",
-     "s": "Who What Wear",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "If You’re Still Wearing Brown With Cream, You Need to See This Colour Combination",
-     "u": "https://www.whowhatwear.com/fashion/red-brown-fashion-colour-combination-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "Great Style Is Subjective, But These Easy Outfits Will Always Be Considered Cool",
-     "u": "https://www.whowhatwear.com/fashion/outfit-ideas/cool-outfits-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "I Buy Myself a Gift for Every Big Milestone—These Are the 5 Ideas I’m Saving for the Next One",
-     "u": "https://www.whowhatwear.com/fashion/shopping/luxury-milestone-gift-ideas",
-     "s": "Who What Wear",
-     "d": "2026-12-29"
-    },
-    {
-     "t": "These 9 Items Will Make You Look Like a Fashion Person in 2027",
-     "u": "https://www.whowhatwear.com/fashion/shopping/fashion-person-wardrobe-items-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-29"
-    }
-   ],
-   "Dior Beauty": [
-    {
-     "t": "Prepare to Screenshot: I Asked Parisian Beauty Insiders To Give Me A Tour of Their Bathroom Shelves",
-     "u": "https://www.whowhatwear.com/beauty/parisian-beauty-bathroom-tour",
-     "s": "Who What Wear",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "Dior Addict Just Launched Lip Gloss and Fragrance for Vanilla Lovers",
-     "u": "https://www.harpersbazaar.com/beauty/makeup/a74803745/dior-addict-lip-maximizer-vanilla-glow-perfume-launch/",
-     "s": "Harper's Bazaar",
-     "d": "2026-12-29"
-    },
-    {
-     "t": "Is The Future of Fashion Weeks… Sweat? (Best of 2026)",
-     "u": "https://fashionista.com/2026/12/fashion-week-heatwaves-climate-change-2026-2",
-     "s": "Fashionista",
-     "d": "2026-12-29"
-    },
-    {
-     "t": "How Do Small Beauty Brands Compete in the Labor-Intensive World of Live Selling? (Best of 2026)",
-     "u": "https://fashionista.com/2026/12/live-shopping-indie-beauty-brands-2",
-     "s": "Fashionista",
-     "d": "2026-12-29"
-    },
-    {
-     "t": "From Horse Girls at Stella McCartney to John Galliano at Dior: These Are the Best Backstage Photos of 2026",
-     "u": "https://www.vogue.com/slideshow/the-best-backstage-photos-of-2026",
-     "s": "Vogue",
-     "d": "2026-12-28"
     }
    ],
    "Laneige": [
@@ -2019,70 +2305,6 @@
      "d": "2026-01-06"
     }
    ],
-   "Rare Beauty": [
-    {
-     "t": "I Have a Knack for Finding the Best Under-$50 Beauty Products on the Internet—My Top 17, Hands Down",
-     "u": "https://www.whowhatwear.com/beauty/skin/best-affordable-beauty-products-online",
-     "s": "Who What Wear",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "The New Era of Pop Star Fragrances Is Upon Us (Best of 2026)",
-     "u": "https://fashionista.com/2026/12/pop-star-celebrity-fragrance-new-era-trend-2",
-     "s": "Fashionista",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "From Hailey to Sabrina, Celebs Know How to Do Festive Makeup—11 Looks to Save for NYE",
-     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-makeup-looks",
-     "s": "Who What Wear",
-     "d": "2026-12-24"
-    },
-    {
-     "t": "Beautiful Winter Blush Is My Thing—6 Makeup Artist-Approved Trends I'm Adding to My \"Must-Try\" List",
-     "u": "https://www.whowhatwear.com/beauty/makeup/winter-2026-blush-trends",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "From Alex Cooper's \"Champagne Angel\" Makeup to Kylie Jenner's Fluttery VS Lashes: 3 Celeb Looks to Copy for NYE",
-     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-eve-makeup-looks",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    }
-   ],
-   "L'Oréal": [
-    {
-     "t": "Can You Really Reverse Grey Hair? I Asked a Top Trichologist for Her Tips",
-     "u": "https://www.whowhatwear.com/beauty/hair/how-to-reverse-grey-hair",
-     "s": "Who What Wear",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "Experts Have Confirmed—These 6 Hair Trends Will Be Most Requested in Salons in 2027",
-     "u": "https://www.whowhatwear.com/beauty/hair/hair-trends-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-28"
-    },
-    {
-     "t": "If I See You With One of These 5 Haircuts in 2027, I'll Assume You Have a Celeb Hairstylist on Speed Dial",
-     "u": "https://www.whowhatwear.com/beauty/hair/haircut-trends-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-26"
-    },
-    {
-     "t": "An Expert Has Spoken: These 6 Makeup Trends Will Come to Define 2027",
-     "u": "https://www.whowhatwear.com/beauty/makeup/makeup-trends-2027-uk",
-     "s": "Who What Wear",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "Fashionista Editors' 28 Favorite Beauty Products of 2026",
-     "u": "https://fashionista.com/2026/12/best-beauty-products-2026-fashionista-editors",
-     "s": "Fashionista",
-     "d": "2026-12-18"
-    }
-   ],
    "Sol de Janeiro": [
     {
      "t": "How Urban Outfitters is transforming its beauty floor",
@@ -2145,166 +2367,6 @@
      "u": "https://www.whowhatwear.com/beauty/jennifer-hudson-ulta-beauty-holiday-interview",
      "s": "Who What Wear",
      "d": "2026-12-17"
-    }
-   ],
-   "Rhode": [
-    {
-     "t": "The 14 Best Beauty Products Fashionista Editors Tried in December",
-     "u": "https://fashionista.com/2026/12/fashionista-editors-favorite-beauty-products-december-2026",
-     "s": "Fashionista",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "I'm Complimented on My Outfits and Makeup Whenever I Travel—Here's What I'm Bringing to Mexico City",
-     "u": "https://www.whowhatwear.com/beauty/mexico-trip-beauty-fashion-diary",
-     "s": "Who What Wear",
-     "d": "2026-12-27"
-    },
-    {
-     "t": "From Hailey to Sabrina, Celebs Know How to Do Festive Makeup—11 Looks to Save for NYE",
-     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-makeup-looks",
-     "s": "Who What Wear",
-     "d": "2026-12-24"
-    },
-    {
-     "t": "The Battle Of The Under Eye Patches",
-     "u": "https://coveteur.com/fenty-beauty-glow-recipe-eye-patches",
-     "s": "Coveteur",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "I Fly Between Paris and NYC Every Two Months—Here's Everything I Carry in My Beauty Travel Kit",
-     "u": "https://www.whowhatwear.com/beauty/france-nyc-travel-essentials",
-     "s": "Who What Wear",
-     "d": "2026-12-22"
-    }
-   ],
-   "YSL Beauty": [
-    {
-     "t": "The 14 Best Beauty Products Fashionista Editors Tried in December",
-     "u": "https://fashionista.com/2026/12/fashionista-editors-favorite-beauty-products-december-2026",
-     "s": "Fashionista",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "10 Bags I'd Genuinely Recommend Taking Into 2027 With You",
-     "u": "https://www.whowhatwear.com/fashion/handbags/top-designer-bags-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-29"
-    },
-    {
-     "t": "It’s True—The Best-Dressed Women In the World Rely On These 11 Classic Pieces to Look More Expensive",
-     "u": "https://www.whowhatwear.com/fashion/shopping/classic-pieces-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-28"
-    },
-    {
-     "t": "Most Coveted: Gifts For Her",
-     "u": "https://coveteur.com/best-luxury-gifts-for-her",
-     "s": "Coveteur",
-     "d": "2026-12-28"
-    },
-    {
-     "t": "The Best Foundation for Dry Skin Puts Hydration First",
-     "u": "https://www.vogue.com/article/foundation-for-dry-skin",
-     "s": "Vogue",
-     "d": "2026-12-27"
-    }
-   ],
-   "Tom Ford Beauty": [
-    {
-     "t": "10 Bags I'd Genuinely Recommend Taking Into 2027 With You",
-     "u": "https://www.whowhatwear.com/fashion/handbags/top-designer-bags-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-29"
-    },
-    {
-     "t": "Basic Black Tights Are Fine, But These 7 Styles Are So Much Chicer With Skirts and Dresses",
-     "u": "https://www.whowhatwear.com/fashion/winter/winter-tights-trends-for-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-26"
-    },
-    {
-     "t": "These 8 Celebs Were Our Style Stars Of 2026—And Are Expected To Dominate In 2027",
-     "u": "https://coveteur.com/most-stylish-celebs-2026",
-     "s": "Coveteur",
-     "d": "2026-12-25"
-    },
-    {
-     "t": "Sorry \"Short Kings\", Killer Heels Are Back—These Pairs Are Set to Trend in 2027",
-     "u": "https://www.whowhatwear.com/fashion/shoes/extreme-high-heel-comeback-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-24"
-    },
-    {
-     "t": "From Matthieu Blazy to Demna, These 6 Designers Defined 2026",
-     "u": "https://coveteur.com/most-influential-designers-2026",
-     "s": "Coveteur",
-     "d": "2026-12-24"
-    }
-   ],
-   "Haus Labs": [
-    {
-     "t": "Beauty’s Got Milk: The Most Recent Lactose-Inspired Launches by Haus Labs, E.l.f. Skin and More",
-     "u": "https://wwd.com/beauty-industry-news/beauty-features/most-recent-milky-beauty-launches-1239500773/",
-     "s": "WWD Beauty",
-     "d": "2026-12-29"
-    },
-    {
-     "t": "Must Read: Lily-Rose Depp Covers Elle, Model Agencies Push for AI Labels",
-     "u": "https://fashionista.com/2026/12/lily-rose-depp-elle-february-2027-cover",
-     "s": "Fashionista",
-     "d": "2026-12-22"
-    },
-    {
-     "t": "From Alex Cooper's \"Champagne Angel\" Makeup to Kylie Jenner's Fluttery VS Lashes: 3 Celeb Looks to Copy for NYE",
-     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-eve-makeup-looks",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
-     "u": "https://coveteur.com/holiday-party-makeup-ideas",
-     "s": "Coveteur",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "With new launch, Hailey Bieber’s makeup artist aims to dominate foundation sales at Sephora",
-     "u": "https://www.glossy.co/beauty/with-new-launch-hailey-biebers-makeup-artist-aims-to-dominate-foundation-sales-at-sephora/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-02-05"
-    }
-   ],
-   "e.l.f.": [
-    {
-     "t": "Beauty’s Got Milk: The Most Recent Lactose-Inspired Launches by Haus Labs, E.l.f. Skin and More",
-     "u": "https://wwd.com/beauty-industry-news/beauty-features/most-recent-milky-beauty-launches-1239500773/",
-     "s": "WWD Beauty",
-     "d": "2026-12-29"
-    },
-    {
-     "t": "From Hailey to Sabrina, Celebs Know How to Do Festive Makeup—11 Looks to Save for NYE",
-     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-makeup-looks",
-     "s": "Who What Wear",
-     "d": "2026-12-24"
-    },
-    {
-     "t": "Out With the Old, and in With the New: The 2027 Items on My Radar",
-     "u": "https://www.whowhatwear.com/fashion/shopping/out-with-the-old-in-with-the-new-tk-things-on-my-2027-shopping-list",
-     "s": "Who What Wear",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "The Smartest Beauty Shoppers Check Walmart First—17 Brands to Buy for Less, From Prada to Dyson",
-     "u": "https://www.whowhatwear.com/beauty/best-beauty-brands-at-walmart",
-     "s": "Who What Wear",
-     "d": "2026-12-20"
-    },
-    {
-     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
-     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
-     "s": "Who What Wear",
-     "d": "2026-12-18"
     }
    ],
    "Tarte": [
@@ -2827,32 +2889,6 @@
      "d": "2026-12-09"
     }
    ],
-   "Laura Mercier": [
-    {
-     "t": "An Expert Has Spoken: These 6 Makeup Trends Will Come to Define 2027",
-     "u": "https://www.whowhatwear.com/beauty/makeup/makeup-trends-2027-uk",
-     "s": "Who What Wear",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "My Chic 57-Year-Old Mom Is a Picky Shopper—31 Under-$100 Nordstrom Finds She Approves Of",
-     "u": "https://www.whowhatwear.com/fashion/shopping/affordable-nordstrom-finds-winter-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-18"
-    },
-    {
-     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
-     "u": "https://coveteur.com/holiday-party-makeup-ideas",
-     "s": "Coveteur",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "Laura Mercier is replacing traditional influencers with tastemaker-consultants",
-     "u": "https://www.glossy.co/beauty/laura-mercier-is-replacing-traditional-influencers-with-tastemaker-consultants/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-07-29"
-    }
-   ],
    "Shiseido": [
     {
      "t": "An Expert Has Spoken: These 6 Makeup Trends Will Come to Define 2027",
@@ -3193,32 +3229,6 @@
      "d": "2026-12-17"
     }
    ],
-   "NYX": [
-    {
-     "t": "They're Here: The Only 2027 Dress Trends Fashion People Will Wear",
-     "u": "https://www.whowhatwear.com/fashion/dresses/dress-trends-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
-     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "Target unveils its revamped Soho location as big-box stores seek to become retail destinations",
-     "u": "https://www.glossy.co/fashion/target-unveils-its-revamped-soho-location-as-big-box-stores-seek-to-become-retail-destinations/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-10-22"
-    },
-    {
-     "t": "The ‘ins and outs’ of branded beauty and wellness events with Bilal Kaiser, founder of Agency Guacamole",
-     "u": "https://www.glossy.co/podcasts/the-ins-and-outs-of-branded-beauty-and-wellness-events-with-bilal-kaiser-founder-of-agency-guacamole/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-08-13"
-    }
-   ],
    "Aquaphor": [
     {
      "t": "6 Fragrance-Free Lip Balms Dermatologists and People With Sensitive Skin Always Keep in Their Bags",
@@ -3353,7 +3363,173 @@
    ]
   },
   "ALL": {
+   "Haus Labs": [
+    {
+     "t": "Allure editors review what’s inside the January 2027 Allure Beauty Box",
+     "u": "https://www.allure.com/story/january-allure-beauty-box-27",
+     "s": "Allure",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "Beauty’s Got Milk: The Most Recent Lactose-Inspired Launches by Haus Labs, E.l.f. Skin and More",
+     "u": "https://wwd.com/beauty-industry-news/beauty-features/most-recent-milky-beauty-launches-1239500773/",
+     "s": "WWD Beauty",
+     "d": "2026-12-29"
+    },
+    {
+     "t": "Must Read: Lily-Rose Depp Covers Elle, Model Agencies Push for AI Labels",
+     "u": "https://fashionista.com/2026/12/lily-rose-depp-elle-february-2027-cover",
+     "s": "Fashionista",
+     "d": "2026-12-22"
+    },
+    {
+     "t": "From Alex Cooper's \"Champagne Angel\" Makeup to Kylie Jenner's Fluttery VS Lashes: 3 Celeb Looks to Copy for NYE",
+     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-eve-makeup-looks",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "Chatelaine’s Most-Read Beauty Stories Of 2026",
+     "u": "https://chatelaine.com/style/beauty/most-popular-beauty-stories-2026/",
+     "s": "Chatelaine",
+     "d": "2026-12-17"
+    }
+   ],
+   "Chanel Beauty": [
+    {
+     "t": "Every 2027 Bag Trend to Know—All at Nordstrom",
+     "u": "https://www.whowhatwear.com/fashion/shopping/nordstrom-bag-trends-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "I Got a “Nail Facial,” and My Manicure Has Never Looked Better—Now I’m Obsessed With This Polish Duo",
+     "u": "https://www.whowhatwear.com/beauty/nails/nail-facial-manicure",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "What's in an It Girl's Bag Right Now, According to 6 Stylish Women in Paris",
+     "u": "https://www.whowhatwear.com/beauty/products-it-girls-keep-in-their-handbags",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "Spotted in Paris: The 9 Items That Make Up the 2027 French-Girl Capsule",
+     "u": "https://www.whowhatwear.com/fashion/trends/french-capsule-wardrobe-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "Mark My Words: These Are the 11 Luxury Buys That Will Define 2027",
+     "u": "https://www.whowhatwear.com/fashion/luxury/best-luxury-fashion-items-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    }
+   ],
+   "Laura Mercier": [
+    {
+     "t": "What's in an It Girl's Bag Right Now, According to 6 Stylish Women in Paris",
+     "u": "https://www.whowhatwear.com/beauty/products-it-girls-keep-in-their-handbags",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "An Expert Has Spoken: These 6 Makeup Trends Will Come to Define 2027",
+     "u": "https://www.whowhatwear.com/beauty/makeup/makeup-trends-2027-uk",
+     "s": "Who What Wear",
+     "d": "2026-12-23"
+    },
+    {
+     "t": "My Chic 57-Year-Old Mom Is a Picky Shopper—31 Under-$100 Nordstrom Finds She Approves Of",
+     "u": "https://www.whowhatwear.com/fashion/shopping/affordable-nordstrom-finds-winter-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-18"
+    },
+    {
+     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
+     "u": "https://coveteur.com/holiday-party-makeup-ideas",
+     "s": "Coveteur",
+     "d": "2026-12-14"
+    },
+    {
+     "t": "Laura Mercier is replacing traditional influencers with tastemaker-consultants",
+     "u": "https://www.glossy.co/beauty/laura-mercier-is-replacing-traditional-influencers-with-tastemaker-consultants/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-07-29"
+    }
+   ],
+   "NYX": [
+    {
+     "t": "What's in an It Girl's Bag Right Now, According to 6 Stylish Women in Paris",
+     "u": "https://www.whowhatwear.com/beauty/products-it-girls-keep-in-their-handbags",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "They're Here: The Only 2027 Dress Trends Fashion People Will Wear",
+     "u": "https://www.whowhatwear.com/fashion/dresses/dress-trends-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-17"
+    },
+    {
+     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
+     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
+     "s": "Refinery29",
+     "d": "2026-12-11"
+    },
+    {
+     "t": "Olandria is FASHION’s Winter Cover Star",
+     "u": "https://fashionmagazine.com/flare/celebrity/olandria-winter-cover-star/",
+     "s": "FASHION Magazine",
+     "d": "2026-11-19"
+    },
+    {
+     "t": "Target unveils its revamped Soho location as big-box stores seek to become retail destinations",
+     "u": "https://www.glossy.co/fashion/target-unveils-its-revamped-soho-location-as-big-box-stores-seek-to-become-retail-destinations/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+     "s": "Glossy",
+     "d": "2026-10-22"
+    }
+   ],
+   "Rhode": [
+    {
+     "t": "What's in an It Girl's Bag Right Now, According to 6 Stylish Women in Paris",
+     "u": "https://www.whowhatwear.com/beauty/products-it-girls-keep-in-their-handbags",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "The 14 Best Beauty Products Fashionista Editors Tried in December",
+     "u": "https://fashionista.com/2026/12/fashionista-editors-favorite-beauty-products-december-2026",
+     "s": "Fashionista",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "I'm Complimented on My Outfits and Makeup Whenever I Travel—Here's What I'm Bringing to Mexico City",
+     "u": "https://www.whowhatwear.com/beauty/mexico-trip-beauty-fashion-diary",
+     "s": "Who What Wear",
+     "d": "2026-12-27"
+    },
+    {
+     "t": "From Hailey to Sabrina, Celebs Know How to Do Festive Makeup—11 Looks to Save for NYE",
+     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-makeup-looks",
+     "s": "Who What Wear",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "The Battle Of The Under Eye Patches",
+     "u": "https://coveteur.com/fenty-beauty-glow-recipe-eye-patches",
+     "s": "Coveteur",
+     "d": "2026-12-23"
+    }
+   ],
    "The Ordinary": [
+    {
+     "t": "What's in an It Girl's Bag Right Now, According to 6 Stylish Women in Paris",
+     "u": "https://www.whowhatwear.com/beauty/products-it-girls-keep-in-their-handbags",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
     {
      "t": "Trust Me: These 13 Chic Amazon Sale Finds Will Instantly Elevate Everything From Your Home to Your Makeup Bag",
      "u": "https://www.whowhatwear.com/fashion/shopping/beauty-and-home-finds-amazon-winter-sale-2027",
@@ -3377,12 +3553,198 @@
      "u": "https://www.whowhatwear.com/beauty/last-minute-amazon-beauty-gifts-2026",
      "s": "Who What Wear",
      "d": "2026-12-18"
+    }
+   ],
+   "L'Oréal": [
+    {
+     "t": "15 Editor- and Celebrity-Loved Beauty Products You Can Snag at Walmart for Under $30",
+     "u": "https://www.whowhatwear.com/beauty/skin/best-affordable-walmart-beauty-products",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
     },
     {
-     "t": "The 15 Most-Purchased Beauty Products Of 2026, According To R29 Readers",
-     "u": "https://www.refinery29.com/en-us/most-wanted-best-selling-beauty-products-2026?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-15"
+     "t": "Can You Really Reverse Grey Hair? I Asked a Top Trichologist for Her Tips",
+     "u": "https://www.whowhatwear.com/beauty/hair/how-to-reverse-grey-hair",
+     "s": "Who What Wear",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Experts Have Confirmed—These 6 Hair Trends Will Be Most Requested in Salons in 2027",
+     "u": "https://www.whowhatwear.com/beauty/hair/hair-trends-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-28"
+    },
+    {
+     "t": "If I See You With One of These 5 Haircuts in 2027, I'll Assume You Have a Celeb Hairstylist on Speed Dial",
+     "u": "https://www.whowhatwear.com/beauty/hair/haircut-trends-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-26"
+    },
+    {
+     "t": "An Expert Has Spoken: These 6 Makeup Trends Will Come to Define 2027",
+     "u": "https://www.whowhatwear.com/beauty/makeup/makeup-trends-2027-uk",
+     "s": "Who What Wear",
+     "d": "2026-12-23"
+    }
+   ],
+   "e.l.f.": [
+    {
+     "t": "15 Editor- and Celebrity-Loved Beauty Products You Can Snag at Walmart for Under $30",
+     "u": "https://www.whowhatwear.com/beauty/skin/best-affordable-walmart-beauty-products",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "Beauty’s Got Milk: The Most Recent Lactose-Inspired Launches by Haus Labs, E.l.f. Skin and More",
+     "u": "https://wwd.com/beauty-industry-news/beauty-features/most-recent-milky-beauty-launches-1239500773/",
+     "s": "WWD Beauty",
+     "d": "2026-12-29"
+    },
+    {
+     "t": "From Hailey to Sabrina, Celebs Know How to Do Festive Makeup—11 Looks to Save for NYE",
+     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-makeup-looks",
+     "s": "Who What Wear",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "Out With the Old, and in With the New: The 2027 Items on My Radar",
+     "u": "https://www.whowhatwear.com/fashion/shopping/out-with-the-old-in-with-the-new-tk-things-on-my-2027-shopping-list",
+     "s": "Who What Wear",
+     "d": "2026-12-23"
+    },
+    {
+     "t": "The Smartest Beauty Shoppers Check Walmart First—17 Brands to Buy for Less, From Prada to Dyson",
+     "u": "https://www.whowhatwear.com/beauty/best-beauty-brands-at-walmart",
+     "s": "Who What Wear",
+     "d": "2026-12-20"
+    }
+   ],
+   "Dior Beauty": [
+    {
+     "t": "Mark My Words: These Are the 11 Luxury Buys That Will Define 2027",
+     "u": "https://www.whowhatwear.com/fashion/luxury/best-luxury-fashion-items-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "Prepare to Screenshot: I Asked Parisian Beauty Insiders To Give Me A Tour of Their Bathroom Shelves",
+     "u": "https://www.whowhatwear.com/beauty/parisian-beauty-bathroom-tour",
+     "s": "Who What Wear",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "The 6 Beauty Trends That Defined 2026",
+     "u": "https://thekit.ca/beauty/beauty-trends-2026/",
+     "s": "The Kit",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "Dior Addict Just Launched Lip Gloss and Fragrance for Vanilla Lovers",
+     "u": "https://www.harpersbazaar.com/beauty/makeup/a74803745/dior-addict-lip-maximizer-vanilla-glow-perfume-launch/",
+     "s": "Harper's Bazaar",
+     "d": "2026-12-29"
+    },
+    {
+     "t": "Is The Future of Fashion Weeks… Sweat? (Best of 2026)",
+     "u": "https://fashionista.com/2026/12/fashion-week-heatwaves-climate-change-2026-2",
+     "s": "Fashionista",
+     "d": "2026-12-29"
+    }
+   ],
+   "YSL Beauty": [
+    {
+     "t": "Mark My Words: These Are the 11 Luxury Buys That Will Define 2027",
+     "u": "https://www.whowhatwear.com/fashion/luxury/best-luxury-fashion-items-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "Skip the January Slump—9 Stylish and Easy Outfits",
+     "u": "https://www.whowhatwear.com/fashion/outfit-ideas/january-2027-outfit-ideas",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "The 14 Best Beauty Products Fashionista Editors Tried in December",
+     "u": "https://fashionista.com/2026/12/fashionista-editors-favorite-beauty-products-december-2026",
+     "s": "Fashionista",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "10 Bags I'd Genuinely Recommend Taking Into 2027 With You",
+     "u": "https://www.whowhatwear.com/fashion/handbags/top-designer-bags-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-29"
+    },
+    {
+     "t": "It’s True—The Best-Dressed Women In the World Rely On These 11 Classic Pieces to Look More Expensive",
+     "u": "https://www.whowhatwear.com/fashion/shopping/classic-pieces-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-28"
+    }
+   ],
+   "Tom Ford Beauty": [
+    {
+     "t": "Not Blue, Not Black: The 2027 Pant Color That Makes Every Outfit Look Rich",
+     "u": "https://www.whowhatwear.com/fashion/pants-trousers/khaki-colored-pant-trend-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "10 Bags I'd Genuinely Recommend Taking Into 2027 With You",
+     "u": "https://www.whowhatwear.com/fashion/handbags/top-designer-bags-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-29"
+    },
+    {
+     "t": "Basic Black Tights Are Fine, But These 7 Styles Are So Much Chicer With Skirts and Dresses",
+     "u": "https://www.whowhatwear.com/fashion/winter/winter-tights-trends-for-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-26"
+    },
+    {
+     "t": "These 8 Celebs Were Our Style Stars Of 2026—And Are Expected To Dominate In 2027",
+     "u": "https://coveteur.com/most-stylish-celebs-2026",
+     "s": "Coveteur",
+     "d": "2026-12-25"
+    },
+    {
+     "t": "Sorry \"Short Kings\", Killer Heels Are Back—These Pairs Are Set to Trend in 2027",
+     "u": "https://www.whowhatwear.com/fashion/shoes/extreme-high-heel-comeback-2027",
+     "s": "Who What Wear",
+     "d": "2026-12-24"
+    }
+   ],
+   "Rare Beauty": [
+    {
+     "t": "I'm a Beauty Director With High Standards—These 6 Products Earned \"Empty\" Status This Month",
+     "u": "https://www.whowhatwear.com/beauty/shannon-lawlor-beauty-empties-december-2026",
+     "s": "Who What Wear",
+     "d": "2026-12-31"
+    },
+    {
+     "t": "I Have a Knack for Finding the Best Under-$50 Beauty Products on the Internet—My Top 17, Hands Down",
+     "u": "https://www.whowhatwear.com/beauty/skin/best-affordable-beauty-products-online",
+     "s": "Who What Wear",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "The New Era of Pop Star Fragrances Is Upon Us (Best of 2026)",
+     "u": "https://fashionista.com/2026/12/pop-star-celebrity-fragrance-new-era-trend-2",
+     "s": "Fashionista",
+     "d": "2026-12-30"
+    },
+    {
+     "t": "From Hailey to Sabrina, Celebs Know How to Do Festive Makeup—11 Looks to Save for NYE",
+     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-makeup-looks",
+     "s": "Who What Wear",
+     "d": "2026-12-24"
+    },
+    {
+     "t": "The Kit Editors Tried a Lot of Beauty Products in 2026. These Were Our MVPs",
+     "u": "https://thekit.ca/beauty/best-beauty-products-of-2026/",
+     "s": "The Kit",
+     "d": "2026-12-22"
     }
    ],
    "ANUA": [
@@ -3415,70 +3777,6 @@
      "u": "https://www.whowhatwear.com/beauty/most-popular-beauty-products-2026",
      "s": "Who What Wear",
      "d": "2026-12-16"
-    }
-   ],
-   "Chanel Beauty": [
-    {
-     "t": "Prepare to Screenshot: I Asked Parisian Beauty Insiders To Give Me A Tour of Their Bathroom Shelves",
-     "u": "https://www.whowhatwear.com/beauty/parisian-beauty-bathroom-tour",
-     "s": "Who What Wear",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "If You’re Still Wearing Brown With Cream, You Need to See This Colour Combination",
-     "u": "https://www.whowhatwear.com/fashion/red-brown-fashion-colour-combination-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "Great Style Is Subjective, But These Easy Outfits Will Always Be Considered Cool",
-     "u": "https://www.whowhatwear.com/fashion/outfit-ideas/cool-outfits-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "The 6 Beauty Trends That Defined 2026",
-     "u": "https://thekit.ca/beauty/beauty-trends-2026/",
-     "s": "The Kit",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "I Buy Myself a Gift for Every Big Milestone—These Are the 5 Ideas I’m Saving for the Next One",
-     "u": "https://www.whowhatwear.com/fashion/shopping/luxury-milestone-gift-ideas",
-     "s": "Who What Wear",
-     "d": "2026-12-29"
-    }
-   ],
-   "Dior Beauty": [
-    {
-     "t": "Prepare to Screenshot: I Asked Parisian Beauty Insiders To Give Me A Tour of Their Bathroom Shelves",
-     "u": "https://www.whowhatwear.com/beauty/parisian-beauty-bathroom-tour",
-     "s": "Who What Wear",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "The 6 Beauty Trends That Defined 2026",
-     "u": "https://thekit.ca/beauty/beauty-trends-2026/",
-     "s": "The Kit",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "Dior Addict Just Launched Lip Gloss and Fragrance for Vanilla Lovers",
-     "u": "https://www.harpersbazaar.com/beauty/makeup/a74803745/dior-addict-lip-maximizer-vanilla-glow-perfume-launch/",
-     "s": "Harper's Bazaar",
-     "d": "2026-12-29"
-    },
-    {
-     "t": "Is The Future of Fashion Weeks… Sweat? (Best of 2026)",
-     "u": "https://fashionista.com/2026/12/fashion-week-heatwaves-climate-change-2026-2",
-     "s": "Fashionista",
-     "d": "2026-12-29"
-    },
-    {
-     "t": "How Do Small Beauty Brands Compete in the Labor-Intensive World of Live Selling? (Best of 2026)",
-     "u": "https://fashionista.com/2026/12/live-shopping-indie-beauty-brands-2",
-     "s": "Fashionista",
-     "d": "2026-12-29"
     }
    ],
    "Laneige": [
@@ -3673,70 +3971,6 @@
      "d": "2026-06-16"
     }
    ],
-   "Rare Beauty": [
-    {
-     "t": "I Have a Knack for Finding the Best Under-$50 Beauty Products on the Internet—My Top 17, Hands Down",
-     "u": "https://www.whowhatwear.com/beauty/skin/best-affordable-beauty-products-online",
-     "s": "Who What Wear",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "The New Era of Pop Star Fragrances Is Upon Us (Best of 2026)",
-     "u": "https://fashionista.com/2026/12/pop-star-celebrity-fragrance-new-era-trend-2",
-     "s": "Fashionista",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "From Hailey to Sabrina, Celebs Know How to Do Festive Makeup—11 Looks to Save for NYE",
-     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-makeup-looks",
-     "s": "Who What Wear",
-     "d": "2026-12-24"
-    },
-    {
-     "t": "The Kit Editors Tried a Lot of Beauty Products in 2026. These Were Our MVPs",
-     "u": "https://thekit.ca/beauty/best-beauty-products-of-2026/",
-     "s": "The Kit",
-     "d": "2026-12-22"
-    },
-    {
-     "t": "Beautiful Winter Blush Is My Thing—6 Makeup Artist-Approved Trends I'm Adding to My \"Must-Try\" List",
-     "u": "https://www.whowhatwear.com/beauty/makeup/winter-2026-blush-trends",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    }
-   ],
-   "L'Oréal": [
-    {
-     "t": "Can You Really Reverse Grey Hair? I Asked a Top Trichologist for Her Tips",
-     "u": "https://www.whowhatwear.com/beauty/hair/how-to-reverse-grey-hair",
-     "s": "Who What Wear",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "Experts Have Confirmed—These 6 Hair Trends Will Be Most Requested in Salons in 2027",
-     "u": "https://www.whowhatwear.com/beauty/hair/hair-trends-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-28"
-    },
-    {
-     "t": "If I See You With One of These 5 Haircuts in 2027, I'll Assume You Have a Celeb Hairstylist on Speed Dial",
-     "u": "https://www.whowhatwear.com/beauty/hair/haircut-trends-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-26"
-    },
-    {
-     "t": "An Expert Has Spoken: These 6 Makeup Trends Will Come to Define 2027",
-     "u": "https://www.whowhatwear.com/beauty/makeup/makeup-trends-2027-uk",
-     "s": "Who What Wear",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "The Kit Editors Tried a Lot of Beauty Products in 2026. These Were Our MVPs",
-     "u": "https://thekit.ca/beauty/best-beauty-products-of-2026/",
-     "s": "The Kit",
-     "d": "2026-12-22"
-    }
-   ],
    "Sol de Janeiro": [
     {
      "t": "How Urban Outfitters is transforming its beauty floor",
@@ -3799,166 +4033,6 @@
      "u": "https://www.whowhatwear.com/beauty/jennifer-hudson-ulta-beauty-holiday-interview",
      "s": "Who What Wear",
      "d": "2026-12-17"
-    }
-   ],
-   "Rhode": [
-    {
-     "t": "The 14 Best Beauty Products Fashionista Editors Tried in December",
-     "u": "https://fashionista.com/2026/12/fashionista-editors-favorite-beauty-products-december-2026",
-     "s": "Fashionista",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "I'm Complimented on My Outfits and Makeup Whenever I Travel—Here's What I'm Bringing to Mexico City",
-     "u": "https://www.whowhatwear.com/beauty/mexico-trip-beauty-fashion-diary",
-     "s": "Who What Wear",
-     "d": "2026-12-27"
-    },
-    {
-     "t": "From Hailey to Sabrina, Celebs Know How to Do Festive Makeup—11 Looks to Save for NYE",
-     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-makeup-looks",
-     "s": "Who What Wear",
-     "d": "2026-12-24"
-    },
-    {
-     "t": "The Battle Of The Under Eye Patches",
-     "u": "https://coveteur.com/fenty-beauty-glow-recipe-eye-patches",
-     "s": "Coveteur",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "I Fly Between Paris and NYC Every Two Months—Here's Everything I Carry in My Beauty Travel Kit",
-     "u": "https://www.whowhatwear.com/beauty/france-nyc-travel-essentials",
-     "s": "Who What Wear",
-     "d": "2026-12-22"
-    }
-   ],
-   "YSL Beauty": [
-    {
-     "t": "The 14 Best Beauty Products Fashionista Editors Tried in December",
-     "u": "https://fashionista.com/2026/12/fashionista-editors-favorite-beauty-products-december-2026",
-     "s": "Fashionista",
-     "d": "2026-12-30"
-    },
-    {
-     "t": "10 Bags I'd Genuinely Recommend Taking Into 2027 With You",
-     "u": "https://www.whowhatwear.com/fashion/handbags/top-designer-bags-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-29"
-    },
-    {
-     "t": "It’s True—The Best-Dressed Women In the World Rely On These 11 Classic Pieces to Look More Expensive",
-     "u": "https://www.whowhatwear.com/fashion/shopping/classic-pieces-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-28"
-    },
-    {
-     "t": "Most Coveted: Gifts For Her",
-     "u": "https://coveteur.com/best-luxury-gifts-for-her",
-     "s": "Coveteur",
-     "d": "2026-12-28"
-    },
-    {
-     "t": "The Best Foundation for Dry Skin Puts Hydration First",
-     "u": "https://www.vogue.com/article/foundation-for-dry-skin",
-     "s": "Vogue",
-     "d": "2026-12-27"
-    }
-   ],
-   "Tom Ford Beauty": [
-    {
-     "t": "10 Bags I'd Genuinely Recommend Taking Into 2027 With You",
-     "u": "https://www.whowhatwear.com/fashion/handbags/top-designer-bags-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-29"
-    },
-    {
-     "t": "Basic Black Tights Are Fine, But These 7 Styles Are So Much Chicer With Skirts and Dresses",
-     "u": "https://www.whowhatwear.com/fashion/winter/winter-tights-trends-for-2026",
-     "s": "Who What Wear",
-     "d": "2026-12-26"
-    },
-    {
-     "t": "These 8 Celebs Were Our Style Stars Of 2026—And Are Expected To Dominate In 2027",
-     "u": "https://coveteur.com/most-stylish-celebs-2026",
-     "s": "Coveteur",
-     "d": "2026-12-25"
-    },
-    {
-     "t": "Sorry \"Short Kings\", Killer Heels Are Back—These Pairs Are Set to Trend in 2027",
-     "u": "https://www.whowhatwear.com/fashion/shoes/extreme-high-heel-comeback-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-24"
-    },
-    {
-     "t": "From Matthieu Blazy to Demna, These 6 Designers Defined 2026",
-     "u": "https://coveteur.com/most-influential-designers-2026",
-     "s": "Coveteur",
-     "d": "2026-12-24"
-    }
-   ],
-   "Haus Labs": [
-    {
-     "t": "Beauty’s Got Milk: The Most Recent Lactose-Inspired Launches by Haus Labs, E.l.f. Skin and More",
-     "u": "https://wwd.com/beauty-industry-news/beauty-features/most-recent-milky-beauty-launches-1239500773/",
-     "s": "WWD Beauty",
-     "d": "2026-12-29"
-    },
-    {
-     "t": "Must Read: Lily-Rose Depp Covers Elle, Model Agencies Push for AI Labels",
-     "u": "https://fashionista.com/2026/12/lily-rose-depp-elle-february-2027-cover",
-     "s": "Fashionista",
-     "d": "2026-12-22"
-    },
-    {
-     "t": "From Alex Cooper's \"Champagne Angel\" Makeup to Kylie Jenner's Fluttery VS Lashes: 3 Celeb Looks to Copy for NYE",
-     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-eve-makeup-looks",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "Chatelaine’s Most-Read Beauty Stories Of 2026",
-     "u": "https://chatelaine.com/style/beauty/most-popular-beauty-stories-2026/",
-     "s": "Chatelaine",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
-     "u": "https://coveteur.com/holiday-party-makeup-ideas",
-     "s": "Coveteur",
-     "d": "2026-12-14"
-    }
-   ],
-   "e.l.f.": [
-    {
-     "t": "Beauty’s Got Milk: The Most Recent Lactose-Inspired Launches by Haus Labs, E.l.f. Skin and More",
-     "u": "https://wwd.com/beauty-industry-news/beauty-features/most-recent-milky-beauty-launches-1239500773/",
-     "s": "WWD Beauty",
-     "d": "2026-12-29"
-    },
-    {
-     "t": "From Hailey to Sabrina, Celebs Know How to Do Festive Makeup—11 Looks to Save for NYE",
-     "u": "https://www.whowhatwear.com/beauty/makeup/celebrity-new-years-makeup-looks",
-     "s": "Who What Wear",
-     "d": "2026-12-24"
-    },
-    {
-     "t": "Out With the Old, and in With the New: The 2027 Items on My Radar",
-     "u": "https://www.whowhatwear.com/fashion/shopping/out-with-the-old-in-with-the-new-tk-things-on-my-2027-shopping-list",
-     "s": "Who What Wear",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "The Smartest Beauty Shoppers Check Walmart First—17 Brands to Buy for Less, From Prada to Dyson",
-     "u": "https://www.whowhatwear.com/beauty/best-beauty-brands-at-walmart",
-     "s": "Who What Wear",
-     "d": "2026-12-20"
-    },
-    {
-     "t": "I'm a Beauty Editor With a Fashion Degree—These Are the Beauty Items I'd Put in 7 Chic Reformation Bags",
-     "u": "https://www.whowhatwear.com/beauty/reformation-bag-beauty-product-pairings",
-     "s": "Who What Wear",
-     "d": "2026-12-18"
     }
    ],
    "Tarte": [
@@ -4481,38 +4555,6 @@
      "d": "2026-12-09"
     }
    ],
-   "Laura Mercier": [
-    {
-     "t": "An Expert Has Spoken: These 6 Makeup Trends Will Come to Define 2027",
-     "u": "https://www.whowhatwear.com/beauty/makeup/makeup-trends-2027-uk",
-     "s": "Who What Wear",
-     "d": "2026-12-23"
-    },
-    {
-     "t": "My Chic 57-Year-Old Mom Is a Picky Shopper—31 Under-$100 Nordstrom Finds She Approves Of",
-     "u": "https://www.whowhatwear.com/fashion/shopping/affordable-nordstrom-finds-winter-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-18"
-    },
-    {
-     "t": "13 Holiday Party Glam Ideas, According To Makeup Artists",
-     "u": "https://coveteur.com/holiday-party-makeup-ideas",
-     "s": "Coveteur",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "Laura Mercier is replacing traditional influencers with tastemaker-consultants",
-     "u": "https://www.glossy.co/beauty/laura-mercier-is-replacing-traditional-influencers-with-tastemaker-consultants/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-07-29"
-    },
-    {
-     "t": "The Dry Shampoo that Made Me Fall in Love With Dry Shampoo",
-     "u": "https://thekit.ca/beauty/best-dry-shampoo-powder-crown-affair/",
-     "s": "The Kit",
-     "d": "2026-05-20"
-    }
-   ],
    "Shiseido": [
     {
      "t": "An Expert Has Spoken: These 6 Makeup Trends Will Come to Define 2027",
@@ -4895,38 +4937,6 @@
      "u": "https://www.whowhatwear.com/beauty/makeup/pantone-color-of-the-year-2027-aqua-splash-beauty-products",
      "s": "Who What Wear",
      "d": "2026-12-17"
-    }
-   ],
-   "NYX": [
-    {
-     "t": "They're Here: The Only 2027 Dress Trends Fashion People Will Wear",
-     "u": "https://www.whowhatwear.com/fashion/dresses/dress-trends-2027",
-     "s": "Who What Wear",
-     "d": "2026-12-17"
-    },
-    {
-     "t": "The Best Beauty Advent Calendars of 2026 (So Far)",
-     "u": "https://www.refinery29.com/en-us/best-beauty-advent-calendars?utm_source=feed&utm_medium=rss",
-     "s": "Refinery29",
-     "d": "2026-12-11"
-    },
-    {
-     "t": "Olandria is FASHION’s Winter Cover Star",
-     "u": "https://fashionmagazine.com/flare/celebrity/olandria-winter-cover-star/",
-     "s": "FASHION Magazine",
-     "d": "2026-11-19"
-    },
-    {
-     "t": "Target unveils its revamped Soho location as big-box stores seek to become retail destinations",
-     "u": "https://www.glossy.co/fashion/target-unveils-its-revamped-soho-location-as-big-box-stores-seek-to-become-retail-destinations/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-10-22"
-    },
-    {
-     "t": "The ‘ins and outs’ of branded beauty and wellness events with Bilal Kaiser, founder of Agency Guacamole",
-     "u": "https://www.glossy.co/podcasts/the-ins-and-outs-of-branded-beauty-and-wellness-events-with-bilal-kaiser-founder-of-agency-guacamole/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-     "s": "Glossy",
-     "d": "2026-08-13"
     }
    ],
    "Aquaphor": [
